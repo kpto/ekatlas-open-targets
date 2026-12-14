@@ -120,8 +120,10 @@
       Built with <code>ekatlas</code> from the pinned otp-26.12 mirror (<code>source/</code> →
       <code>~/data/otp-26.12</code>): the argument reads back with <code>ekatlas check</code>, the
       plan compiles with <code>ekatlas workflow</code>, the graph builds with
-      <code>ekatlas run</code>. Static viewers under <code>graph/exports/site/</code>; serve the
-      repository root statically to browse them.
+      <code>ekatlas run</code>. The static site under <code>graph/exports/site/</code> is built
+      with the <code>/ekatlas-open-targets</code> base path, so it must be served under that
+      prefix (as GitHub Pages does); locally, browse with
+      <code>uv run --directory graph ekatlas view</code> instead of a plain static server.
     </footer>
   </div>
 </body>

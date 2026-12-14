@@ -1,8 +1,3648 @@
 {
-  "collapsed": 0,
-  "details": {},
-  "edges": [],
-  "nodes": [],
-  "project": "project",
-  "summary": "0 revisions \u00b7 0 links \u00b7 0 dangling \u00b7 0 events collapsed"
+  "collapsed": 28,
+  "details": {
+    "01379fa7": {
+      "code": "P-9",
+      "id": "01379fa7",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-8"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Both slices decode with shipped/existing machinery only; the reactome slice is deferred because its headerless TSVs need a compliant decode the constraints excluded (queued: generalize the headerless-TSV adapter)."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Both slices decode with shipped/existing machinery only; the reactome slice is deferred because its headerless TSVs need a compliant decode the constraints excluded (queued: generalize the headerless-TSV adapter).",
+      "type": "proposal.created",
+      "when": "2026-12-11 04:20"
+    },
+    "0e8a22f2": {
+      "code": "P-4",
+      "id": "0e8a22f2",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-2"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The disease namespace is scoped from the pinned EFO-OTAR-slim graph; the adapter decodes nodes and edges preserving structure, nulls and absence; coalescing semantics (label collisions, xref equivalence, donation, chain resolution) will be declared as derived relations on top, each with its own policy caveats stated."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The disease namespace is scoped from the pinned EFO-OTAR-slim graph; the adapter decodes nodes and edges preserving structure, nulls and absence; coalescing semantics (label collisions, xref equivalence, donation, chain resolution) will be declared as derived relations on top, each with its own policy caveats stated.",
+      "type": "proposal.created",
+      "when": "2026-12-11 03:18"
+    },
+    "11797960": {
+      "code": "B-24",
+      "id": "11797960",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-24"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified clinical-family batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean; orchestrator confirmed run totals 183,905,623 nodes / 141,291,859 edges, 0 unresolved failures). clinical_report 298,982 + clinical_indication 52,161 records published bindings; four source relations declared-but-unbound with reasons (stop reasons, NER tables - no trial key, registry dump unreadable). Findings filed earlier as 66a58da6 (aact.zip's 2.5GB dump, EMA/PMDA skips, identities, policy shortfalls).",
+      "type": "revision.created",
+      "when": "2026-12-11 15:27"
+    },
+    "160a4bfe": {
+      "code": "P-13",
+      "id": "160a4bfe",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-12"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "One evidence record kind per source per the design record; identities are declared compositions with measured collision counts; the release's score policies (significance x confidence, rescalings, cutoffs) remain undeclared until a scoring batch declares them per constant."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "One evidence record kind per source per the design record; identities are declared compositions with measured collision counts; the release's score policies (significance x confidence, rescalings, cutoffs) remain undeclared until a scoring batch declares them per constant.",
+      "type": "proposal.created",
+      "when": "2026-12-11 06:16"
+    },
+    "1e79c922": {
+      "code": "F-20",
+      "id": "1e79c922",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The l2g intermediates state 61.6M candidate pairs (31 features, zero nulls - 0.0-fill conflates absent signal with absent data; feature order is a hidden contract the mirror does not state; labels are PRESUMED effectors via 0.91 rare-variant cut + clinical precedence + OTG gold standard, not curated causal genes; effector diseases span 8 unresolved ontologies), but the published scored dataset (3,897,376 rows) requires the trained model: P(effector), SHAP attributions and the 0.05 survival cut are model-execution steps outside declaration; the model artifacts exist as binaries and the training chain is not re-derivable (gold standard input/l2g/otg_gold_standard.json absent). The 0.05 threshold is policy on an uncalibrated probability - 'no row' does not mean 'score 0' (below cut OR outside the protein-coding universe). Colocalisation is a staging DAG (312M-row pairwise overlap over 141M memberships; CLPP, h3/h4 posteriors, 1e-4/1e-5 priors, beta coalescing) with no raw assets in the mirror - re-deriving it would be reconstruction, not declaration."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "model-views agent report; l2g_prediction binding 61,590,763 records in meta_graph; research/association-views.md sections 2.5-2.6"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The l2g intermediates state 61.6M candidate pairs (31 features, zero nulls - 0.0-fill conflates absent signal with absent data; feature order is a hidden contract the mirror does not state; labels are PRESUMED effectors via 0.91 rare-variant cut + clinical precedence + OTG gold standard, not curated causal genes; effector diseases span 8 unresolved ontologies), but the published scored dataset (3,897,376 rows) requires the trained model: P(effector), SHAP attributions and the 0.05 survival cut are model-execution steps outside declaration; the model artifacts exist as binaries and the training chain is not re-derivable (gold standard input/l2g/otg_gold_standard.json absent). The 0.05 threshold is policy on an uncalibrated probability - 'no row' does not mean 'score 0' (below cut OR outside the protein-coding universe). Colocalisation is a staging DAG (312M-row pairwise overlap over 141M memberships; CLPP, h3/h4 posteriors, 1e-4/1e-5 priors, beta coalescing) with no raw assets in the mirror - re-deriving it would be reconstruction, not declaration.",
+      "type": "finding.created",
+      "when": "2026-12-11 15:04"
+    },
+    "21ad3cc0": {
+      "code": "P-19",
+      "id": "21ad3cc0",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-18"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The prioritisation layer the root purpose names is declared over the present inputs with every release policy stated rather than reproduced; the streaming adapter preserves all 25M matrix cells empty-to-NULL."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The prioritisation layer the root purpose names is declared over the present inputs with every release policy stated rather than reproduced; the streaming adapter preserves all 25M matrix cells empty-to-NULL.",
+      "type": "proposal.created",
+      "when": "2026-12-11 10:11"
+    },
+    "2254886d": {
+      "code": "F-12",
+      "id": "2254886d",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The release's indirect associations propagate UPWARD: evidence about a disease scores that disease's ANCESTORS (is_a only, reflexive, full transitive closure, no depth limit; scoped to surviving coalesced terms here vs the reference's all-EFO index). Verified against published data: all direct pairs are a subset of indirect, and the 25,287 target-disease pairs indirect adds confirm the gained disease is an ancestor of the directly-evidenced one. Both scored sources carry toPropagate:true in pts config (only expression_atlas is false). Also: neither pinned evidence source states a datatypeId (the release stamps per-source constants), so a per-datatype view would add nothing beyond the per-datasource partition; and IntOGen states no date column while G2P's 'date of last review' backs no declared relation - scored evidence carries no dates, so the novelty/timeseries year policy (undated->current_year+1, window 10/scale 2/shift 3) has nothing to consume and no timeseries is faked."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "association-depth agent report; pipeline/pts/src/pts/transformers/association/scoring.py + pts config toPropagate; published overall_direct vs overall_indirect comparison; research/association-views.md"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The release's indirect associations propagate UPWARD: evidence about a disease scores that disease's ANCESTORS (is_a only, reflexive, full transitive closure, no depth limit; scoped to surviving coalesced terms here vs the reference's all-EFO index). Verified against published data: all direct pairs are a subset of indirect, and the 25,287 target-disease pairs indirect adds confirm the gained disease is an ancestor of the directly-evidenced one. Both scored sources carry toPropagate:true in pts config (only expression_atlas is false). Also: neither pinned evidence source states a datatypeId (the release stamps per-source constants), so a per-datatype view would add nothing beyond the per-datasource partition; and IntOGen states no date column while G2P's 'date of last review' backs no declared relation - scored evidence carries no dates, so the novelty/timeseries year policy (undated->current_year+1, window 10/scale 2/shift 3) has nothing to consume and no timeseries is faked.",
+      "type": "finding.created",
+      "when": "2026-12-11 07:28"
+    },
+    "2268ce35": {
+      "code": "B-3",
+      "id": "2268ce35",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-4"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared the disease foundation: efo_otar_slim asset, obo_graph_json adapter (planner+executor), efo_node and efo_edge source relations with nested meta structure (basicPropertyValues, comments, definition, deprecated, subsets, synonyms, xrefs). Verified: decode SQL proven against the pinned document (57,993 nodes / 9,941 deprecated / 71,270 edges, no missing declared columns), pytest green (11 full gate), pyright 0 errors. Coalescing derived relations, the disease record and its binding are the next slice.",
+      "type": "revision.created",
+      "when": "2026-12-11 03:18"
+    },
+    "26edd22e": {
+      "code": "P-2",
+      "id": "26edd22e",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "BEGIN-1"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The parallel-world consortium's own mission: the platform builds and scores target-disease associations to assist drug target identification and prioritisation, and states that scores rank rather than measure confidence. The purpose must know nothing of any study; it is the platform's purpose."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The parallel-world consortium's own mission: the platform builds and scores target-disease associations to assist drug target identification and prioritisation, and states that scores rank rather than measure confidence. The purpose must know nothing of any study; it is the platform's purpose.",
+      "type": "proposal.created",
+      "when": "2026-12-11 02:59"
+    },
+    "2dfc79d5": {
+      "code": "P-3",
+      "id": "2dfc79d5",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-1"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The first slice answers 'what is the platform's gene namespace': the pinned Ensembl 116 dump states the genes; the canonical-chromosome scope is a declared derived relation, not hidden in the adapter; the target record is the platform's candidacy anchor. The meta-graph document is the published catalogue for researchers exploring the platform; no jsonl file target."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The first slice answers 'what is the platform's gene namespace': the pinned Ensembl 116 dump states the genes; the canonical-chromosome scope is a declared derived relation, not hidden in the adapter; the target record is the platform's candidacy anchor. The meta-graph document is the published catalogue for researchers exploring the platform; no jsonl file target.",
+      "type": "proposal.created",
+      "when": "2026-12-11 03:13"
+    },
+    "2e3889c0": {
+      "code": "P-14",
+      "id": "2e3889c0",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-13"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Direct and indirect are two fulfilments of one edge kind per the design record - bound separately, never merged; the per-datasource view cannot ride the edge's single score slot, so it publishes as a reader-queryable relation with the division of labour stated; novelty is declared out of scope because scored evidence carries no dates."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Direct and indirect are two fulfilments of one edge kind per the design record - bound separately, never merged; the per-datasource view cannot ride the edge's single score slot, so it publishes as a reader-queryable relation with the division of labour stated; novelty is declared out of scope because scored evidence carries no dates.",
+      "type": "proposal.created",
+      "when": "2026-12-11 07:28"
+    },
+    "2fa20983": {
+      "code": "B-14",
+      "id": "2fa20983",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-14"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared the association-depth slice (subagent-authored). Agent-verified before a concurrent author's in-progress file broke the shared repo: pytest 11 passed, pyright 0 in its own files (1 error in another author's hpoa_tsv.py at its run), check passed, run 67,204 edges (6,472 direct + 60,732 indirect), 0 failures. ORCHESTRATOR CLEAN-BOUNDARY VERIFICATION PENDING (entity agent mid-edit); a correction event will follow if combined verification disagrees. Framework mechanics recorded: published relations require a reader (assembly refuses dangling outputs - resolved by the view target); Selection.extract allows only one struct-navigation level (join-of-join needs an intermediate stage).",
+      "type": "revision.created",
+      "when": "2026-12-11 07:28"
+    },
+    "34bff026": {
+      "code": "B-7",
+      "id": "34bff026",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-7"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Variant identity slice (subagent-authored, orchestrator-verified): three narrow source relations over the present assets (UniProt variants, EVA ndjson via shipped readers; validated credible-set variants via parquet), variant_index derived relation declaring the coordinate identity (chromosome, position, ref, alt parsed from the stated variantId composition, caveated as a coordinate key not rsID/HGVS), variant record + binding. Build: 9,288,950 nodes across 4 components; 8,519,647 variant records vs 8,518,109 published (net +1,538: the release's inclusion validation is not re-run; pharmacogenomics excluded; VEP/predictor annotation not re-derivable - input/variant/* assets absent, finding 91b2f4e0). Gates re-verified by orchestrator: pytest 11 passed (full), pyright 0 errors. Follow-up review: confirm the binding states the over-assertion shortfall and the two cast() union bridges.",
+      "type": "revision.created",
+      "when": "2026-12-11 03:55"
+    },
+    "35589a35": {
+      "code": "P-6",
+      "id": "35589a35",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-4"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The disease namespace must settle cross-reference equivalence as well as label collisions; the two hierarchy guards are undeclared with an honest, quantified shortfall because they read the link graph, outside the resolution's field of view."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The disease namespace must settle cross-reference equivalence as well as label collisions; the two hierarchy guards are undeclared with an honest, quantified shortfall because they read the link graph, outside the resolution's field of view.",
+      "type": "proposal.created",
+      "when": "2026-12-11 03:35"
+    },
+    "3a24587e": {
+      "code": "P-15",
+      "id": "3a24587e",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-14"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Exact-count matches where the pinned sources state the merge faithfully; shortfalls and skips declared rather than faked; the release's distortions (dead MONDO branch, symbol invention, unscoped merge pollution) stated as limitations, not reproduced."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Exact-count matches where the pinned sources state the merge faithfully; shortfalls and skips declared rather than faked; the release's distortions (dead MONDO branch, symbol invention, unscoped merge pollution) stated as limitations, not reproduced.",
+      "type": "proposal.created",
+      "when": "2026-12-11 08:34"
+    },
+    "3d118297": {
+      "code": "P-22",
+      "id": "3d118297",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-21"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The pinned intermediates state the candidate universe faithfully; the model-execution layer and the training chain are outside the graph's argument and are declared as shortfalls, not faked."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The pinned intermediates state the candidate universe faithfully; the model-execution layer and the training chain are outside the graph's argument and are declared as shortfalls, not faked.",
+      "type": "proposal.created",
+      "when": "2026-12-11 15:04"
+    },
+    "3f481aef": {
+      "code": "F-21",
+      "id": "3f481aef",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Drug-family semantic issues: the mechanism chain's three evidential regimes include one whose curated ChEMBL data is undecodable (binary Postgres dump); the release's gate (0.80/0.70 confidences, stage exemptions, link-share 0.8, class-level collapse 20) is visible only in the kept view - the pinned report intermediate keeps 4,266 of 10,890 candidates and confidence is self-assessed by the extractor; pharmacogenomics: 4,879 drug mentions resolve to no accession under the declared case-folded exact-match policy (the release's _drug_name_lut, mirrored with 214 multi-molecule names), no isDirectTarget flag (OT inference over a dataset not re-derived), the phenotype lookup silently bounds the vocabulary (its unparsed dump is empty in this release), and the release's variant-identity explosion + phenotype-text replacement are declared non-reproduced (41,684 records vs 33,485 published - a declared grain difference). pharmacovigilance skipped: input/openfda absent; drug_warning skipped: built solely from the undecodable ChEMBL dump. Framework mechanics: DuckDB 2.0.1 cannot parse a paren-wrapped table function in a subquery (FROM (read_json_auto(...)) - ParserException aborting the whole build); over-declaring an Operation handle's result Nullable when runtime nullable_str_result computes STR pushes NullableComputedField downstream and breaks bindings."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "drug-family fixer report; build_report.json 183,292,746 nodes / 0 unresolved failures; drug_mechanism_evidence 10,890 + pharmacogenomics_evidence 41,684 published bindings"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Drug-family semantic issues: the mechanism chain's three evidential regimes include one whose curated ChEMBL data is undecodable (binary Postgres dump); the release's gate (0.80/0.70 confidences, stage exemptions, link-share 0.8, class-level collapse 20) is visible only in the kept view - the pinned report intermediate keeps 4,266 of 10,890 candidates and confidence is self-assessed by the extractor; pharmacogenomics: 4,879 drug mentions resolve to no accession under the declared case-folded exact-match policy (the release's _drug_name_lut, mirrored with 214 multi-molecule names), no isDirectTarget flag (OT inference over a dataset not re-derived), the phenotype lookup silently bounds the vocabulary (its unparsed dump is empty in this release), and the release's variant-identity explosion + phenotype-text replacement are declared non-reproduced (41,684 records vs 33,485 published - a declared grain difference). pharmacovigilance skipped: input/openfda absent; drug_warning skipped: built solely from the undecodable ChEMBL dump. Framework mechanics: DuckDB 2.0.1 cannot parse a paren-wrapped table function in a subquery (FROM (read_json_auto(...)) - ParserException aborting the whole build); over-declaring an Operation handle's result Nullable when runtime nullable_str_result computes STR pushes NullableComputedField downstream and breaks bindings.",
+      "type": "finding.created",
+      "when": "2026-12-11 15:04"
+    },
+    "42f6b63d": {
+      "code": "B-15",
+      "id": "42f6b63d",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-15"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified entity batch (subagent-authored, orchestrator-verified at a clean boundary): build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures. HPOA TSV adapter + 7 row-op routes composed via the entities fragment.",
+      "type": "revision.created",
+      "when": "2026-12-11 08:34"
+    },
+    "4a9f2075": {
+      "code": "B-20",
+      "id": "4a9f2075",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-20"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified interaction pair (subagent-authored, orchestrator-verified): counts confirmed in the 71,979,447-node / 31-component build with 0 failures; pytest 11 passed (full), pyright 0 errors, check clean. With this batch the graph covers ~33 of the release's 64 datasets in declared form.",
+      "type": "revision.created",
+      "when": "2026-12-11 10:16"
+    },
+    "4b3bc3e8": {
+      "code": "F-14",
+      "id": "4b3bc3e8",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Evidence-adapter batch semantic issues: the pinned clingen file states 3,733 rows vs the published 4,106 (snapshot drift + the release routes 104 invalid/98 unresolved-disease/6 unresolved-target rows to an unshipped excluded/ dir) and states Refuted/Disputed/No-Known-Disease-Relationship classifications on the same footing as positives - the release's 0.01-floor score policy is not reproduced here. Orphanet: this slice states every association (8,503) vs the published 6,784 - the release excludes six association types, 76 no-Ensembl-xref associations and dedupes; the release's 0.5 score for 'Not yet assessed' (367 rows) and its hardcoded germline+somatic alleleOrigins contradicting the source are not reproduced. Reactome: the human filter is identity-by-name (the release's decision, not the file's); transitive ancestors/descendants/paths are not derived. baseline_expression skipped: six aggregated intermediates decode but share no single schema (13 vs 15 columns) - a faithful union needs six differently-shaped sources projected to a common shape plus an 83M-row build (separate effort)."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "evidence-adapter agent report; clingen 3,733 / orphanet 8,503 / reactome 2,889+2,905 edges in build; published counts from croissant.json/metrics (reference only)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Evidence-adapter batch semantic issues: the pinned clingen file states 3,733 rows vs the published 4,106 (snapshot drift + the release routes 104 invalid/98 unresolved-disease/6 unresolved-target rows to an unshipped excluded/ dir) and states Refuted/Disputed/No-Known-Disease-Relationship classifications on the same footing as positives - the release's 0.01-floor score policy is not reproduced here. Orphanet: this slice states every association (8,503) vs the published 6,784 - the release excludes six association types, 76 no-Ensembl-xref associations and dedupes; the release's 0.5 score for 'Not yet assessed' (367 rows) and its hardcoded germline+somatic alleleOrigins contradicting the source are not reproduced. Reactome: the human filter is identity-by-name (the release's decision, not the file's); transitive ancestors/descendants/paths are not derived. baseline_expression skipped: six aggregated intermediates decode but share no single schema (13 vs 15 columns) - a faithful union needs six differently-shaped sources projected to a common shape plus an 83M-row build (separate effort).",
+      "type": "finding.created",
+      "when": "2026-12-11 08:34"
+    },
+    "4d6403e1": {
+      "code": "B-2",
+      "id": "4d6403e1",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-3"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared the target identity slice: ensembl_human_core asset (Ensembl 116 GRCh38 dump, pinned), headerless gz TSV adapter (positional decode, backslash-N nulls, declared-type casts, fail-on-mismatch), ensembl_gene + ensembl_seq_region source relations, canonical_chromosome_gene derived relation (join + declared canonical-chromosome scope), target record, binding keyed by Ensembl stable id, meta-graph catalogue target. Verified: pytest 11 passed (full gate), pyright 0 errors, ekatlas check reads the argument back clean, ekatlas run built 78,733 target nodes - exactly the row count of the published target dataset. Philosophy tests split into cheap always-on checks and EKATLAS_FULL_GATE opt-in blueprint checks.",
+      "type": "revision.created",
+      "when": "2026-12-11 03:13"
+    },
+    "4f7e110b": {
+      "code": "B-21",
+      "id": "4f7e110b",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-21"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified GO + enhancer batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 183,292,746 nodes / 33 components / 141,291,859 edges at that run). go_term exact; enhancer_to_gene a verified superset. Model-views and drug-family-fix batches were still in flight at this run; their slices are not all included in these totals.",
+      "type": "revision.created",
+      "when": "2026-12-11 15:02"
+    },
+    "54c0d03d": {
+      "code": "B-25",
+      "id": "54c0d03d",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-25"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified evidence-rest batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; build 183,905,623 nodes / 41 components / 141,291,859 edges). expression_atlas evidence declared from the aggregated intermediates after all. With this batch every dataset the mirror's present assets honestly support is declared; the remainder are credential-blocked (study, gwas study-index), format-blocked (chembl dump, Excel, PDF), volume-deferred (baseline_expression 83M union, gene_burden AZ/Genebass), or derived-only (gene_sets, clinical_target, literature corpus absent).",
+      "type": "revision.created",
+      "when": "2026-12-11 15:34"
+    },
+    "56dc0c19": {
+      "code": "F-19",
+      "id": "56dc0c19",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The released enhancer_to_gene dataset's MD5 intervalId repeats 2,246 times in the published data, while the declared composition key (file accession, chromosome, start, end, Ensembl gene id, gene symbol as stated) is unique on in-bounds rows (0 repeats, measured) - the release's own identity surrogate collides where the sources do not. go.obo is OBO text (48,340 Term + 11 Typedef stanzas, ids unique across all stanzas; 10,248 obsolete kept, as the release keeps them). The rE2G score-bounds selection [0.6, 1.0] is the release's closed-interval policy with no justification stated; the release's further exclusions (unresolved target/biosample/interval type) account for the +822,037 superset over published (49,621,622 vs 48,799,585; every published row verified to match an in-bounds pinned row on accession/interval/gene/type with identical score). The rE2G files' extension '.bed.gz' lies - they are gzipped headered TSVs; the release's MD5 key omits the gene symbol because the files state one Ensembl id under a second symbol."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "go+enhancer agent report; build/meta_graph.json go_term=48,340 enhancer_to_gene=49,621,622; published counts from croissant.json (reference only)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The released enhancer_to_gene dataset's MD5 intervalId repeats 2,246 times in the published data, while the declared composition key (file accession, chromosome, start, end, Ensembl gene id, gene symbol as stated) is unique on in-bounds rows (0 repeats, measured) - the release's own identity surrogate collides where the sources do not. go.obo is OBO text (48,340 Term + 11 Typedef stanzas, ids unique across all stanzas; 10,248 obsolete kept, as the release keeps them). The rE2G score-bounds selection [0.6, 1.0] is the release's closed-interval policy with no justification stated; the release's further exclusions (unresolved target/biosample/interval type) account for the +822,037 superset over published (49,621,622 vs 48,799,585; every published row verified to match an in-bounds pinned row on accession/interval/gene/type with identical score). The rE2G files' extension '.bed.gz' lies - they are gzipped headered TSVs; the release's MD5 key omits the gene symbol because the files state one Ensembl id under a second symbol.",
+      "type": "finding.created",
+      "when": "2026-12-11 15:02"
+    },
+    "5dd04986": {
+      "code": "F-5",
+      "id": "5dd04986",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The reference xref coalescing pass has five guardrails beyond the two equivalence arms: merge-prefix scoping (efo/mondo/hp/orphanet/oba only), hub cap 40, bridge-group dropout, a subclass-ancestor guard, and a measurement-branch guard at EFO_0001444. The first three are declarable in the resolution's field of view and are declared; the last two read the graph of links, which a term-annotation operation cannot see. Without them the namespace diverges from the published one by exactly 10 terms (9 ancestor-guarded pairs incl. EFO_0005288/MONDO_0005061; 1 measurement pair EFO_0803536/MONDO_0005301 - EFO_0803536 sits under the measurement branch, 25,456 terms do). Verified: the declared build yields 46,278 disease terms; the published CURIE set (46,288) is a strict superset - 0 asserted terms are absent from the release."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "research/xref_emitter_test.py + research/xref_missing_diag.py over the pinned efo_otar_slim.json; build/meta_graph.json total_nodes=125,011; pipeline/pts/src/pts/transformers/disease/coalescing.py annotate_xref_duplicates"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The reference xref coalescing pass has five guardrails beyond the two equivalence arms: merge-prefix scoping (efo/mondo/hp/orphanet/oba only), hub cap 40, bridge-group dropout, a subclass-ancestor guard, and a measurement-branch guard at EFO_0001444. The first three are declarable in the resolution's field of view and are declared; the last two read the graph of links, which a term-annotation operation cannot see. Without them the namespace diverges from the published one by exactly 10 terms (9 ancestor-guarded pairs incl. EFO_0005288/MONDO_0005061; 1 measurement pair EFO_0803536/MONDO_0005301 - EFO_0803536 sits under the measurement branch, 25,456 terms do). Verified: the declared build yields 46,278 disease terms; the published CURIE set (46,288) is a strict superset - 0 asserted terms are absent from the release.",
+      "type": "finding.created",
+      "when": "2026-12-11 03:35"
+    },
+    "5e0d0180": {
+      "code": "B-23",
+      "id": "5e0d0180",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-23"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified drug-family batch (original author + fixer; orchestrator-verified via build_report: 183,292,746 nodes, 0 unresolved failures, both drug bindings published; fixer's final gates: pytest 11 full, pyright 0, check clean, run 0 failures). Root-cause fixes: array_join/concat handle types retyped to the runtime-computed nullability; jsonl_records adapter's paren-wrapped read_json subquery removed. drug_mechanism_evidence 10,890; pharmacogenomics_evidence 41,684.",
+      "type": "revision.created",
+      "when": "2026-12-11 15:04"
+    },
+    "60619f54": {
+      "code": "B-10",
+      "id": "60619f54",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-10"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared and verified the first evidence slices (subagent-authored, orchestrator-verified): 9,383,183 nodes across 9 components (target 78,733, disease 46,278, transcript 644,292, variant 8,519,647, drug 16,037, sequence_term 2,620, mouse_phenotype 67,242, intogen 4,478, gene2phenotype 3,856). Gates re-verified at a clean boundary: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Framework frictions recorded for future slices: read_csv_auto fails on 7-file glob sniffing (per-file members instead); snake_case attribute splitting (g2p_id needs name pinning); concat has no typed Operation handle (wrapped shipped spec); source-contract identity must spell the file's column name.",
+      "type": "revision.created",
+      "when": "2026-12-11 04:22"
+    },
+    "62e566ee": {
+      "code": "B-29",
+      "id": "62e566ee",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-29"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified ChEMBL wave (subagent-authored, orchestrator-verified at a clean boundary): build RC=0, 270,796,484 nodes / 48 components / 141,291,859 edges, 0 unresolved; delta exact (+2,750,543 = 2,747,958 + 2,009 + 576); pyright 0; check clean; the tmp_path end-to-end test's two concurrent-run failures proven race-induced (clean-room repro succeeded) and the uncontended single-test re-run passed (1 passed in 591.66s). COVERAGE: 49 of 64 datasets declared and built.",
+      "type": "revision.created",
+      "when": "2026-12-11 19:39"
+    },
+    "66a58da6": {
+      "code": "F-22",
+      "id": "66a58da6",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Clinical-family asset facts: aact.zip holds a 2.5GB binary PostgreSQL dump plus zero-byte placeholders (the trial extraction the release reads is NOT decodable from it - the decodable aact_trial_extraction_v2 parquet is used instead); ema_medicines.xlsx (EMA) and pmda.pdf (PMDA) have no shipped reader - providers skipped with shortfalls stated. Identity decisions: declared provider-and-key compositions for report records; drugId|diseaseId for indication pairs; no hash surrogates; source's own keys where stated (trial id, text_sha256, label/text, application_number, the study-mapping's five-column composition). Policy shortfalls stated as limitations, not re-derived: the stage-rank table, QC blocklist, 0.8 link-confidence threshold, and the FDA row filter."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "clinical-family agent interim report; source/input/clinical_report/ listing; ekatlas workflow plan showing ttd_text.ttd_indications, zip_json_doc_array.drugs_at_fda_applications, source.aact_trial_extractions, source.clinical_report_study_mappings, derived_relation.clinical_indication_pairs"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Clinical-family asset facts: aact.zip holds a 2.5GB binary PostgreSQL dump plus zero-byte placeholders (the trial extraction the release reads is NOT decodable from it - the decodable aact_trial_extraction_v2 parquet is used instead); ema_medicines.xlsx (EMA) and pmda.pdf (PMDA) have no shipped reader - providers skipped with shortfalls stated. Identity decisions: declared provider-and-key compositions for report records; drugId|diseaseId for indication pairs; no hash surrogates; source's own keys where stated (trial id, text_sha256, label/text, application_number, the study-mapping's five-column composition). Policy shortfalls stated as limitations, not re-derived: the stage-rank table, QC blocklist, 0.8 link-confidence threshold, and the FDA row filter.",
+      "type": "finding.created",
+      "when": "2026-12-11 15:20"
+    },
+    "68683046": {
+      "code": "F-16",
+      "id": "68683046",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The validated credible-set intermediates are referentially exact against the published datasets (5,985,854 records, id sets identical; 141,221,750 memberships, pair keys unique, 0 orphans both ways) - the published-vs-intermediate divergence is entirely POST-VALIDATION ANNOTATION: qualityControls gains REPLICATED (4,232,162 rows) + TRANS_QTL (17,665), confidence gains 4 published buckets (null throughout the pinned index), 35,042,254 rescaled effect-size values and 15,657,226 gnomAD EAF fills are computed downstream of the validated data. The study index (studyId to diseaseIds/pubmedId) remains an asset gap stated in the record limitations. Framework mechanics: Definition.identity must name the source column names, not the Python attributes; two source relations over one asset compose fine; edge files belong under the source-node directory."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "credible-set agent report; per-column EXCEPT-verification over output/credible_set and output/credible_set_variant (reference only); build 38,045,288 nodes / 141,291,859 edges with exact deltas"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The validated credible-set intermediates are referentially exact against the published datasets (5,985,854 records, id sets identical; 141,221,750 memberships, pair keys unique, 0 orphans both ways) - the published-vs-intermediate divergence is entirely POST-VALIDATION ANNOTATION: qualityControls gains REPLICATED (4,232,162 rows) + TRANS_QTL (17,665), confidence gains 4 published buckets (null throughout the pinned index), 35,042,254 rescaled effect-size values and 15,657,226 gnomAD EAF fills are computed downstream of the validated data. The study index (studyId to diseaseIds/pubmedId) remains an asset gap stated in the record limitations. Framework mechanics: Definition.identity must name the source column names, not the Python attributes; two source relations over one asset compose fine; edge files belong under the source-node directory.",
+      "type": "finding.created",
+      "when": "2026-12-11 09:00"
+    },
+    "6d4cee8f": {
+      "code": "P-24",
+      "id": "6d4cee8f",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-23"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Provider grain mixing stated, not hidden; semi-structured TTD blocks and zip JSON arrays decoded by faithful adapters that fail on unexpected shapes; the unreadable providers (EMA Excel, PMDA PDF, AACT registry dump) and the release's stage-rank/QC/link-threshold policies are declared shortfalls, never faked."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Provider grain mixing stated, not hidden; semi-structured TTD blocks and zip JSON arrays decoded by faithful adapters that fail on unexpected shapes; the unreadable providers (EMA Excel, PMDA PDF, AACT registry dump) and the release's stage-rank/QC/link-threshold policies are declared shortfalls, never faked.",
+      "type": "proposal.created",
+      "when": "2026-12-11 15:27"
+    },
+    "6e51b113": {
+      "code": "F-13",
+      "id": "6e51b113",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Entity batch semantic issues, measured: disease_phenotype's released join drops 116k ORPHA-file annotations on an ORPHA-vs-'Orphanet:' xref spelling mismatch (published rows are OMIM/DECIPHER only); disease_hpo publishes hasAlternativeId-derived 'obsoleteTerms' that are not the source's deprecated flags and its 'HPO subset' name covers 10+ embedded ontologies; homology's 13-species whitelist is substantive (human tables span 100+ species) and the release invents query symbols for homologue genes plus a positional 'priority score' - neither reproduced. Framework: DuckDB 2.0.1 disables single-arrow lambdas and sqlglot cannot emit the new form, so shipped transform_items/drop_null_items are unusable (array flattening moved into row ops)."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "entity batch agent report; build/meta_graph.json counts (biosample 35,594 exact; disease_hpo 32,180 exact; homology 3,817,240 exact; disease_phenotype 144,654 vs 168,445 declared shortfall)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Entity batch semantic issues, measured: disease_phenotype's released join drops 116k ORPHA-file annotations on an ORPHA-vs-'Orphanet:' xref spelling mismatch (published rows are OMIM/DECIPHER only); disease_hpo publishes hasAlternativeId-derived 'obsoleteTerms' that are not the source's deprecated flags and its 'HPO subset' name covers 10+ embedded ontologies; homology's 13-species whitelist is substantive (human tables span 100+ species) and the release invents query symbols for homologue genes plus a positional 'priority score' - neither reproduced. Framework: DuckDB 2.0.1 disables single-arrow lambdas and sqlglot cannot emit the new form, so shipped transform_items/drop_null_items are unusable (array flattening moved into row ops).",
+      "type": "finding.created",
+      "when": "2026-12-11 08:34"
+    },
+    "71a14f32": {
+      "code": "P-28",
+      "id": "71a14f32",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-27"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The re2g precedent proved filename-positional identity declarable; the slice states every hit call the files state and declares the release's Positive/Negative-Hit filtering, curated-study scope and disease expansion as the published-vs-stated gap, plus the measured 32-group collapse without tie-breaker."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The re2g precedent proved filename-positional identity declarable; the slice states every hit call the files state and declares the release's Positive/Negative-Hit filtering, curated-study scope and disease expansion as the published-vs-stated gap, plus the measured 32-group collapse without tie-breaker.",
+      "type": "proposal.created",
+      "when": "2026-12-11 17:36"
+    },
+    "741c85ce": {
+      "code": "F-17",
+      "id": "741c85ce",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Target-annotation semantic issues: the release's '-1 = dependency' coding for DepMap is policy the files do not state (not applied); tractability bucket meanings (SM/AB/PR/OC codes) live only in column headers; aopwiki eventId is null on 78/227 rows and 173/227 are flagged not-human-applicable; mouse_pheno_scores carries an unnamed trailing column (unread); DepMap Model/Omics files unread. target_prioritisation's published 78,733 per-target rows are not re-derivable: the inputs (28 weighted MP terms + 568 UniProt SL terms = 596 reference entries) carry no target keys, and the 18-feature composite is policy. The 11 off-canonical-chromosome tractability genes are precisely the release's drops (set equality verified). Framework: the framework supplies one record per row - colliding keys are not merged, so adverse-event dedup is an explicit distinct()."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "target-annotation agent report; build 71,979,447 nodes (exact delta arithmetic over 38,045,288 + interaction batches + 550,504); published counts from croissant.json (reference only)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Target-annotation semantic issues: the release's '-1 = dependency' coding for DepMap is policy the files do not state (not applied); tractability bucket meanings (SM/AB/PR/OC codes) live only in column headers; aopwiki eventId is null on 78/227 rows and 173/227 are flagged not-human-applicable; mouse_pheno_scores carries an unnamed trailing column (unread); DepMap Model/Omics files unread. target_prioritisation's published 78,733 per-target rows are not re-derivable: the inputs (28 weighted MP terms + 568 UniProt SL terms = 596 reference entries) carry no target keys, and the 18-feature composite is policy. The 11 off-canonical-chromosome tractability genes are precisely the release's drops (set equality verified). Framework: the framework supplies one record per row - colliding keys are not merged, so adverse-event dedup is an explicit distinct().",
+      "type": "finding.created",
+      "when": "2026-12-11 10:11"
+    },
+    "782a98eb": {
+      "code": "B-8",
+      "id": "782a98eb",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-8"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared and verified the drug identity slice (subagent-authored, orchestrator-verified): 16,037 drug records vs 19,402 published (82.7%), the 3,365 shortfall being molecules qualifying only through the excluded criteria; build 9,304,987 nodes across 5 components. Gates re-verified: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Follow-ups queued: the variant binding still lacks its over-assertion Limitation.",
+      "type": "revision.created",
+      "when": "2026-12-11 04:07"
+    },
+    "7b106f49": {
+      "code": "F-26",
+      "id": "7b106f49",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The ChEMBL asset (input/chembl/chembl.tar.gz) contains chembl_37_postgresql.dmp in PostgreSQL CUSTOM-FORMAT BINARY (PGDMP magic verified) nested inside another tar; decoding it requires pg_restore, and no PostgreSQL tools exist in this environment. chembl_bioactivity, drug_warning and gene_sets' ChEMBL third therefore remain blocked unless PostgreSQL installation is authorized (a system change) - the feasibility probe's answer for the user decision."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "tar listing + PGDMP magic bytes via tar xzOf | od; command -v psql pg_restore empty"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The ChEMBL asset (input/chembl/chembl.tar.gz) contains chembl_37_postgresql.dmp in PostgreSQL CUSTOM-FORMAT BINARY (PGDMP magic verified) nested inside another tar; decoding it requires pg_restore, and no PostgreSQL tools exist in this environment. chembl_bioactivity, drug_warning and gene_sets' ChEMBL third therefore remain blocked unless PostgreSQL installation is authorized (a system change) - the feasibility probe's answer for the user decision.",
+      "type": "finding.created",
+      "when": "2026-12-11 17:36"
+    },
+    "7dd3c369": {
+      "code": "P-1",
+      "id": "7dd3c369",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "BEGIN-1"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "User direction 2026-12-11: re-derive the release without rerunning upstream computation that produces the primary inputs; using output/ as an asset would invalidate the reimagination because a release cannot be reproduced by referencing itself"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "User direction 2026-12-11: re-derive the release without rerunning upstream computation that produces the primary inputs; using output/ as an asset would invalidate the reimagination because a release cannot be reproduced by referencing itself",
+      "type": "proposal.created",
+      "when": "2026-12-11 02:33"
+    },
+    "7dfb2c90": {
+      "code": "F-1",
+      "id": "7dfb2c90",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The otp-26.12 release under source/ has three layers: 64 published parquet datasets in output/ (entity tables like target/disease/variant, evidence_* tables per data source, association_overall/by_datatype/by_datasource x direct/indirect), 20 primary-source directories in input/ (60GB), and machine-readable release metadata (croissant.json with per-dataset descriptions, manifest.json, release_data_integrity, metrics.parquet). Association rows carry diseaseId/targetId/aggregationType/associationScore/evidenceCount/timeseries/currentNovelty."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "ls source/output (64 dirs), duckdb DESCRIBE on first parquet of association_overall_direct/target/disease/variant/drug_molecule/study/evidence_intogen, croissant.json recordSet list of 64 descriptions"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The otp-26.12 release under source/ has three layers: 64 published parquet datasets in output/ (entity tables like target/disease/variant, evidence_* tables per data source, association_overall/by_datatype/by_datasource x direct/indirect), 20 primary-source directories in input/ (60GB), and machine-readable release metadata (croissant.json with per-dataset descriptions, manifest.json, release_data_integrity, metrics.parquet). Association rows carry diseaseId/targetId/aggregationType/associationScore/evidenceCount/timeseries/currentNovelty.",
+      "type": "finding.created",
+      "when": "2026-12-11 02:30"
+    },
+    "89b69e84": {
+      "code": "B-6",
+      "id": "89b69e84",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-7"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared and verified the transcript identity slice: build now 769,303 nodes = 78,733 targets + 46,278 diseases + 644,292 transcripts - the transcript count matches the published dataset exactly. Gates: pytest 11 passed (full), pyright 0 errors, no unresolved failures.",
+      "type": "revision.created",
+      "when": "2026-12-11 03:37"
+    },
+    "8d5d6c53": {
+      "code": "P-8",
+      "id": "8d5d6c53",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-7"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The intermediate is the given asset the consortium's own machinery produced; the slice re-declares three of the four code criteria honestly and states every exclusion rather than re-running name-based identity or reproducing the stage-fold distortions."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The intermediate is the given asset the consortium's own machinery produced; the slice re-declares three of the four code criteria honestly and states every exclusion rather than re-running name-based identity or reproducing the stage-fold distortions.",
+      "type": "proposal.created",
+      "when": "2026-12-11 04:07"
+    },
+    "8e1d7057": {
+      "code": "P-5",
+      "id": "8e1d7057",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-3"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The disease namespace is scoped from the pinned EFO-OTAR-slim graph: liveness from the source's own meta, same-label collisions settled by the curated ontology priority. The cross-reference-equivalence pass is declared next; until then the binding states the coverage shortfall rather than hiding it."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The disease namespace is scoped from the pinned EFO-OTAR-slim graph: liveness from the source's own meta, same-label collisions settled by the curated ontology priority. The cross-reference-equivalence pass is declared next; until then the binding states the coverage shortfall rather than hiding it.",
+      "type": "proposal.created",
+      "when": "2026-12-11 03:24"
+    },
+    "91b2f4e0": {
+      "code": "F-6",
+      "id": "91b2f4e0",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The variant dataset cannot be fully re-derived from the mirror: all input/variant/* reference and annotation assets (reference FASTA/GFF3, GERP bigWigs, VEP cache, protein_function_predictions, AlphaMissense, LOFTEE human_ancestor, gnomAD, GPN-Star, FoldX, lof_curation) are absent \u2014 fetch_input.sh never fetched them; only intermediate/variant/foldx survives. Re-derivable variant row sources that ARE present: input/evidence/uniprot_variants.json.gz, input/evidence/eva.json.gz, input/pharmacogenetics/*, intermediate/validated/credible_set_variant/. A variant slice must therefore declare its coverage shortfall honestly: rows from the present sources, without the VEP/predictor annotation the published dataset carries."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "research/core-entities.md section 3 (variant) asset table with GAP rows; ls source/input/ (no variant/ dir); ls source/intermediate/variant/ (foldx only)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The variant dataset cannot be fully re-derived from the mirror: all input/variant/* reference and annotation assets (reference FASTA/GFF3, GERP bigWigs, VEP cache, protein_function_predictions, AlphaMissense, LOFTEE human_ancestor, gnomAD, GPN-Star, FoldX, lof_curation) are absent \u2014 fetch_input.sh never fetched them; only intermediate/variant/foldx survives. Re-derivable variant row sources that ARE present: input/evidence/uniprot_variants.json.gz, input/evidence/eva.json.gz, input/pharmacogenetics/*, intermediate/validated/credible_set_variant/. A variant slice must therefore declare its coverage shortfall honestly: rows from the present sources, without the VEP/predictor annotation the published dataset carries.",
+      "type": "finding.created",
+      "when": "2026-12-11 03:38"
+    },
+    "91e4a04e": {
+      "code": "B-12",
+      "id": "91e4a04e",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-12"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Implemented the composition-fragment refactor and launched the parallel fan-out: download agent (missing mirror assets), evidence-adapter agent (clingen/orphanet/reactome/baseline_expression), entity agent (biosample/disease_hpo/disease_phenotype/homology/gene_sets), alongside the still-running evidence batch 2. Four agents, zero shared edit surfaces.",
+      "type": "revision.created",
+      "when": "2026-12-11 06:01"
+    },
+    "97432344": {
+      "code": "P-17",
+      "id": "97432344",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-16"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The variant record gains its first declared annotation properties; every selection policy and deviation from the release is stated; the unreachable published variantEffect (VEP/GERP/LOFTEE/FoldX/GPN-Star/gnomAD) is enumerated as tool/asset requirements, not faked."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The variant record gains its first declared annotation properties; every selection policy and deviation from the release is stated; the unreachable published variantEffect (VEP/GERP/LOFTEE/FoldX/GPN-Star/gnomAD) is enumerated as tool/asset requirements, not faked.",
+      "type": "proposal.created",
+      "when": "2026-12-11 08:35"
+    },
+    "974867b5": {
+      "code": "B-19",
+      "id": "974867b5",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-19"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified target-annotation batch (subagent-authored, orchestrator-verified via build_report): 71,979,447 nodes / 31 components expected / 141,291,859 edges, 0 failures; pytest 11 passed (full), pyright 0 errors, check clean. The interaction batch's records (11,613,440 + 21,770,215) are confirmed present in the same build by exact delta arithmetic; its final report is pending.",
+      "type": "revision.created",
+      "when": "2026-12-11 10:11"
+    },
+    "978d9105": {
+      "code": "B-4",
+      "id": "978d9105",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-5"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared and verified the label-coalescing slice: curie value operation + emitter, supersede_label_collisions relation operation + emitter (mondo<efo<oba<orphanet<hp<other priority, CURIE tie-break stated), live_ontology_term / label_resolved_ontology_term / coalesced_ontology_term derived relations, disease record + binding. Gates: pytest 11 passed (full), pyright 0 errors, ekatlas check composes 2 records / 4 source relations / 4 derived relations / 2 bindings with no review notes; ekatlas run built 126,618 nodes (78,733 target + 47,885 disease). Independent verification: build count equals a duckdb simulation of the declared semantics (48,049 live - 164 label-superseded), and the published disease CURIE set (46,288) is a strict subset - the 1,597-term difference is the cross-reference pass, stated as the binding's coverage shortfall.",
+      "type": "revision.created",
+      "when": "2026-12-11 03:24"
+    },
+    "9c82ed96": {
+      "code": "B-26",
+      "id": "9c82ed96",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-26"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified baseline_expression batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run BUILD_EXIT=0, 0 unresolved failures; build 267,534,351 nodes, baseline_expression records 83,628,728 = exact measured union). With this slice 42 of 64 datasets are declared; the remainder are credential-, format-, corpus- or derivation-blocked except the remainder batch in flight (clinical_target, chemical_probe, gene_sets).",
+      "type": "revision.created",
+      "when": "2026-12-11 15:59"
+    },
+    "9e02ad61": {
+      "code": "F-10",
+      "id": "9e02ad61",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Evidence batch 2 semantic issues, measured: EVA states no score column at all (the release's significance-x-confidence scoring is policy the source never carries); PanelApp states 8,807 red rows the published dataset drops; COSMIC resourceScore spans 0.25-1.0 with no documented provenance; IMPC scores are 0-100 similarity with no direction stated; UniProt targetModulation is constant on every row. Declared-key collisions exist (eva 1,029, cosmic 6,665, cbio 460, uniprot 27) - stated as limitations, never sha1-over-labels reproduced. Skips with reasons: clingen (preamble rows defeat header sniffing), orphanet (XML), crispr_screen (single-object JSON; per-study identity lives in filenames), gene_burden AZ/Genebass (88M/334M rows - impractical), impc .rpt files (reader fails). Framework finding: DuckDB concat() ignores NULLs, so composed keys with missing parts shorten silently instead of nulling."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "evidence batch 2 agent report; research/evidence-genetics.md + evidence-functional.md; build 28,014,641 nodes / 17 components verified by orchestrator"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Evidence batch 2 semantic issues, measured: EVA states no score column at all (the release's significance-x-confidence scoring is policy the source never carries); PanelApp states 8,807 red rows the published dataset drops; COSMIC resourceScore spans 0.25-1.0 with no documented provenance; IMPC scores are 0-100 similarity with no direction stated; UniProt targetModulation is constant on every row. Declared-key collisions exist (eva 1,029, cosmic 6,665, cbio 460, uniprot 27) - stated as limitations, never sha1-over-labels reproduced. Skips with reasons: clingen (preamble rows defeat header sniffing), orphanet (XML), crispr_screen (single-object JSON; per-study identity lives in filenames), gene_burden AZ/Genebass (88M/334M rows - impractical), impc .rpt files (reader fails). Framework finding: DuckDB concat() ignores NULLs, so composed keys with missing parts shorten silently instead of nulling.",
+      "type": "finding.created",
+      "when": "2026-12-11 06:16"
+    },
+    "9f3bddd9": {
+      "code": "B-22",
+      "id": "9f3bddd9",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-22"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified model-views batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 183,292,746 nodes / 36 components / 141,291,859 edges, l2g_prediction 61,590,763). Split statistics stated as facts, not recomputed. Declaration-only batch: shipped parquet readers suffice, fragment empty.",
+      "type": "revision.created",
+      "when": "2026-12-11 15:04"
+    },
+    "a53fc85b": {
+      "code": "P-29",
+      "id": "a53fc85b",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-28"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Route 3 (structuralAlerts) closed honestly - not the contract; Route 1 kept fidelity to the pinned bytes; Route 2 (sqlite) never needed. Identities: declared compositions with measured uniqueness, no hash surrogates."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Route 3 (structuralAlerts) closed honestly - not the contract; Route 1 kept fidelity to the pinned bytes; Route 2 (sqlite) never needed. Identities: declared compositions with measured uniqueness, no hash surrogates.",
+      "type": "proposal.created",
+      "when": "2026-12-11 19:39"
+    },
+    "ad30aba3": {
+      "code": "B-5",
+      "id": "ad30aba3",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-6"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared and verified the cross-reference coalescing slice: relation operation with merge-prefix scoping, namespace folding, identity/exclusion lists, direct-xref arm, fanout-capped fine-xref arm with exact-name corroboration, bridge dropout and priority survivor; generic RowOperationRouter composes both row operations; disease count now 46,278 (build 125,011 nodes), published set a strict superset. Gates: pytest 11, pyright 0, no unresolved failures.",
+      "type": "revision.created",
+      "when": "2026-12-11 03:35"
+    },
+    "b3b00d3b": {
+      "code": "F-27",
+      "id": "b3b00d3b",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The pinned ChEMBL PGDMP dump IS decodable without system changes: a user-local micromamba + conda-forge PostgreSQL 19.0 environment restores it table-by-table (pg_restore --no-owner -t), and an in-graph adapter stages the dump, restores each declared table into a per-table scratch cluster (stable port + own socket dir), exports typed Parquet via DuckDB's postgres scanner, and verifies row counts - 15 read tables decoded (activities 24,527,044 ... variant_sequences 2,836). Also measured: the chembl_molecule intermediate's structuralAlerts (PAINS, 69,926 of 2,921,148 molecules) are NOT the drug_warning contract (ChEMBL's curated drug_warning/warning_refs tables); Ensembl 116's gene-level UniProt accessions live in Uniprot_gn, while the release's bioactivity resolution used the target dataset's proteinIds including obsolete UniProt - the \u22127,522-row gap; ChEMBL references ship as three positional parallel arrays; drug_warning's raw 2,304 rows merge to the published 2,009 under the release's declared dedup (lowest warning_id per group)."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "chembl agent final report; modules/chembl_dump.py + composition/chembl.py (13 row-op routes); build 270,796,484 nodes / 48 components / RC=0; drug_warning 2,009 verified exact against the mirror; clean-room repro succeeded + uncontended single-test re-run 1 passed in 591.66s"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The pinned ChEMBL PGDMP dump IS decodable without system changes: a user-local micromamba + conda-forge PostgreSQL 19.0 environment restores it table-by-table (pg_restore --no-owner -t), and an in-graph adapter stages the dump, restores each declared table into a per-table scratch cluster (stable port + own socket dir), exports typed Parquet via DuckDB's postgres scanner, and verifies row counts - 15 read tables decoded (activities 24,527,044 ... variant_sequences 2,836). Also measured: the chembl_molecule intermediate's structuralAlerts (PAINS, 69,926 of 2,921,148 molecules) are NOT the drug_warning contract (ChEMBL's curated drug_warning/warning_refs tables); Ensembl 116's gene-level UniProt accessions live in Uniprot_gn, while the release's bioactivity resolution used the target dataset's proteinIds including obsolete UniProt - the \u22127,522-row gap; ChEMBL references ship as three positional parallel arrays; drug_warning's raw 2,304 rows merge to the published 2,009 under the release's declared dedup (lowest warning_id per group).",
+      "type": "finding.created",
+      "when": "2026-12-11 19:39"
+    },
+    "c012e9be": {
+      "code": "F-3",
+      "id": "c012e9be",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The disease namespace's identity resolution is OT's densest policy: 57,990 CLASS nodes (9,941 source-deprecated) coalesce to 46,288 published terms via two ordered passes. Pass 1 merges identical lowercased labels across ontologies, survivor = curated priority (mondo 1 < efo 2 < oba 3 < orphanet 4 < hp 100 < other 99); pass 2 merges cross-ontology xref equivalents (direct cross-reference arm, no hierarchy guard; shared fine-grained xref + exact name arm, with hierarchy guard, fan-out cap 40, merge prefixes efo/mondo/hp/orphanet/oba only, and a measurement-branch guard at EFO_0001444). Losers are marked deprecated with IAO_0100001 pointers; chains resolve to the first live term, ambiguities left unresolved and only logged; merged-away synonyms/labels are donated to survivors. The priority table and the cap are policy; the xref pass docstring documents its guardrails with issue references, but the priority table appears in no release doc. Tie-breaks within equal prefix rank depend on sort stability."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "pipeline/pts/src/pts/transformers/disease/coalescing.py (798 lines: _ONTOLOGY_WEIGHTS, _MERGE_PREFIXES, _MAX_XREF_FANOUT=40, MEASUREMENT, annotate_name_duplicates, annotate_xref_duplicates, resolve_replacement_chains, absorb_obsolete_content); disease.py n_clean filter; efo_otar_slim.json counts verified via duckdb (57,993 nodes, 9,941 deprecated, 71,270 edges)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The disease namespace's identity resolution is OT's densest policy: 57,990 CLASS nodes (9,941 source-deprecated) coalesce to 46,288 published terms via two ordered passes. Pass 1 merges identical lowercased labels across ontologies, survivor = curated priority (mondo 1 < efo 2 < oba 3 < orphanet 4 < hp 100 < other 99); pass 2 merges cross-ontology xref equivalents (direct cross-reference arm, no hierarchy guard; shared fine-grained xref + exact name arm, with hierarchy guard, fan-out cap 40, merge prefixes efo/mondo/hp/orphanet/oba only, and a measurement-branch guard at EFO_0001444). Losers are marked deprecated with IAO_0100001 pointers; chains resolve to the first live term, ambiguities left unresolved and only logged; merged-away synonyms/labels are donated to survivors. The priority table and the cap are policy; the xref pass docstring documents its guardrails with issue references, but the priority table appears in no release doc. Tie-breaks within equal prefix rank depend on sort stability.",
+      "type": "finding.created",
+      "when": "2026-12-11 03:18"
+    },
+    "c0b95193": {
+      "code": "F-4",
+      "id": "c0b95193",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Label-collision resolution is a small fraction of OT's disease coalescing: only 164 terms (of 48,049 live) are superseded by identical labels, while the published namespace (46,288) removes 1,761 in total - the cross-reference-equivalence pass carries ~1,597 of the work. Verified: the ekatlas build's disease count (47,885 = 48,049 - 164) matches an independent duckdb simulation of the declared priority semantics exactly, and the published disease CURIE set is a strict subset (0 published ids missing; overlap 46,288). Two semantic issues: (1) OT's tie-break within equal ontology priority is left to its sort's stability - unspecified and potentially unstable; the declaration states CURIE order instead. (2) The priority table (mondo<efo<oba<orphanet<hp<other) is consortium policy stated nowhere in the release, yet decides which term survives every collision."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "duckdb simulation over efo_otar_slim.json (live=48,049; superseded=164; collided survivors=164); build/meta_graph.json total_nodes=126,618 (78,733 target + 47,885 disease); set comparison vs output/disease/00000000.parquet: mine=47,885, pub=46,288, pub_not_in_mine=0, overlap=46,288; coalescing.py annotate_name_duplicates"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Label-collision resolution is a small fraction of OT's disease coalescing: only 164 terms (of 48,049 live) are superseded by identical labels, while the published namespace (46,288) removes 1,761 in total - the cross-reference-equivalence pass carries ~1,597 of the work. Verified: the ekatlas build's disease count (47,885 = 48,049 - 164) matches an independent duckdb simulation of the declared priority semantics exactly, and the published disease CURIE set is a strict subset (0 published ids missing; overlap 46,288). Two semantic issues: (1) OT's tie-break within equal ontology priority is left to its sort's stability - unspecified and potentially unstable; the declaration states CURIE order instead. (2) The priority table (mondo<efo<oba<orphanet<hp<other) is consortium policy stated nowhere in the release, yet decides which term survives every collision.",
+      "type": "finding.created",
+      "when": "2026-12-11 03:24"
+    },
+    "c11135a0": {
+      "code": "F-18",
+      "id": "c11135a0",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Interaction semantic issues, measured: the released interaction dataset has no primary key and asymmetrically duplicates export-family pairs; the released interaction_evidence carries a PK the sources do not state. The two STRING files agree on pair sets and combined scores (0 disagreements verified) but differ on channel values (7 channels from the detailed file, homology only in the full file). intact/reactome/signor are source_database labels inside one IntAct export with null scores as stated. The UniProt id-mapping (269,923 Ensembl rows; 4,513 multi-mapping accessions; 24 dup pairs) was checked but NOT declared: records keep source-native identity and the assembler rejects unconsumed published projections - the release's resolution is stated as a binding shortfall. 180 statements / 309 entries without a second interactor are excluded by a declared drop_null filter. Framework: DuckDB concat() ignores NULLs so missing key parts vanish silently; the shipped csv reader cannot auto-detect space delimiters; union shapes validate by (name, logical type) at runtime."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "interaction agent final report; build 71,979,447 nodes / 31 components / 141,291,859 edges confirmed by orchestrator (interaction 11,613,440 + evidence 21,770,215 present by exact delta arithmetic)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Interaction semantic issues, measured: the released interaction dataset has no primary key and asymmetrically duplicates export-family pairs; the released interaction_evidence carries a PK the sources do not state. The two STRING files agree on pair sets and combined scores (0 disagreements verified) but differ on channel values (7 channels from the detailed file, homology only in the full file). intact/reactome/signor are source_database labels inside one IntAct export with null scores as stated. The UniProt id-mapping (269,923 Ensembl rows; 4,513 multi-mapping accessions; 24 dup pairs) was checked but NOT declared: records keep source-native identity and the assembler rejects unconsumed published projections - the release's resolution is stated as a binding shortfall. 180 statements / 309 entries without a second interactor are excluded by a declared drop_null filter. Framework: DuckDB concat() ignores NULLs so missing key parts vanish silently; the shipped csv reader cannot auto-detect space delimiters; union shapes validate by (name, logical type) at runtime.",
+      "type": "finding.created",
+      "when": "2026-12-11 10:16"
+    },
+    "c1d03003": {
+      "code": "B-16",
+      "id": "c1d03003",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-16"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified evidence-adapter batch (subagent-authored, orchestrator-verified at the same clean boundary): clingen/orphanet/reactome slices green; whole-graph build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11, pyright 0, check clean. CONFIRMS the pending association-depth revision: its 67,204 edges are present in the verified 70,109 (plus 2,905 reactome hierarchy edges); combined verification passed with no corrections needed.",
+      "type": "revision.created",
+      "when": "2026-12-11 08:34"
+    },
+    "c3397b89": {
+      "code": "P-23",
+      "id": "c3397b89",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-22"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The mechanism chain states the pinned report intermediate's candidates with the gate visible only in the kept view; the ClinPGx chain resolves drug names under a declared policy with misses stated; neither reproduces the release's policies silently."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The mechanism chain states the pinned report intermediate's candidates with the gate visible only in the kept view; the ClinPGx chain resolves drug names under a declared policy with misses stated; neither reproduces the release's policies silently.",
+      "type": "proposal.created",
+      "when": "2026-12-11 15:04"
+    },
+    "c3a5fa69": {
+      "code": "F-11",
+      "id": "c3a5fa69",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Mirror asset supplement (fetch_supplement.log): now present \u2014 variant reference/annotation assets (VEP cache 116/GRCh38 tar 27.6GB, GERP bigWig 9.6GB, AlphaMissense hg38+isoforms 1.8GB, LOFTEE human_ancestor FASTA 885MB, reference FASTA/GFF3, SIFT-family protein_function_predictions 6GB, translation_md5, variation attrib), baseline_expression raw (GTEx v11 gene_tpm 74628x19788 GCT + DICE 15 CSVs + Tabula Sapiens h5ad 45GB \u2014 GTEx turned out fully public, no dbGaP), FDA UNII lists, literature PMID/PMCID/DOI mapping. Still BLOCKED on GCP auth (anonymous 401/403): staging outputs input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (bucket open-targets-eu-dev, exact paths+timestamps in fetch_supplement.log); private: lof_curation, foldx (gs://otar013-ppp), gnomAD (gs://gnomad_data_2), literature_export (gs://otar000-evidence_input), PRIDE+parent-mappings (gs://ot-team, gs://baseline_expression). Size-skips: gpn_star ~115GB, Europe PMC OA XML 161GB, openfda 100GB+. The study slice remains blocked until the staging outputs are fetched with credentials."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "research/xref... fetch_supplement.log at /home/paul/data/otp-26.12/fetch_supplement.log; download agent report; disk 154G remaining"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Mirror asset supplement (fetch_supplement.log): now present \u2014 variant reference/annotation assets (VEP cache 116/GRCh38 tar 27.6GB, GERP bigWig 9.6GB, AlphaMissense hg38+isoforms 1.8GB, LOFTEE human_ancestor FASTA 885MB, reference FASTA/GFF3, SIFT-family protein_function_predictions 6GB, translation_md5, variation attrib), baseline_expression raw (GTEx v11 gene_tpm 74628x19788 GCT + DICE 15 CSVs + Tabula Sapiens h5ad 45GB \u2014 GTEx turned out fully public, no dbGaP), FDA UNII lists, literature PMID/PMCID/DOI mapping. Still BLOCKED on GCP auth (anonymous 401/403): staging outputs input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (bucket open-targets-eu-dev, exact paths+timestamps in fetch_supplement.log); private: lof_curation, foldx (gs://otar013-ppp), gnomAD (gs://gnomad_data_2), literature_export (gs://otar000-evidence_input), PRIDE+parent-mappings (gs://ot-team, gs://baseline_expression). Size-skips: gpn_star ~115GB, Europe PMC OA XML 161GB, openfda 100GB+. The study slice remains blocked until the staging outputs are fetched with credentials.",
+      "type": "finding.created",
+      "when": "2026-12-11 06:52"
+    },
+    "c553d8eb": {
+      "code": "F-15",
+      "id": "c553d8eb",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "AlphaMissense annotation coverage measured on the variant index (8,519,647 rows): 1,134,571 variants (13.3%) annotated; 557,494 (variant, transcript) keys are stated by both the canonical and isoform files with differing scores - canonical precedence declared and verified on 2,000 samples. The release's tie-break by VEP consequence rank and its normalisedScore [-1,1] min-max mapping across incomparable methods are not reproduced (stated limitations; raw score carried). The protein_function_predictions dump (6.05GB, 1,253,883 rows, 7 analyses incl. sift) is LOAD DATA-escaped with per-row gzip-encoded VEP uint16 matrices keyed by translation_md5: the framework has no binary logical type, so no source relation can type the matrix column; and reaching variants needs the VEP consequence chain (external tool runs, outside declaration). The binary-type extension is deferred - even with it, the SIFT layer cannot reach variant records without VEP."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "variant-annotation agent report; alpha_missense_selected_predictions relation + select_alpha_missense_prediction operation in the build; protein_function_predictions asset declared without relation"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "AlphaMissense annotation coverage measured on the variant index (8,519,647 rows): 1,134,571 variants (13.3%) annotated; 557,494 (variant, transcript) keys are stated by both the canonical and isoform files with differing scores - canonical precedence declared and verified on 2,000 samples. The release's tie-break by VEP consequence rank and its normalisedScore [-1,1] min-max mapping across incomparable methods are not reproduced (stated limitations; raw score carried). The protein_function_predictions dump (6.05GB, 1,253,883 rows, 7 analyses incl. sift) is LOAD DATA-escaped with per-row gzip-encoded VEP uint16 matrices keyed by translation_md5: the framework has no binary logical type, so no source relation can type the matrix column; and reaching variants needs the VEP consequence chain (external tool runs, outside declaration). The binary-type extension is deferred - even with it, the SIFT layer cannot reach variant records without VEP.",
+      "type": "finding.created",
+      "when": "2026-12-11 08:35"
+    },
+    "c6055baa": {
+      "code": "F-8",
+      "id": "c6055baa",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The study dataset (3,969,781 rows) is not re-derivable from the mirror: every raw asset it needs is a staging-DAG output that fetch_input.sh never fetched \u2014 input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (LDSC), and the superseded-studies curation. Only graph-internal lookups (output/target, output/disease, output/biosample) exist in the mirror. A study slice would either reference the release's own outputs (forbidden as assets) or re-run upstream staging (outside the graph's control). The slice is deferred until these assets are fetched; the QC policy chain (gentropy staging thresholds) is unreachable from the mirror regardless."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "research/core-entities.md section 5 (study) asset-gap table; ls source/input/ shows no gwas/ or molqtl/ directories; pts config naming input/gwas|molqtl paths"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The study dataset (3,969,781 rows) is not re-derivable from the mirror: every raw asset it needs is a staging-DAG output that fetch_input.sh never fetched \u2014 input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (LDSC), and the superseded-studies curation. Only graph-internal lookups (output/target, output/disease, output/biosample) exist in the mirror. A study slice would either reference the release's own outputs (forbidden as assets) or re-run upstream staging (outside the graph's control). The slice is deferred until these assets are fetched; the QC policy chain (gentropy staging thresholds) is unreachable from the mirror regardless.",
+      "type": "finding.created",
+      "when": "2026-12-11 04:08"
+    },
+    "c9698e77": {
+      "code": "F-7",
+      "id": "c9698e77",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The published drug_molecule dataset's definition of 'drug' diverges from its own prose: the code applies a 4-way OR (drugbank xref OR clinical report OR mechanism of action OR chemical probe) while the release description lists different criteria (known indication / known MoA / DrugBank / chemical probe); neither is machine-checkable. Additionally input/drug/drugbank.csv.gz is headerless (the shipped CSV reader cannot decode it) and the FDA UNII lists are absent from the mirror. The declared slice implements three of the four code criteria (drugbank xref via the intermediate's folded crossReferences, clinical-report chembl_mapping, literature MoA) and excludes aact-MoA (name-based identity) and chemical-probe (workbook ambiguity); maximumClinicalStage is absent from the intermediate, so the WITHDRAWAL-to-APPROVAL folding and asymmetric stage roll-up distortions are absent rather than reproduced."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "research/core-entities.md section 7; subagent schema decode of intermediate/chembl_molecule (2,921,148 rows; crossReferences non-null exactly in the 11,160 drugbank-xref molecules); build: 16,037 drug records vs 19,402 published"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The published drug_molecule dataset's definition of 'drug' diverges from its own prose: the code applies a 4-way OR (drugbank xref OR clinical report OR mechanism of action OR chemical probe) while the release description lists different criteria (known indication / known MoA / DrugBank / chemical probe); neither is machine-checkable. Additionally input/drug/drugbank.csv.gz is headerless (the shipped CSV reader cannot decode it) and the FDA UNII lists are absent from the mirror. The declared slice implements three of the four code criteria (drugbank xref via the intermediate's folded crossReferences, clinical-report chembl_mapping, literature MoA) and excludes aact-MoA (name-based identity) and chemical-probe (workbook ambiguity); maximumClinicalStage is absent from the intermediate, so the WITHDRAWAL-to-APPROVAL folding and asymmetric stage roll-up distortions are absent rather than reproduced.",
+      "type": "finding.created",
+      "when": "2026-12-11 04:07"
+    },
+    "d00d8086": {
+      "code": "P-10",
+      "id": "d00d8086",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-9"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Evidence records are one kind per source per the design record; identities are the sources' own keys or declared compositions with caveats \u2014 the release's sha1-over-labels fabrication is not reproduced; contract semantic issues (rescaling constants, confidence vocabulary, SAMPLES/TOTAL_SAMPLES column meanings, no direction) are stated as limitations, not silently re-derived."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Evidence records are one kind per source per the design record; identities are the sources' own keys or declared compositions with caveats \u2014 the release's sha1-over-labels fabrication is not reproduced; contract semantic issues (rescaling constants, confidence vocabulary, SAMPLES/TOTAL_SAMPLES column meanings, no direction) are stated as limitations, not silently re-derived.",
+      "type": "proposal.created",
+      "when": "2026-12-11 04:22"
+    },
+    "d0c40bb6": {
+      "code": "B-13",
+      "id": "d0c40bb6",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-13"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified evidence batch 2 (subagent-authored, orchestrator-verified): build 28,014,641 nodes across 17 components + 6,472 edges, 0 failures; pytest 11 passed (full), pyright 0 errors. eva 4,228,796 rows, gene_burden(finngen) 9,027,551, impc 5,219,733, cancer_gene_census 82,074, uniprot 39,844, panelapp 31,665, cbio 1,441, ProjectScore 713 - shortfalls/overages vs published stated per binding. Five streams skipped with reasons (adapter/scale needs).",
+      "type": "revision.created",
+      "when": "2026-12-11 06:16"
+    },
+    "d38d4f1d": {
+      "code": "P-20",
+      "id": "d38d4f1d",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-19"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "No source states a pair key, so compositions are declared with measured uniqueness; the release's xxhash64/sha1 surrogates, asymmetric duplication and channel rescalings are not reproduced."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "No source states a pair key, so compositions are declared with measured uniqueness; the release's xxhash64/sha1 surrogates, asymmetric duplication and channel rescalings are not reproduced.",
+      "type": "proposal.created",
+      "when": "2026-12-11 10:16"
+    },
+    "d5632b6d": {
+      "code": "BEGIN-1",
+      "id": "d5632b6d",
+      "rows": [
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas init"
+          }
+        ]
+      ],
+      "title": "Beginning",
+      "type": "beginning",
+      "when": "2026-12-11 02:30"
+    },
+    "d9f5606e": {
+      "code": "B-11",
+      "id": "d9f5606e",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-11"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared and verified the association scoring slice (subagent-authored, orchestrator-verified): 6,472 association edges over 9,383,183 nodes; build 0 failures; pytest 11 passed (full); pyright 0 errors; ekatlas check reads the core-claim edge back. Score policy declared with constants and directions; coverage (2 of ~20 datasources, direct only, no ontology propagation, no novelty) stated in the binding and relation Meanings.",
+      "type": "revision.created",
+      "when": "2026-12-11 05:42"
+    },
+    "db097d46": {
+      "code": "P-25",
+      "id": "db097d46",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-24"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "No file states a score or direction, so no record carries one; the release's rescalings, constant stamps and promotions are declared non-reproduced; the faithful candidate universe for credible sets is already declared as l2g_prediction."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "No file states a score or direction, so no record carries one; the release's rescalings, constant stamps and promotions are declared non-reproduced; the faithful candidate universe for credible sets is already declared as l2g_prediction.",
+      "type": "proposal.created",
+      "when": "2026-12-11 15:34"
+    },
+    "dcfdb43e": {
+      "code": "P-12",
+      "id": "dcfdb43e",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-11"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The manifest was the only shared edit surface, serializing all parallel authoring. The fragment protocol (composition/README.md) lets families compose their own planners/executors/operations/routes; the manifest unions them. Behavior-preserving: identical build (9,383,183 nodes, 6,472 edges), pytest 11 + pyright 0 verified after refactor."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The manifest was the only shared edit surface, serializing all parallel authoring. The fragment protocol (composition/README.md) lets families compose their own planners/executors/operations/routes; the manifest unions them. Behavior-preserving: identical build (9,383,183 nodes, 6,472 edges), pytest 11 + pyright 0 verified after refactor.",
+      "type": "proposal.created",
+      "when": "2026-12-11 06:01"
+    },
+    "df99ca06": {
+      "code": "F-23",
+      "id": "df99ca06",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The six baseline_expression intermediates are schema-heterogeneous (13 vs 15 columns; tissue/celltype dimensions vary; PRIDE carries targetFromSourceId but no specificity; Tabula's inactive dimension columns are all-null) and the release's 6-field identity grain COLLIDES: GTEx 58,988 + PRIDE 8,030 rows share a released key because several source labels map to one biosample id - the declared 8-column composition (with both labels) is measured unique over all 83,628,728 rows. PRIDE targetIds remain source accessions (0/542,022 ENSG). The published union (83,290,030) sits 338,698 below the pinned intermediates' total: the release's identifier-validation exclusions are not restated. Upstream aggregation lineage is invisible (raw inputs absent from the intermediates' own provenance)."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "baseline-expression agent report; intermediate schemas/counts measured via duckdb; published count from croissant.json (reference only); build 267,534,351 nodes with baseline_expression records = 83,628,728"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The six baseline_expression intermediates are schema-heterogeneous (13 vs 15 columns; tissue/celltype dimensions vary; PRIDE carries targetFromSourceId but no specificity; Tabula's inactive dimension columns are all-null) and the release's 6-field identity grain COLLIDES: GTEx 58,988 + PRIDE 8,030 rows share a released key because several source labels map to one biosample id - the declared 8-column composition (with both labels) is measured unique over all 83,628,728 rows. PRIDE targetIds remain source accessions (0/542,022 ENSG). The published union (83,290,030) sits 338,698 below the pinned intermediates' total: the release's identifier-validation exclusions are not restated. Upstream aggregation lineage is invisible (raw inputs absent from the intermediates' own provenance).",
+      "type": "finding.created",
+      "when": "2026-12-11 15:59"
+    },
+    "e1130c5b": {
+      "code": "P-7",
+      "id": "e1130c5b",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-5"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The transcript index is scoped to the canonical-chromosome gene universe already declared; the gene universe relation now publishes the dump's internal gene row so transcripts join on it without restating the canonical-chromosome scope."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The transcript index is scoped to the canonical-chromosome gene universe already declared; the gene universe relation now publishes the dump's internal gene row so transcripts join on it without restating the canonical-chromosome scope.",
+      "type": "proposal.created",
+      "when": "2026-12-11 03:37"
+    },
+    "e2061830": {
+      "code": "P-11",
+      "id": "e2061830",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-10"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The association is the graph's central claim; its score is the release's densest undeclared policy, so every constant, direction and exclusion is declared. Novelty/timeseries/indirect/other datasources are declared out of scope rather than faked."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The association is the graph's central claim; its score is the release's densest undeclared policy, so every constant, direction and exclusion is declared. Novelty/timeseries/indirect/other datasources are declared out of scope rather than faked.",
+      "type": "proposal.created",
+      "when": "2026-12-11 05:42"
+    },
+    "e4aeff90": {
+      "code": "B-17",
+      "id": "e4aeff90",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-17"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified variant annotation slice (subagent-authored, orchestrator-verified): build 32,059,434 nodes / 24 components / 70,109 edges unchanged (annotations extend variant records, no new nodes), variant records 8,519,647, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures.",
+      "type": "revision.created",
+      "when": "2026-12-11 08:35"
+    },
+    "e5a74c77": {
+      "code": "P-21",
+      "id": "e5a74c77",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-20"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Both streams decode with custom adapters the shipped readers cannot state (OBO text stanzas; per-row ENCODE accession); the release's MD5 surrogate and unexplained exclusions are declared, not reproduced."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Both streams decode with custom adapters the shipped readers cannot state (OBO text stanzas; per-row ENCODE accession); the release's MD5 surrogate and unexplained exclusions are declared, not reproduced.",
+      "type": "proposal.created",
+      "when": "2026-12-11 15:02"
+    },
+    "e9780a1a": {
+      "code": "P-26",
+      "id": "e9780a1a",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-25"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The six intermediates are the given assets; the projection makes their heterogeneity explicit in the plan instead of hiding it in a union; the released grain's measured collisions justify the label-bearing identity."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The six intermediates are the given assets; the projection makes their heterogeneity explicit in the plan instead of hiding it in a union; the released grain's measured collisions justify the label-bearing identity.",
+      "type": "proposal.created",
+      "when": "2026-12-11 15:59"
+    },
+    "ebda57b5": {
+      "code": "F-9",
+      "id": "ebda57b5",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "The release's disease-label lookup for Gene2Phenotype evidence is not SQL-reproducible: the OnToma label table's keys are spark-nlp term-track normalised (a plain SQL join hits 0 rows), so the release resolves more label-only disease mappings (3,982 scored g2p rows here vs 4,905 published) through machinery outside the declared data. Also measured: HGNC symbols are unique in the pinned snapshot with no Ensembl collisions; 19 IntOGen cancer-type acronyms are absent from the curated cancer2EFO mapping (263 rows excluded); the MAX_HARMONIC_SUM normaliser (1.6439...) assumes 1000 contributors against a top-50 cap, so an overall score can never reach its documented upper bound of 1.0."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "research/measure-association-slice.py; subagent measurements over intermediate/ontoma/* and input/evidence/intogen; pipeline/pts/src/pts/transformers/association/harmonic.py; association/scoring.py"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "The release's disease-label lookup for Gene2Phenotype evidence is not SQL-reproducible: the OnToma label table's keys are spark-nlp term-track normalised (a plain SQL join hits 0 rows), so the release resolves more label-only disease mappings (3,982 scored g2p rows here vs 4,905 published) through machinery outside the declared data. Also measured: HGNC symbols are unique in the pinned snapshot with no Ensembl collisions; 19 IntOGen cancer-type acronyms are absent from the curated cancer2EFO mapping (263 rows excluded); the MAX_HARMONIC_SUM normaliser (1.6439...) assumes 1000 contributors against a top-50 cap, so an overall score can never reach its documented upper bound of 1.0.",
+      "type": "finding.created",
+      "when": "2026-12-11 05:42"
+    },
+    "ec902d4b": {
+      "code": "B-18",
+      "id": "ec902d4b",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-18"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified credible-set batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 38,045,288 nodes / 25 components / 141,291,859 edges - exact deltas over the prior 32,059,434 / 70,109). Full-fidelity declaration: no slice, no volume shortfall.",
+      "type": "revision.created",
+      "when": "2026-12-11 09:00"
+    },
+    "ed7ecd1a": {
+      "code": "P-16",
+      "id": "ed7ecd1a",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-15"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "Three custom decoders (csv_preamble, orphanet XML via ElementTree, headerless TSV) composed via the evidence_adapters fragment; source-stated fields preserved with the release's score policies not restated."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "Three custom decoders (csv_preamble, orphanet XML via ElementTree, headerless TSV) composed via the evidence_adapters fragment; source-stated fields preserved with the release's score policies not restated.",
+      "type": "proposal.created",
+      "when": "2026-12-11 08:34"
+    },
+    "ee8fc0a7": {
+      "code": "B-1",
+      "id": "ee8fc0a7",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-2"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Answered START-HERE.md design record; declared root Graph purpose in project/graph/graph.py; philosophy tests split into cheap always-on checks and opt-in full-gate blueprint checks (EKATLAS_FULL_GATE=1). pytest green (7+4s fast, 11 full); ekatlas check reads the argument back clean.",
+      "type": "revision.created",
+      "when": "2026-12-11 02:59"
+    },
+    "f1e0dbeb": {
+      "code": "B-27",
+      "id": "f1e0dbeb",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-27"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified remainder batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 267,566,428 nodes / 45 components / 141,291,859 edges). COVERAGE COMPLETE ON THE DECLARABLE RANGE: 45 of 64 datasets declared; the remaining 19 are credential-blocked (study, gwas study-index), format-blocked (chembl dump third of gene_sets, pharmacovigilance openfda, drug_warning), corpus-blocked (europepmc, literature_*), staging-blocked (colocalisation, clinical_precedence, crispr_screen) or volume-deferred (gene_burden AZ/Genebass). Coverage matrix updated.",
+      "type": "revision.created",
+      "when": "2026-12-11 16:28"
+    },
+    "f6091556": {
+      "code": "B-28",
+      "id": "f6091556",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-28"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Verified crispr_screen slice (subagent-authored, orchestrator-verified after the agent's output-limit death: compile + pyright 0 + pytest 11 full + check clean + run 0 failures; build 268,045,941 nodes / 46 components / 141,291,859 edges). COVERAGE: 46 of 64 datasets declared. ChEMBL feasibility answered: custom-binary dump, pg_restore required, no postgres tools - user decision. Remaining blocked: study + gwas study-index (credentials), literature_* + europepmc (corpus absent, 161GB > disk), chembl_bioactivity + drug_warning + gene_sets ChEMBL third (postgres install), colocalisation + clinical_precedence (staging/private), pharmacovigilance (openfda absent).",
+      "type": "revision.created",
+      "when": "2026-12-11 17:36"
+    },
+    "f72ebfec": {
+      "code": "F-2",
+      "id": "f72ebfec",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "OT's target scope is declared as a name list (seq_region name in 1-22,X,Y,MT), but the same names exist under GRCh37/NCBI36/NCBI35/NCBI34 coordinate systems in the dump; the dump's own coord_system table states coord_system 4 = chromosome/GRCh38 with exactly those 25 regions, and genes sit only on cs 4 (78,733), cs 3 patches (7,678) and LRG (1,324). The name-list filter yields the right gene set here, but the scope it states is not what the dump states: 'canonical human chromosome' is a coordinate-system property, not a name property."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "coord_system.txt.gz (id 4 = chromosome GRCh38, 25 regions); seq_region/gene join grouped by coord_system_id; pts/utils/ensembl/queries.py CANONICAL_CHROMOSOMES name list; research/core-entities.md target contract"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "OT's target scope is declared as a name list (seq_region name in 1-22,X,Y,MT), but the same names exist under GRCh37/NCBI36/NCBI35/NCBI34 coordinate systems in the dump; the dump's own coord_system table states coord_system 4 = chromosome/GRCh38 with exactly those 25 regions, and genes sit only on cs 4 (78,733), cs 3 patches (7,678) and LRG (1,324). The name-list filter yields the right gene set here, but the scope it states is not what the dump states: 'canonical human chromosome' is a coordinate-system property, not a name property.",
+      "type": "finding.created",
+      "when": "2026-12-11 03:13"
+    },
+    "f79f0d2b": {
+      "code": "B-9",
+      "id": "f79f0d2b",
+      "rows": [
+        [
+          "implements",
+          {
+            "kind": "scalar",
+            "text": "P-9"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas revision record"
+          }
+        ]
+      ],
+      "title": "Declared the annotation slices (subagent-authored): sequence_term 2,620 records (published count matched exactly; SO_ vs SO: CURIE dialect divergence declared, not rewritten) and mouse_phenotype 67,242 model-grain records (published 187,694 at finer grain \u2014 shortfall declared; the three-hop MGI-to-ENSG join policy stated, not re-derived). Reactome deferred: headerless TSV decode needed. Build at agent completion: 9,383,183 nodes / 9 components, no unresolved failures; independent re-verification queued until the concurrent IntOGen slice finishes editing.",
+      "type": "revision.created",
+      "when": "2026-12-11 04:20"
+    },
+    "f7cdde44": {
+      "code": "F-25",
+      "id": "f7cdde44",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "CRISPR screen hit files state 479,513 hit-call rows; the release keeps 30,237 Positive/Negative-Hit rows, of which 18,711 fall in the 23 studies its curated mapping covers, expands to 23,495 via multi-disease mappings, and drops unresolvable targets - published: 21,631. The declared slice states the files' rows as-is (study|gene|TSS|phenotype_score composition; 32 key-sharing groups of 65 all-Non-Hit rows collapse, the files state no tie-breaker); per-record agreement with the release is declared unverified. The encode_re2g filename-identity precedent made the previously-skipped stream declarable: 45 pinned hit-list files decoded with filename-borne study identity."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "crispr_screen_evidence binding limitations (quantified chain); build delta 267,566,428 -> 268,045,941 nodes (46 components); published count measured from output/evidence_crispr_screen parquet"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "CRISPR screen hit files state 479,513 hit-call rows; the release keeps 30,237 Positive/Negative-Hit rows, of which 18,711 fall in the 23 studies its curated mapping covers, expands to 23,495 via multi-disease mappings, and drops unresolvable targets - published: 21,631. The declared slice states the files' rows as-is (study|gene|TSS|phenotype_score composition; 32 key-sharing groups of 65 all-Non-Hit rows collapse, the files state no tie-breaker); per-record agreement with the release is declared unverified. The encode_re2g filename-identity precedent made the previously-skipped stream declarable: 45 pinned hit-list files decoded with filename-borne study identity.",
+      "type": "finding.created",
+      "when": "2026-12-11 17:36"
+    },
+    "f8287f3e": {
+      "code": "F-24",
+      "id": "f8287f3e",
+      "rows": [
+        [
+          "observation",
+          {
+            "kind": "scalar",
+            "text": "Remainder-batch measured facts: clinical_target declared from the graph's OWN relations (MoA candidates \u00d7 study mappings) yields 10,759 pairs vs published 17,280 - the release's gated + curated-ChEMBL regime, stage-rank policy (WITHDRAWAL=1..UNKNOWN=13, min-rank wins) and QC/confidence filters are not re-derived, and 7,716 candidate pairs state no mapping link. chemical_probe: an xlsx zip+XML sheet adapter decodes the workbook (shared/inline strings, header-resolved columns); 1,244 probe-target pairs vs published 1,265 rows / 1,248 probes; the release's symbol\u2192UniProt\u2192target path differs from the declared symbol\u2192ENSG; the release's 17 multi-row probes are UniProt fan-out a 1:1 catalogue cannot re-derive; the high-quality column is curated judgment with no stated criterion. gene_sets: 2 of 3 thirds declared (GO from goa_human.gaf 828,740 rows excluding 1,289 NOT| negatives; Reactome from Ensembl2Reactome human rows) = 20,074 sets vs published 24,439; the ChEMBL third is skipped (binary pg_dump archive); the release's descendant-propagation enrichment policy exists in no input. GAF column 4 states GO relation terms (enables, NOT|\u2026), not GAF qualifiers - measured."
+          }
+        ],
+        [
+          "evidence",
+          {
+            "kind": "scalar",
+            "text": "remainder agent report; build_report 267,566,428 nodes / 45 components / 141,291,859 edges, 0 unresolved failures; published counts from croissant.json (reference only)"
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas finding add"
+          }
+        ]
+      ],
+      "title": "Remainder-batch measured facts: clinical_target declared from the graph's OWN relations (MoA candidates \u00d7 study mappings) yields 10,759 pairs vs published 17,280 - the release's gated + curated-ChEMBL regime, stage-rank policy (WITHDRAWAL=1..UNKNOWN=13, min-rank wins) and QC/confidence filters are not re-derived, and 7,716 candidate pairs state no mapping link. chemical_probe: an xlsx zip+XML sheet adapter decodes the workbook (shared/inline strings, header-resolved columns); 1,244 probe-target pairs vs published 1,265 rows / 1,248 probes; the release's symbol\u2192UniProt\u2192target path differs from the declared symbol\u2192ENSG; the release's 17 multi-row probes are UniProt fan-out a 1:1 catalogue cannot re-derive; the high-quality column is curated judgment with no stated criterion. gene_sets: 2 of 3 thirds declared (GO from goa_human.gaf 828,740 rows excluding 1,289 NOT| negatives; Reactome from Ensembl2Reactome human rows) = 20,074 sets vs published 24,439; the ChEMBL third is skipped (binary pg_dump archive); the release's descendant-propagation enrichment policy exists in no input. GAF column 4 states GO relation terms (enables, NOT|\u2026), not GAF qualifiers - measured.",
+      "type": "finding.created",
+      "when": "2026-12-11 16:28"
+    },
+    "f91543b0": {
+      "code": "P-18",
+      "id": "f91543b0",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-17"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "The validated intermediates state the memberships faithfully at full volume; the published annotation layer (confidence, replication flags, rescaling, EAF) is declared as non-re-run downstream policy rather than faked."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "The validated intermediates state the memberships faithfully at full volume; the published annotation layer (confidence, replication flags, rescaling, EAF) is declared as non-re-run downstream policy rather than faked.",
+      "type": "proposal.created",
+      "when": "2026-12-11 09:00"
+    },
+    "f94df6d6": {
+      "code": "P-27",
+      "id": "f94df6d6",
+      "rows": [
+        [
+          "based on",
+          {
+            "kind": "scalar",
+            "text": "B-26"
+          }
+        ],
+        [
+          "rationale",
+          {
+            "kind": "scalar",
+            "text": "clinical_target demonstrates a dataset built from the graph's own declared relations rather than external outputs; the probe and gene-set slices state their resolution-path and policy shortfalls per binding."
+          }
+        ],
+        [
+          "sources",
+          {
+            "kind": "scalar",
+            "text": "cli  ekatlas proposal create"
+          }
+        ]
+      ],
+      "title": "clinical_target demonstrates a dataset built from the graph's own declared relations rather than external outputs; the probe and gene-set slices state their resolution-path and policy shortfalls per binding.",
+      "type": "proposal.created",
+      "when": "2026-12-11 16:28"
+    }
+  },
+  "edges": [
+    {
+      "count": 1,
+      "detail": "P-2  proposal.created\n    The parallel-world consortium's own mission: the platform builds\u2026",
+      "from": "d5632b6d",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "ee8fc0a7"
+    },
+    {
+      "count": 1,
+      "detail": "P-3  proposal.created\n    The first slice answers 'what is the platform's gene namespace':\u2026",
+      "from": "ee8fc0a7",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "4d6403e1"
+    },
+    {
+      "count": 1,
+      "detail": "P-4  proposal.created\n    The disease namespace is scoped from the pinned EFO-OTAR-slim gra\u2026",
+      "from": "4d6403e1",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "2268ce35"
+    },
+    {
+      "count": 1,
+      "detail": "P-5  proposal.created\n    The disease namespace is scoped from the pinned EFO-OTAR-slim gra\u2026",
+      "from": "2268ce35",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "978d9105"
+    },
+    {
+      "count": 1,
+      "detail": "P-6  proposal.created\n    The disease namespace must settle cross-reference equivalence as\u2026",
+      "from": "978d9105",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "ad30aba3"
+    },
+    {
+      "count": 1,
+      "detail": "P-7  proposal.created\n    The transcript index is scoped to the canonical-chromosome gene u\u2026",
+      "from": "ad30aba3",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "89b69e84"
+    },
+    {
+      "count": 1,
+      "detail": "P-7  proposal.created\n    The transcript index is scoped to the canonical-chromosome gene u\u2026",
+      "from": "ad30aba3",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "34bff026"
+    },
+    {
+      "count": 1,
+      "detail": "P-8  proposal.created\n    The intermediate is the given asset the consortium's own machiner\u2026",
+      "from": "34bff026",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "782a98eb"
+    },
+    {
+      "count": 1,
+      "detail": "P-9  proposal.created\n    Both slices decode with shipped/existing machinery only; the reac\u2026",
+      "from": "782a98eb",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "f79f0d2b"
+    },
+    {
+      "count": 1,
+      "detail": "P-10  proposal.created\n    Evidence records are one kind per source per the design record; i\u2026",
+      "from": "f79f0d2b",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "60619f54"
+    },
+    {
+      "count": 1,
+      "detail": "P-11  proposal.created\n    The association is the graph's central claim; its score is the re\u2026",
+      "from": "60619f54",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "d9f5606e"
+    },
+    {
+      "count": 1,
+      "detail": "P-12  proposal.created\n    The manifest was the only shared edit surface, serializing all pa\u2026",
+      "from": "d9f5606e",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "91e4a04e"
+    },
+    {
+      "count": 1,
+      "detail": "P-13  proposal.created\n    One evidence record kind per source per the design record; identi\u2026",
+      "from": "91e4a04e",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "d0c40bb6"
+    },
+    {
+      "count": 1,
+      "detail": "P-14  proposal.created\n    Direct and indirect are two fulfilments of one edge kind per the\u2026",
+      "from": "d0c40bb6",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "2fa20983"
+    },
+    {
+      "count": 1,
+      "detail": "P-15  proposal.created\n    Exact-count matches where the pinned sources state the merge fait\u2026",
+      "from": "2fa20983",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "42f6b63d"
+    },
+    {
+      "count": 1,
+      "detail": "P-16  proposal.created\n    Three custom decoders (csv_preamble, orphanet XML via ElementTree\u2026",
+      "from": "42f6b63d",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "c1d03003"
+    },
+    {
+      "count": 1,
+      "detail": "P-17  proposal.created\n    The variant record gains its first declared annotation properties\u2026",
+      "from": "c1d03003",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "e4aeff90"
+    },
+    {
+      "count": 1,
+      "detail": "P-18  proposal.created\n    The validated intermediates state the memberships faithfully at f\u2026",
+      "from": "e4aeff90",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "ec902d4b"
+    },
+    {
+      "count": 1,
+      "detail": "P-19  proposal.created\n    The prioritisation layer the root purpose names is declared over\u2026",
+      "from": "ec902d4b",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "974867b5"
+    },
+    {
+      "count": 1,
+      "detail": "P-20  proposal.created\n    No source states a pair key, so compositions are declared with me\u2026",
+      "from": "974867b5",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "4a9f2075"
+    },
+    {
+      "count": 1,
+      "detail": "P-21  proposal.created\n    Both streams decode with custom adapters the shipped readers cann\u2026",
+      "from": "4a9f2075",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "4f7e110b"
+    },
+    {
+      "count": 1,
+      "detail": "P-22  proposal.created\n    The pinned intermediates state the candidate universe faithfully;\u2026",
+      "from": "4f7e110b",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "9f3bddd9"
+    },
+    {
+      "count": 1,
+      "detail": "P-23  proposal.created\n    The mechanism chain states the pinned report intermediate's candi\u2026",
+      "from": "9f3bddd9",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "5e0d0180"
+    },
+    {
+      "count": 1,
+      "detail": "P-24  proposal.created\n    Provider grain mixing stated, not hidden; semi-structured TTD blo\u2026",
+      "from": "5e0d0180",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "11797960"
+    },
+    {
+      "count": 1,
+      "detail": "P-25  proposal.created\n    No file states a score or direction, so no record carries one; th\u2026",
+      "from": "11797960",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "54c0d03d"
+    },
+    {
+      "count": 1,
+      "detail": "P-26  proposal.created\n    The six intermediates are the given assets; the projection makes\u2026",
+      "from": "54c0d03d",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "9c82ed96"
+    },
+    {
+      "count": 1,
+      "detail": "P-27  proposal.created\n    clinical_target demonstrates a dataset built from the graph's own\u2026",
+      "from": "9c82ed96",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "f1e0dbeb"
+    },
+    {
+      "count": 1,
+      "detail": "P-28  proposal.created\n    The re2g precedent proved filename-positional identity declarable\u2026",
+      "from": "f1e0dbeb",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "f6091556"
+    },
+    {
+      "count": 1,
+      "detail": "P-29  proposal.created\n    Route 3 (structuralAlerts) closed honestly - not the contract; Ro\u2026",
+      "from": "f6091556",
+      "kind": "typed",
+      "label": "1 proposal",
+      "to": "62e566ee"
+    }
+  ],
+  "nodes": [
+    {
+      "code": "BEGIN-1",
+      "counts": [],
+      "detail": "BEGIN-1  beginning\n    Beginning\n    2026-12-11 02:30\n    source: cli ekatlas init",
+      "evaluations": [],
+      "h": 34,
+      "id": "d5632b6d",
+      "kind": "beginning",
+      "title": "Beginning",
+      "title_lines": [
+        "Beginning"
+      ],
+      "type": "beginning",
+      "when": "2026-12-11 02:30"
+    },
+    {
+      "code": "B-1",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-1  revision.created\n    Answered START-HERE.md design record; declared root Graph purpose\u2026\n    2026-12-11 02:59\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 134,
+      "id": "ee8fc0a7",
+      "kind": "revision",
+      "title": "Answered START-HERE.md design record; declared root Graph purpose in project/graph/graph.py; philosophy tests split into cheap always-on checks and opt-in full-gate blueprint checks (EKATLAS_FULL_GATE=1). pytest green (7+4s fast, 11 full); ekatlas check reads the argument back clean.",
+      "title_lines": [
+        "Answered START-HERE.md design",
+        "record; declared root Graph",
+        "purpose in project/graph/graph.py;",
+        "philosophy tests split into cheap",
+        "always-on checks and opt-in",
+        "full-gate blueprint checks",
+        "(EKATLAS_FULL_GATE=1). pytest",
+        "green (7+4s fast, 11 full);",
+        "ekatlas check reads the argument",
+        "back clean."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 02:59"
+    },
+    {
+      "code": "B-2",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-2  revision.created\n    Declared the target identity slice: ensembl_human_core asset (Ens\u2026\n    2026-12-11 03:13\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 284,
+      "id": "4d6403e1",
+      "kind": "revision",
+      "title": "Declared the target identity slice: ensembl_human_core asset (Ensembl 116 GRCh38 dump, pinned), headerless gz TSV adapter (positional decode, backslash-N nulls, declared-type casts, fail-on-mismatch), ensembl_gene + ensembl_seq_region source relations, canonical_chromosome_gene derived relation (join + declared canonical-chromosome scope), target record, binding keyed by Ensembl stable id, meta-graph catalogue target. Verified: pytest 11 passed (full gate), pyright 0 errors, ekatlas check reads the argument back clean, ekatlas run built 78,733 target nodes - exactly the row count of the published target dataset. Philosophy tests split into cheap always-on checks and EKATLAS_FULL_GATE opt-in blueprint checks.",
+      "title_lines": [
+        "Declared the target identity",
+        "slice: ensembl_human_core asset",
+        "(Ensembl 116 GRCh38 dump, pinned),",
+        "headerless gz TSV adapter",
+        "(positional decode, backslash-N",
+        "nulls, declared-type casts,",
+        "fail-on-mismatch), ensembl_gene +",
+        "ensembl_seq_region source",
+        "relations,",
+        "canonical_chromosome_gene derived",
+        "relation (join + declared",
+        "canonical-chromosome scope),",
+        "target record, binding keyed by",
+        "Ensembl stable id, meta-graph",
+        "catalogue target. Verified: pytest",
+        "11 passed (full gate), pyright 0",
+        "errors, ekatlas check reads the",
+        "argument back clean, ekatlas run",
+        "built 78,733 target nodes -",
+        "exactly the row count of the",
+        "published target dataset.",
+        "Philosophy tests split into cheap",
+        "always-on checks and",
+        "EKATLAS_FULL_GATE opt-in blueprint",
+        "checks."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 03:13"
+    },
+    {
+      "code": "B-3",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-3  revision.created\n    Declared the disease foundation: efo_otar_slim asset, obo_graph_j\u2026\n    2026-12-11 03:18\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 204,
+      "id": "2268ce35",
+      "kind": "revision",
+      "title": "Declared the disease foundation: efo_otar_slim asset, obo_graph_json adapter (planner+executor), efo_node and efo_edge source relations with nested meta structure (basicPropertyValues, comments, definition, deprecated, subsets, synonyms, xrefs). Verified: decode SQL proven against the pinned document (57,993 nodes / 9,941 deprecated / 71,270 edges, no missing declared columns), pytest green (11 full gate), pyright 0 errors. Coalescing derived relations, the disease record and its binding are the next slice.",
+      "title_lines": [
+        "Declared the disease foundation:",
+        "efo_otar_slim asset,",
+        "obo_graph_json adapter",
+        "(planner+executor), efo_node and",
+        "efo_edge source relations with",
+        "nested meta structure",
+        "(basicPropertyValues, comments,",
+        "definition, deprecated, subsets,",
+        "synonyms, xrefs). Verified: decode",
+        "SQL proven against the pinned",
+        "document (57,993 nodes / 9,941",
+        "deprecated / 71,270 edges, no",
+        "missing declared columns), pytest",
+        "green (11 full gate), pyright 0",
+        "errors. Coalescing derived",
+        "relations, the disease record and",
+        "its binding are the next slice."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 03:18"
+    },
+    {
+      "code": "B-4",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-4  revision.created\n    Declared and verified the label-coalescing slice: curie value ope\u2026\n    2026-12-11 03:24\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 314,
+      "id": "978d9105",
+      "kind": "revision",
+      "title": "Declared and verified the label-coalescing slice: curie value operation + emitter, supersede_label_collisions relation operation + emitter (mondo<efo<oba<orphanet<hp<other priority, CURIE tie-break stated), live_ontology_term / label_resolved_ontology_term / coalesced_ontology_term derived relations, disease record + binding. Gates: pytest 11 passed (full), pyright 0 errors, ekatlas check composes 2 records / 4 source relations / 4 derived relations / 2 bindings with no review notes; ekatlas run built 126,618 nodes (78,733 target + 47,885 disease). Independent verification: build count equals a duckdb simulation of the declared semantics (48,049 live - 164 label-superseded), and the published disease CURIE set (46,288) is a strict subset - the 1,597-term difference is the cross-reference pass, stated as the binding's coverage shortfall.",
+      "title_lines": [
+        "Declared and verified the",
+        "label-coalescing slice: curie",
+        "value operation + emitter,",
+        "supersede_label_collisions",
+        "relation operation + emitter",
+        "(mondo<efo<oba<orphanet<hp<other",
+        "priority, CURIE tie-break stated),",
+        "live_ontology_term /",
+        "label_resolved_ontology_term /",
+        "coalesced_ontology_term derived",
+        "relations, disease record +",
+        "binding. Gates: pytest 11 passed",
+        "(full), pyright 0 errors, ekatlas",
+        "check composes 2 records / 4",
+        "source relations / 4 derived",
+        "relations / 2 bindings with no",
+        "review notes; ekatlas run built",
+        "126,618 nodes (78,733 target +",
+        "47,885 disease). Independent",
+        "verification: build count equals a",
+        "duckdb simulation of the declared",
+        "semantics (48,049 live - 164",
+        "label-superseded), and the",
+        "published disease CURIE set",
+        "(46,288) is a strict subset - the",
+        "1,597-term difference is the",
+        "cross-reference pass, stated as",
+        "the binding's coverage shortfall."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 03:24"
+    },
+    {
+      "code": "B-5",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-5  revision.created\n    Declared and verified the cross-reference coalescing slice: relat\u2026\n    2026-12-11 03:35\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 184,
+      "id": "ad30aba3",
+      "kind": "revision",
+      "title": "Declared and verified the cross-reference coalescing slice: relation operation with merge-prefix scoping, namespace folding, identity/exclusion lists, direct-xref arm, fanout-capped fine-xref arm with exact-name corroboration, bridge dropout and priority survivor; generic RowOperationRouter composes both row operations; disease count now 46,278 (build 125,011 nodes), published set a strict superset. Gates: pytest 11, pyright 0, no unresolved failures.",
+      "title_lines": [
+        "Declared and verified the",
+        "cross-reference coalescing slice:",
+        "relation operation with",
+        "merge-prefix scoping, namespace",
+        "folding, identity/exclusion lists,",
+        "direct-xref arm, fanout-capped",
+        "fine-xref arm with exact-name",
+        "corroboration, bridge dropout and",
+        "priority survivor; generic",
+        "RowOperationRouter composes both",
+        "row operations; disease count now",
+        "46,278 (build 125,011 nodes),",
+        "published set a strict superset.",
+        "Gates: pytest 11, pyright 0, no",
+        "unresolved failures."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 03:35"
+    },
+    {
+      "code": "B-6",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-6  revision.created\n    Declared and verified the transcript identity slice: build now 76\u2026\n    2026-12-11 03:37\n    source: cli ekatlas revision record\n\nDangling: no revision descends from this one.",
+      "evaluations": [],
+      "h": 124,
+      "id": "89b69e84",
+      "kind": "dangling",
+      "title": "Declared and verified the transcript identity slice: build now 769,303 nodes = 78,733 targets + 46,278 diseases + 644,292 transcripts - the transcript count matches the published dataset exactly. Gates: pytest 11 passed (full), pyright 0 errors, no unresolved failures.",
+      "title_lines": [
+        "Declared and verified the",
+        "transcript identity slice: build",
+        "now 769,303 nodes = 78,733 targets",
+        "+ 46,278 diseases + 644,292",
+        "transcripts - the transcript count",
+        "matches the published dataset",
+        "exactly. Gates: pytest 11 passed",
+        "(full), pyright 0 errors, no",
+        "unresolved failures."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 03:37"
+    },
+    {
+      "code": "B-7",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-7  revision.created\n    Variant identity slice (subagent-authored, orchestrator-verified)\u2026\n    2026-12-11 03:55\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 324,
+      "id": "34bff026",
+      "kind": "revision",
+      "title": "Variant identity slice (subagent-authored, orchestrator-verified): three narrow source relations over the present assets (UniProt variants, EVA ndjson via shipped readers; validated credible-set variants via parquet), variant_index derived relation declaring the coordinate identity (chromosome, position, ref, alt parsed from the stated variantId composition, caveated as a coordinate key not rsID/HGVS), variant record + binding. Build: 9,288,950 nodes across 4 components; 8,519,647 variant records vs 8,518,109 published (net +1,538: the release's inclusion validation is not re-run; pharmacogenomics excluded; VEP/predictor annotation not re-derivable - input/variant/* assets absent, finding 91b2f4e0). Gates re-verified by orchestrator: pytest 11 passed (full), pyright 0 errors. Follow-up review: confirm the binding states the over-assertion shortfall and the two cast() union bridges.",
+      "title_lines": [
+        "Variant identity slice",
+        "(subagent-authored,",
+        "orchestrator-verified): three",
+        "narrow source relations over the",
+        "present assets (UniProt variants,",
+        "EVA ndjson via shipped readers;",
+        "validated credible-set variants",
+        "via parquet), variant_index",
+        "derived relation declaring the",
+        "coordinate identity (chromosome,",
+        "position, ref, alt parsed from the",
+        "stated variantId composition,",
+        "caveated as a coordinate key not",
+        "rsID/HGVS), variant record +",
+        "binding. Build: 9,288,950 nodes",
+        "across 4 components; 8,519,647",
+        "variant records vs 8,518,109",
+        "published (net +1,538: the",
+        "release's inclusion validation is",
+        "not re-run; pharmacogenomics",
+        "excluded; VEP/predictor annotation",
+        "not re-derivable - input/variant/*",
+        "assets absent, finding 91b2f4e0).",
+        "Gates re-verified by orchestrator:",
+        "pytest 11 passed (full), pyright 0",
+        "errors. Follow-up review: confirm",
+        "the binding states the",
+        "over-assertion shortfall and the",
+        "two cast() union bridges."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 03:55"
+    },
+    {
+      "code": "B-8",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-8  revision.created\n    Declared and verified the drug identity slice (subagent-authored,\u2026\n    2026-12-11 04:07\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 174,
+      "id": "782a98eb",
+      "kind": "revision",
+      "title": "Declared and verified the drug identity slice (subagent-authored, orchestrator-verified): 16,037 drug records vs 19,402 published (82.7%), the 3,365 shortfall being molecules qualifying only through the excluded criteria; build 9,304,987 nodes across 5 components. Gates re-verified: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Follow-ups queued: the variant binding still lacks its over-assertion Limitation.",
+      "title_lines": [
+        "Declared and verified the drug",
+        "identity slice (subagent-authored,",
+        "orchestrator-verified): 16,037",
+        "drug records vs 19,402 published",
+        "(82.7%), the 3,365 shortfall being",
+        "molecules qualifying only through",
+        "the excluded criteria; build",
+        "9,304,987 nodes across 5",
+        "components. Gates re-verified:",
+        "pytest 11 passed (full), pyright 0",
+        "errors, no unresolved failures.",
+        "Follow-ups queued: the variant",
+        "binding still lacks its",
+        "over-assertion Limitation."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 04:07"
+    },
+    {
+      "code": "B-9",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-9  revision.created\n    Declared the annotation slices (subagent-authored): sequence_term\u2026\n    2026-12-11 04:20\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 214,
+      "id": "f79f0d2b",
+      "kind": "revision",
+      "title": "Declared the annotation slices (subagent-authored): sequence_term 2,620 records (published count matched exactly; SO_ vs SO: CURIE dialect divergence declared, not rewritten) and mouse_phenotype 67,242 model-grain records (published 187,694 at finer grain \u2014 shortfall declared; the three-hop MGI-to-ENSG join policy stated, not re-derived). Reactome deferred: headerless TSV decode needed. Build at agent completion: 9,383,183 nodes / 9 components, no unresolved failures; independent re-verification queued until the concurrent IntOGen slice finishes editing.",
+      "title_lines": [
+        "Declared the annotation slices",
+        "(subagent-authored): sequence_term",
+        "2,620 records (published count",
+        "matched exactly; SO_ vs SO: CURIE",
+        "dialect divergence declared, not",
+        "rewritten) and mouse_phenotype",
+        "67,242 model-grain records",
+        "(published 187,694 at finer grain",
+        "\u2014 shortfall declared; the",
+        "three-hop MGI-to-ENSG join policy",
+        "stated, not re-derived). Reactome",
+        "deferred: headerless TSV decode",
+        "needed. Build at agent completion:",
+        "9,383,183 nodes / 9 components, no",
+        "unresolved failures; independent",
+        "re-verification queued until the",
+        "concurrent IntOGen slice finishes",
+        "editing."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 04:20"
+    },
+    {
+      "code": "B-10",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-10  revision.created\n    Declared and verified the first evidence slices (subagent-authore\u2026\n    2026-12-11 04:22\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 264,
+      "id": "60619f54",
+      "kind": "revision",
+      "title": "Declared and verified the first evidence slices (subagent-authored, orchestrator-verified): 9,383,183 nodes across 9 components (target 78,733, disease 46,278, transcript 644,292, variant 8,519,647, drug 16,037, sequence_term 2,620, mouse_phenotype 67,242, intogen 4,478, gene2phenotype 3,856). Gates re-verified at a clean boundary: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Framework frictions recorded for future slices: read_csv_auto fails on 7-file glob sniffing (per-file members instead); snake_case attribute splitting (g2p_id needs name pinning); concat has no typed Operation handle (wrapped shipped spec); source-contract identity must spell the file's column name.",
+      "title_lines": [
+        "Declared and verified the first",
+        "evidence slices",
+        "(subagent-authored,",
+        "orchestrator-verified): 9,383,183",
+        "nodes across 9 components (target",
+        "78,733, disease 46,278, transcript",
+        "644,292, variant 8,519,647, drug",
+        "16,037, sequence_term 2,620,",
+        "mouse_phenotype 67,242, intogen",
+        "4,478, gene2phenotype 3,856).",
+        "Gates re-verified at a clean",
+        "boundary: pytest 11 passed (full),",
+        "pyright 0 errors, no unresolved",
+        "failures. Framework frictions",
+        "recorded for future slices:",
+        "read_csv_auto fails on 7-file glob",
+        "sniffing (per-file members",
+        "instead); snake_case attribute",
+        "splitting (g2p_id needs name",
+        "pinning); concat has no typed",
+        "Operation handle (wrapped shipped",
+        "spec); source-contract identity",
+        "must spell the file's column name."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 04:22"
+    },
+    {
+      "code": "B-11",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-11  revision.created\n    Declared and verified the association scoring slice (subagent-aut\u2026\n    2026-12-11 05:42\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 174,
+      "id": "d9f5606e",
+      "kind": "revision",
+      "title": "Declared and verified the association scoring slice (subagent-authored, orchestrator-verified): 6,472 association edges over 9,383,183 nodes; build 0 failures; pytest 11 passed (full); pyright 0 errors; ekatlas check reads the core-claim edge back. Score policy declared with constants and directions; coverage (2 of ~20 datasources, direct only, no ontology propagation, no novelty) stated in the binding and relation Meanings.",
+      "title_lines": [
+        "Declared and verified the",
+        "association scoring slice",
+        "(subagent-authored,",
+        "orchestrator-verified): 6,472",
+        "association edges over 9,383,183",
+        "nodes; build 0 failures; pytest 11",
+        "passed (full); pyright 0 errors;",
+        "ekatlas check reads the core-claim",
+        "edge back. Score policy declared",
+        "with constants and directions;",
+        "coverage (2 of ~20 datasources,",
+        "direct only, no ontology",
+        "propagation, no novelty) stated in",
+        "the binding and relation Meanings."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 05:42"
+    },
+    {
+      "code": "B-12",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-12  revision.created\n    Implemented the composition-fragment refactor and launched the pa\u2026\n    2026-12-11 06:01\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 144,
+      "id": "91e4a04e",
+      "kind": "revision",
+      "title": "Implemented the composition-fragment refactor and launched the parallel fan-out: download agent (missing mirror assets), evidence-adapter agent (clingen/orphanet/reactome/baseline_expression), entity agent (biosample/disease_hpo/disease_phenotype/homology/gene_sets), alongside the still-running evidence batch 2. Four agents, zero shared edit surfaces.",
+      "title_lines": [
+        "Implemented the",
+        "composition-fragment refactor and",
+        "launched the parallel fan-out:",
+        "download agent (missing mirror",
+        "assets), evidence-adapter agent",
+        "(clingen/orphanet/reactome/baseline_expression),",
+        "entity agent",
+        "(biosample/disease_hpo/disease_phenotype/homology/gene_sets),",
+        "alongside the still-running",
+        "evidence batch 2. Four agents,",
+        "zero shared edit surfaces."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 06:01"
+    },
+    {
+      "code": "B-13",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-13  revision.created\n    Verified evidence batch 2 (subagent-authored, orchestrator-verifi\u2026\n    2026-12-11 06:16\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 194,
+      "id": "d0c40bb6",
+      "kind": "revision",
+      "title": "Verified evidence batch 2 (subagent-authored, orchestrator-verified): build 28,014,641 nodes across 17 components + 6,472 edges, 0 failures; pytest 11 passed (full), pyright 0 errors. eva 4,228,796 rows, gene_burden(finngen) 9,027,551, impc 5,219,733, cancer_gene_census 82,074, uniprot 39,844, panelapp 31,665, cbio 1,441, ProjectScore 713 - shortfalls/overages vs published stated per binding. Five streams skipped with reasons (adapter/scale needs).",
+      "title_lines": [
+        "Verified evidence batch 2",
+        "(subagent-authored,",
+        "orchestrator-verified): build",
+        "28,014,641 nodes across 17",
+        "components + 6,472 edges, 0",
+        "failures; pytest 11 passed (full),",
+        "pyright 0 errors. eva 4,228,796",
+        "rows, gene_burden(finngen)",
+        "9,027,551, impc 5,219,733,",
+        "cancer_gene_census 82,074, uniprot",
+        "39,844, panelapp 31,665, cbio",
+        "1,441, ProjectScore 713 -",
+        "shortfalls/overages vs published",
+        "stated per binding. Five streams",
+        "skipped with reasons",
+        "(adapter/scale needs)."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 06:16"
+    },
+    {
+      "code": "B-14",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-14  revision.created\n    Declared the association-depth slice (subagent-authored). Agent-v\u2026\n    2026-12-11 07:28\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 264,
+      "id": "2fa20983",
+      "kind": "revision",
+      "title": "Declared the association-depth slice (subagent-authored). Agent-verified before a concurrent author's in-progress file broke the shared repo: pytest 11 passed, pyright 0 in its own files (1 error in another author's hpoa_tsv.py at its run), check passed, run 67,204 edges (6,472 direct + 60,732 indirect), 0 failures. ORCHESTRATOR CLEAN-BOUNDARY VERIFICATION PENDING (entity agent mid-edit); a correction event will follow if combined verification disagrees. Framework mechanics recorded: published relations require a reader (assembly refuses dangling outputs - resolved by the view target); Selection.extract allows only one struct-navigation level (join-of-join needs an intermediate stage).",
+      "title_lines": [
+        "Declared the association-depth",
+        "slice (subagent-authored).",
+        "Agent-verified before a concurrent",
+        "author's in-progress file broke",
+        "the shared repo: pytest 11 passed,",
+        "pyright 0 in its own files (1",
+        "error in another author's",
+        "hpoa_tsv.py at its run), check",
+        "passed, run 67,204 edges (6,472",
+        "direct + 60,732 indirect), 0",
+        "failures. ORCHESTRATOR",
+        "CLEAN-BOUNDARY VERIFICATION",
+        "PENDING (entity agent mid-edit); a",
+        "correction event will follow if",
+        "combined verification disagrees.",
+        "Framework mechanics recorded:",
+        "published relations require a",
+        "reader (assembly refuses dangling",
+        "outputs - resolved by the view",
+        "target); Selection.extract allows",
+        "only one struct-navigation level",
+        "(join-of-join needs an",
+        "intermediate stage)."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 07:28"
+    },
+    {
+      "code": "B-15",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-15  revision.created\n    Verified entity batch (subagent-authored, orchestrator-verified a\u2026\n    2026-12-11 08:34\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 134,
+      "id": "42f6b63d",
+      "kind": "revision",
+      "title": "Verified entity batch (subagent-authored, orchestrator-verified at a clean boundary): build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures. HPOA TSV adapter + 7 row-op routes composed via the entities fragment.",
+      "title_lines": [
+        "Verified entity batch",
+        "(subagent-authored,",
+        "orchestrator-verified at a clean",
+        "boundary): build 32,059,434 nodes",
+        "/ 24 components / 70,109 edges,",
+        "pytest 11 passed (full), pyright 0",
+        "errors, check clean, 0 failures.",
+        "HPOA TSV adapter + 7 row-op routes",
+        "composed via the entities",
+        "fragment."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 08:34"
+    },
+    {
+      "code": "B-16",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-16  revision.created\n    Verified evidence-adapter batch (subagent-authored, orchestrator-\u2026\n    2026-12-11 08:34\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 184,
+      "id": "c1d03003",
+      "kind": "revision",
+      "title": "Verified evidence-adapter batch (subagent-authored, orchestrator-verified at the same clean boundary): clingen/orphanet/reactome slices green; whole-graph build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11, pyright 0, check clean. CONFIRMS the pending association-depth revision: its 67,204 edges are present in the verified 70,109 (plus 2,905 reactome hierarchy edges); combined verification passed with no corrections needed.",
+      "title_lines": [
+        "Verified evidence-adapter batch",
+        "(subagent-authored,",
+        "orchestrator-verified at the same",
+        "clean boundary):",
+        "clingen/orphanet/reactome slices",
+        "green; whole-graph build",
+        "32,059,434 nodes / 24 components /",
+        "70,109 edges, pytest 11, pyright",
+        "0, check clean. CONFIRMS the",
+        "pending association-depth",
+        "revision: its 67,204 edges are",
+        "present in the verified 70,109",
+        "(plus 2,905 reactome hierarchy",
+        "edges); combined verification",
+        "passed with no corrections needed."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 08:34"
+    },
+    {
+      "code": "B-17",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-17  revision.created\n    Verified variant annotation slice (subagent-authored, orchestrato\u2026\n    2026-12-11 08:35\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 134,
+      "id": "e4aeff90",
+      "kind": "revision",
+      "title": "Verified variant annotation slice (subagent-authored, orchestrator-verified): build 32,059,434 nodes / 24 components / 70,109 edges unchanged (annotations extend variant records, no new nodes), variant records 8,519,647, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures.",
+      "title_lines": [
+        "Verified variant annotation slice",
+        "(subagent-authored,",
+        "orchestrator-verified): build",
+        "32,059,434 nodes / 24 components /",
+        "70,109 edges unchanged",
+        "(annotations extend variant",
+        "records, no new nodes), variant",
+        "records 8,519,647, pytest 11",
+        "passed (full), pyright 0 errors,",
+        "check clean, 0 failures."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 08:35"
+    },
+    {
+      "code": "B-18",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-18  revision.created\n    Verified credible-set batch (subagent-authored; agent gates green\u2026\n    2026-12-11 09:00\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 144,
+      "id": "ec902d4b",
+      "kind": "revision",
+      "title": "Verified credible-set batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 38,045,288 nodes / 25 components / 141,291,859 edges - exact deltas over the prior 32,059,434 / 70,109). Full-fidelity declaration: no slice, no volume shortfall.",
+      "title_lines": [
+        "Verified credible-set batch",
+        "(subagent-authored; agent gates",
+        "green: pytest 11 full, pyright 0,",
+        "check clean, run 0 failures;",
+        "orchestrator confirmed",
+        "build_report 38,045,288 nodes / 25",
+        "components / 141,291,859 edges -",
+        "exact deltas over the prior",
+        "32,059,434 / 70,109).",
+        "Full-fidelity declaration: no",
+        "slice, no volume shortfall."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 09:00"
+    },
+    {
+      "code": "B-19",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-19  revision.created\n    Verified target-annotation batch (subagent-authored, orchestrator\u2026\n    2026-12-11 10:11\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 164,
+      "id": "974867b5",
+      "kind": "revision",
+      "title": "Verified target-annotation batch (subagent-authored, orchestrator-verified via build_report): 71,979,447 nodes / 31 components expected / 141,291,859 edges, 0 failures; pytest 11 passed (full), pyright 0 errors, check clean. The interaction batch's records (11,613,440 + 21,770,215) are confirmed present in the same build by exact delta arithmetic; its final report is pending.",
+      "title_lines": [
+        "Verified target-annotation batch",
+        "(subagent-authored,",
+        "orchestrator-verified via",
+        "build_report): 71,979,447 nodes /",
+        "31 components expected /",
+        "141,291,859 edges, 0 failures;",
+        "pytest 11 passed (full), pyright 0",
+        "errors, check clean. The",
+        "interaction batch's records",
+        "(11,613,440 + 21,770,215) are",
+        "confirmed present in the same",
+        "build by exact delta arithmetic;",
+        "its final report is pending."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 10:11"
+    },
+    {
+      "code": "B-20",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-20  revision.created\n    Verified interaction pair (subagent-authored, orchestrator-verifi\u2026\n    2026-12-11 10:16\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 134,
+      "id": "4a9f2075",
+      "kind": "revision",
+      "title": "Verified interaction pair (subagent-authored, orchestrator-verified): counts confirmed in the 71,979,447-node / 31-component build with 0 failures; pytest 11 passed (full), pyright 0 errors, check clean. With this batch the graph covers ~33 of the release's 64 datasets in declared form.",
+      "title_lines": [
+        "Verified interaction pair",
+        "(subagent-authored,",
+        "orchestrator-verified): counts",
+        "confirmed in the 71,979,447-node /",
+        "31-component build with 0",
+        "failures; pytest 11 passed (full),",
+        "pyright 0 errors, check clean.",
+        "With this batch the graph covers",
+        "~33 of the release's 64 datasets",
+        "in declared form."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 10:16"
+    },
+    {
+      "code": "B-21",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-21  revision.created\n    Verified GO + enhancer batch (subagent-authored; agent gates gree\u2026\n    2026-12-11 15:02\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 174,
+      "id": "4f7e110b",
+      "kind": "revision",
+      "title": "Verified GO + enhancer batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 183,292,746 nodes / 33 components / 141,291,859 edges at that run). go_term exact; enhancer_to_gene a verified superset. Model-views and drug-family-fix batches were still in flight at this run; their slices are not all included in these totals.",
+      "title_lines": [
+        "Verified GO + enhancer batch",
+        "(subagent-authored; agent gates",
+        "green: pytest 11 full, pyright 0,",
+        "check clean, run 0 failures;",
+        "orchestrator confirmed",
+        "build_report 183,292,746 nodes /",
+        "33 components / 141,291,859 edges",
+        "at that run). go_term exact;",
+        "enhancer_to_gene a verified",
+        "superset. Model-views and",
+        "drug-family-fix batches were still",
+        "in flight at this run; their",
+        "slices are not all included in",
+        "these totals."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 15:02"
+    },
+    {
+      "code": "B-22",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-22  revision.created\n    Verified model-views batch (subagent-authored; agent gates green:\u2026\n    2026-12-11 15:04\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 134,
+      "id": "9f3bddd9",
+      "kind": "revision",
+      "title": "Verified model-views batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 183,292,746 nodes / 36 components / 141,291,859 edges, l2g_prediction 61,590,763). Split statistics stated as facts, not recomputed. Declaration-only batch: shipped parquet readers suffice, fragment empty.",
+      "title_lines": [
+        "Verified model-views batch",
+        "(subagent-authored; agent gates",
+        "green: pytest 11 full, pyright 0,",
+        "check clean, run 183,292,746 nodes",
+        "/ 36 components / 141,291,859",
+        "edges, l2g_prediction 61,590,763).",
+        "Split statistics stated as facts,",
+        "not recomputed. Declaration-only",
+        "batch: shipped parquet readers",
+        "suffice, fragment empty."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 15:04"
+    },
+    {
+      "code": "B-23",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-23  revision.created\n    Verified drug-family batch (original author + fixer; orchestrator\u2026\n    2026-12-11 15:04\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 194,
+      "id": "5e0d0180",
+      "kind": "revision",
+      "title": "Verified drug-family batch (original author + fixer; orchestrator-verified via build_report: 183,292,746 nodes, 0 unresolved failures, both drug bindings published; fixer's final gates: pytest 11 full, pyright 0, check clean, run 0 failures). Root-cause fixes: array_join/concat handle types retyped to the runtime-computed nullability; jsonl_records adapter's paren-wrapped read_json subquery removed. drug_mechanism_evidence 10,890; pharmacogenomics_evidence 41,684.",
+      "title_lines": [
+        "Verified drug-family batch",
+        "(original author + fixer;",
+        "orchestrator-verified via",
+        "build_report: 183,292,746 nodes, 0",
+        "unresolved failures, both drug",
+        "bindings published; fixer's final",
+        "gates: pytest 11 full, pyright 0,",
+        "check clean, run 0 failures).",
+        "Root-cause fixes:",
+        "array_join/concat handle types",
+        "retyped to the runtime-computed",
+        "nullability; jsonl_records",
+        "adapter's paren-wrapped read_json",
+        "subquery removed.",
+        "drug_mechanism_evidence 10,890;",
+        "pharmacogenomics_evidence 41,684."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 15:04"
+    },
+    {
+      "code": "B-24",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-24  revision.created\n    Verified clinical-family batch (subagent-authored; agent gates gr\u2026\n    2026-12-11 15:27\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 204,
+      "id": "11797960",
+      "kind": "revision",
+      "title": "Verified clinical-family batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean; orchestrator confirmed run totals 183,905,623 nodes / 141,291,859 edges, 0 unresolved failures). clinical_report 298,982 + clinical_indication 52,161 records published bindings; four source relations declared-but-unbound with reasons (stop reasons, NER tables - no trial key, registry dump unreadable). Findings filed earlier as 66a58da6 (aact.zip's 2.5GB dump, EMA/PMDA skips, identities, policy shortfalls).",
+      "title_lines": [
+        "Verified clinical-family batch",
+        "(subagent-authored; agent gates",
+        "green: pytest 11 full, pyright 0,",
+        "check clean; orchestrator",
+        "confirmed run totals 183,905,623",
+        "nodes / 141,291,859 edges, 0",
+        "unresolved failures).",
+        "clinical_report 298,982 +",
+        "clinical_indication 52,161 records",
+        "published bindings; four source",
+        "relations declared-but-unbound",
+        "with reasons (stop reasons, NER",
+        "tables - no trial key, registry",
+        "dump unreadable). Findings filed",
+        "earlier as 66a58da6 (aact.zip's",
+        "2.5GB dump, EMA/PMDA skips,",
+        "identities, policy shortfalls)."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 15:27"
+    },
+    {
+      "code": "B-25",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-25  revision.created\n    Verified evidence-rest batch (subagent-authored; agent gates gree\u2026\n    2026-12-11 15:34\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 244,
+      "id": "54c0d03d",
+      "kind": "revision",
+      "title": "Verified evidence-rest batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; build 183,905,623 nodes / 41 components / 141,291,859 edges). expression_atlas evidence declared from the aggregated intermediates after all. With this batch every dataset the mirror's present assets honestly support is declared; the remainder are credential-blocked (study, gwas study-index), format-blocked (chembl dump, Excel, PDF), volume-deferred (baseline_expression 83M union, gene_burden AZ/Genebass), or derived-only (gene_sets, clinical_target, literature corpus absent).",
+      "title_lines": [
+        "Verified evidence-rest batch",
+        "(subagent-authored; agent gates",
+        "green: pytest 11 full, pyright 0,",
+        "check clean, run 0 failures; build",
+        "183,905,623 nodes / 41 components",
+        "/ 141,291,859 edges).",
+        "expression_atlas evidence declared",
+        "from the aggregated intermediates",
+        "after all. With this batch every",
+        "dataset the mirror's present",
+        "assets honestly support is",
+        "declared; the remainder are",
+        "credential-blocked (study, gwas",
+        "study-index), format-blocked",
+        "(chembl dump, Excel, PDF),",
+        "volume-deferred",
+        "(baseline_expression 83M union,",
+        "gene_burden AZ/Genebass), or",
+        "derived-only (gene_sets,",
+        "clinical_target, literature corpus",
+        "absent)."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 15:34"
+    },
+    {
+      "code": "B-26",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-26  revision.created\n    Verified baseline_expression batch (subagent-authored; agent gate\u2026\n    2026-12-11 15:59\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 194,
+      "id": "9c82ed96",
+      "kind": "revision",
+      "title": "Verified baseline_expression batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run BUILD_EXIT=0, 0 unresolved failures; build 267,534,351 nodes, baseline_expression records 83,628,728 = exact measured union). With this slice 42 of 64 datasets are declared; the remainder are credential-, format-, corpus- or derivation-blocked except the remainder batch in flight (clinical_target, chemical_probe, gene_sets).",
+      "title_lines": [
+        "Verified baseline_expression batch",
+        "(subagent-authored; agent gates",
+        "green: pytest 11 full, pyright 0,",
+        "check clean, run BUILD_EXIT=0, 0",
+        "unresolved failures; build",
+        "267,534,351 nodes,",
+        "baseline_expression records",
+        "83,628,728 = exact measured",
+        "union). With this slice 42 of 64",
+        "datasets are declared; the",
+        "remainder are credential-,",
+        "format-, corpus- or",
+        "derivation-blocked except the",
+        "remainder batch in flight",
+        "(clinical_target, chemical_probe,",
+        "gene_sets)."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 15:59"
+    },
+    {
+      "code": "B-27",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-27  revision.created\n    Verified remainder batch (subagent-authored; agent gates green: p\u2026\n    2026-12-11 16:28\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 244,
+      "id": "f1e0dbeb",
+      "kind": "revision",
+      "title": "Verified remainder batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 267,566,428 nodes / 45 components / 141,291,859 edges). COVERAGE COMPLETE ON THE DECLARABLE RANGE: 45 of 64 datasets declared; the remaining 19 are credential-blocked (study, gwas study-index), format-blocked (chembl dump third of gene_sets, pharmacovigilance openfda, drug_warning), corpus-blocked (europepmc, literature_*), staging-blocked (colocalisation, clinical_precedence, crispr_screen) or volume-deferred (gene_burden AZ/Genebass). Coverage matrix updated.",
+      "title_lines": [
+        "Verified remainder batch",
+        "(subagent-authored; agent gates",
+        "green: pytest 11 full, pyright 0,",
+        "check clean, run 0 failures;",
+        "orchestrator confirmed",
+        "build_report 267,566,428 nodes /",
+        "45 components / 141,291,859",
+        "edges). COVERAGE COMPLETE ON THE",
+        "DECLARABLE RANGE: 45 of 64",
+        "datasets declared; the remaining",
+        "19 are credential-blocked (study,",
+        "gwas study-index), format-blocked",
+        "(chembl dump third of gene_sets,",
+        "pharmacovigilance openfda,",
+        "drug_warning), corpus-blocked",
+        "(europepmc, literature_*),",
+        "staging-blocked (colocalisation,",
+        "clinical_precedence,",
+        "crispr_screen) or volume-deferred",
+        "(gene_burden AZ/Genebass).",
+        "Coverage matrix updated."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 16:28"
+    },
+    {
+      "code": "B-28",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-28  revision.created\n    Verified crispr_screen slice (subagent-authored, orchestrator-ver\u2026\n    2026-12-11 17:36\n    source: cli ekatlas revision record",
+      "evaluations": [],
+      "h": 274,
+      "id": "f6091556",
+      "kind": "revision",
+      "title": "Verified crispr_screen slice (subagent-authored, orchestrator-verified after the agent's output-limit death: compile + pyright 0 + pytest 11 full + check clean + run 0 failures; build 268,045,941 nodes / 46 components / 141,291,859 edges). COVERAGE: 46 of 64 datasets declared. ChEMBL feasibility answered: custom-binary dump, pg_restore required, no postgres tools - user decision. Remaining blocked: study + gwas study-index (credentials), literature_* + europepmc (corpus absent, 161GB > disk), chembl_bioactivity + drug_warning + gene_sets ChEMBL third (postgres install), colocalisation + clinical_precedence (staging/private), pharmacovigilance (openfda absent).",
+      "title_lines": [
+        "Verified crispr_screen slice",
+        "(subagent-authored,",
+        "orchestrator-verified after the",
+        "agent's output-limit death:",
+        "compile + pyright 0 + pytest 11",
+        "full + check clean + run 0",
+        "failures; build 268,045,941 nodes",
+        "/ 46 components / 141,291,859",
+        "edges). COVERAGE: 46 of 64",
+        "datasets declared. ChEMBL",
+        "feasibility answered:",
+        "custom-binary dump, pg_restore",
+        "required, no postgres tools - user",
+        "decision. Remaining blocked: study",
+        "+ gwas study-index (credentials),",
+        "literature_* + europepmc (corpus",
+        "absent, 161GB > disk),",
+        "chembl_bioactivity + drug_warning",
+        "+ gene_sets ChEMBL third (postgres",
+        "install), colocalisation +",
+        "clinical_precedence",
+        "(staging/private),",
+        "pharmacovigilance (openfda",
+        "absent)."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 17:36"
+    },
+    {
+      "code": "B-29",
+      "counts": [
+        {
+          "noun": "proposal",
+          "text": "1 proposal"
+        }
+      ],
+      "detail": "B-29  revision.created\n    Verified ChEMBL wave (subagent-authored, orchestrator-verified at\u2026\n    2026-12-11 19:39\n    source: cli ekatlas revision record\n\nLatest revision.",
+      "evaluations": [],
+      "h": 194,
+      "id": "62e566ee",
+      "kind": "latest",
+      "title": "Verified ChEMBL wave (subagent-authored, orchestrator-verified at a clean boundary): build RC=0, 270,796,484 nodes / 48 components / 141,291,859 edges, 0 unresolved; delta exact (+2,750,543 = 2,747,958 + 2,009 + 576); pyright 0; check clean; the tmp_path end-to-end test's two concurrent-run failures proven race-induced (clean-room repro succeeded) and the uncontended single-test re-run passed (1 passed in 591.66s). COVERAGE: 49 of 64 datasets declared and built.",
+      "title_lines": [
+        "Verified ChEMBL wave",
+        "(subagent-authored,",
+        "orchestrator-verified at a clean",
+        "boundary): build RC=0, 270,796,484",
+        "nodes / 48 components /",
+        "141,291,859 edges, 0 unresolved;",
+        "delta exact (+2,750,543 =",
+        "2,747,958 + 2,009 + 576); pyright",
+        "0; check clean; the tmp_path",
+        "end-to-end test's two",
+        "concurrent-run failures proven",
+        "race-induced (clean-room repro",
+        "succeeded) and the uncontended",
+        "single-test re-run passed (1",
+        "passed in 591.66s). COVERAGE: 49",
+        "of 64 datasets declared and built."
+      ],
+      "type": "revision.created",
+      "when": "2026-12-11 19:39"
+    }
+  ],
+  "project": "graph",
+  "summary": "29 revisions \u00b7 29 links \u00b7 1 dangling \u00b7 28 events collapsed"
 }
