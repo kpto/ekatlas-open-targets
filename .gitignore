@@ -12,3 +12,8 @@ wheels/
 # Reference material: opentargets/pipeline clone pinned at e1a3863
 # (restored untracked; the graph declares no dependency on it)
 /pipeline/
+
+# Machine-local mirror symlink -> /home/paul/data/otp-26.12 (pinned release
+# inputs; must never be committed — GitHub Pages' Jekyll build cannot resolve
+# the absolute target and fails the whole site)
+/source
