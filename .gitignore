@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Reference material: opentargets/pipeline clone pinned at e1a3863
+# (restored untracked; the graph declares no dependency on it)
+/pipeline/
