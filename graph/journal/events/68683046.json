@@ -1,0 +1,19 @@
+{
+ "code": "F-16",
+ "created_time": "2026-12-11T09:00:46.336850Z",
+ "event_type": "finding.created",
+ "evidence": "credible-set agent report; per-column EXCEPT-verification over output/credible_set and output/credible_set_variant (reference only); build 38,045,288 nodes / 141,291,859 edges with exact deltas",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "68683046",
+ "metric": null,
+ "observation": "The validated credible-set intermediates are referentially exact against the published datasets (5,985,854 records, id sets identical; 141,221,750 memberships, pair keys unique, 0 orphans both ways) - the published-vs-intermediate divergence is entirely POST-VALIDATION ANNOTATION: qualityControls gains REPLICATED (4,232,162 rows) + TRANS_QTL (17,665), confidence gains 4 published buckets (null throughout the pinned index), 35,042,254 rescaled effect-size values and 15,657,226 gnomAD EAF fills are computed downstream of the validated data. The study index (studyId to diseaseIds/pubmedId) remains an asset gap stated in the record limitations. Framework mechanics: Definition.identity must name the source column names, not the Python attributes; two source relations over one asset compose fine; edge files belong under the source-node directory.",
+ "references": [],
+ "subject": "F-16",
+ "title": "The validated credible-set intermediates are referentially exact against the published datasets (5,985,854 records, id sets identical; 141,221,750 memberships, pair keys unique, 0 orphans both ways) - the published-vs-intermediate divergence is entirely POST-VALIDATION ANNOTATION: qualityControls gains REPLICATED (4,232,162 rows) + TRANS_QTL (17,665), confidence gains 4 published buckets (null throughout the pinned index), 35,042,254 rescaled effect-size values and 15,657,226 gnomAD EAF fills are computed downstream of the validated data. The study index (studyId to diseaseIds/pubmedId) remains an asset gap stated in the record limitations. Framework mechanics: Definition.identity must name the source column names, not the Python attributes; two source relations over one asset compose fine; edge files belong under the source-node directory."
+}

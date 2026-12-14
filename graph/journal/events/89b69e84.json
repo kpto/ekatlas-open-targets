@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "e1130c5b"
+ ],
+ "code": "B-6",
+ "created_time": "2026-12-11T03:37:56.040944Z",
+ "description": {
+  "message": "Declared and verified the transcript identity slice: build now 769,303 nodes = 78,733 targets + 46,278 diseases + 644,292 transcripts - the transcript count matches the published dataset exactly. Gates: pytest 11 passed (full), pyright 0 errors, no unresolved failures."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "89b69e84",
+ "references": [],
+ "subject": "B-6",
+ "title": "Declared and verified the transcript identity slice: build now 769,303 nodes = 78,733 targets + 46,278 diseases + 644,292 transcripts - the transcript count matches the published dataset exactly. Gates: pytest 11 passed (full), pyright 0 errors, no unresolved failures."
+}

@@ -1,0 +1,19 @@
+{
+ "code": "F-14",
+ "created_time": "2026-12-11T08:34:25.329448Z",
+ "event_type": "finding.created",
+ "evidence": "evidence-adapter agent report; clingen 3,733 / orphanet 8,503 / reactome 2,889+2,905 edges in build; published counts from croissant.json/metrics (reference only)",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "4b3bc3e8",
+ "metric": null,
+ "observation": "Evidence-adapter batch semantic issues: the pinned clingen file states 3,733 rows vs the published 4,106 (snapshot drift + the release routes 104 invalid/98 unresolved-disease/6 unresolved-target rows to an unshipped excluded/ dir) and states Refuted/Disputed/No-Known-Disease-Relationship classifications on the same footing as positives - the release's 0.01-floor score policy is not reproduced here. Orphanet: this slice states every association (8,503) vs the published 6,784 - the release excludes six association types, 76 no-Ensembl-xref associations and dedupes; the release's 0.5 score for 'Not yet assessed' (367 rows) and its hardcoded germline+somatic alleleOrigins contradicting the source are not reproduced. Reactome: the human filter is identity-by-name (the release's decision, not the file's); transitive ancestors/descendants/paths are not derived. baseline_expression skipped: six aggregated intermediates decode but share no single schema (13 vs 15 columns) - a faithful union needs six differently-shaped sources projected to a common shape plus an 83M-row build (separate effort).",
+ "references": [],
+ "subject": "F-14",
+ "title": "Evidence-adapter batch semantic issues: the pinned clingen file states 3,733 rows vs the published 4,106 (snapshot drift + the release routes 104 invalid/98 unresolved-disease/6 unresolved-target rows to an unshipped excluded/ dir) and states Refuted/Disputed/No-Known-Disease-Relationship classifications on the same footing as positives - the release's 0.01-floor score policy is not reproduced here. Orphanet: this slice states every association (8,503) vs the published 6,784 - the release excludes six association types, 76 no-Ensembl-xref associations and dedupes; the release's 0.5 score for 'Not yet assessed' (367 rows) and its hardcoded germline+somatic alleleOrigins contradicting the source are not reproduced. Reactome: the human filter is identity-by-name (the release's decision, not the file's); transitive ancestors/descendants/paths are not derived. baseline_expression skipped: six aggregated intermediates decode but share no single schema (13 vs 15 columns) - a faithful union needs six differently-shaped sources projected to a common shape plus an 83M-row build (separate effort)."
+}

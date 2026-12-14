@@ -1,0 +1,19 @@
+{
+ "code": "F-19",
+ "created_time": "2026-12-11T15:02:36.659009Z",
+ "event_type": "finding.created",
+ "evidence": "go+enhancer agent report; build/meta_graph.json go_term=48,340 enhancer_to_gene=49,621,622; published counts from croissant.json (reference only)",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "56dc0c19",
+ "metric": null,
+ "observation": "The released enhancer_to_gene dataset's MD5 intervalId repeats 2,246 times in the published data, while the declared composition key (file accession, chromosome, start, end, Ensembl gene id, gene symbol as stated) is unique on in-bounds rows (0 repeats, measured) - the release's own identity surrogate collides where the sources do not. go.obo is OBO text (48,340 Term + 11 Typedef stanzas, ids unique across all stanzas; 10,248 obsolete kept, as the release keeps them). The rE2G score-bounds selection [0.6, 1.0] is the release's closed-interval policy with no justification stated; the release's further exclusions (unresolved target/biosample/interval type) account for the +822,037 superset over published (49,621,622 vs 48,799,585; every published row verified to match an in-bounds pinned row on accession/interval/gene/type with identical score). The rE2G files' extension '.bed.gz' lies - they are gzipped headered TSVs; the release's MD5 key omits the gene symbol because the files state one Ensembl id under a second symbol.",
+ "references": [],
+ "subject": "F-19",
+ "title": "The released enhancer_to_gene dataset's MD5 intervalId repeats 2,246 times in the published data, while the declared composition key (file accession, chromosome, start, end, Ensembl gene id, gene symbol as stated) is unique on in-bounds rows (0 repeats, measured) - the release's own identity surrogate collides where the sources do not. go.obo is OBO text (48,340 Term + 11 Typedef stanzas, ids unique across all stanzas; 10,248 obsolete kept, as the release keeps them). The rE2G score-bounds selection [0.6, 1.0] is the release's closed-interval policy with no justification stated; the release's further exclusions (unresolved target/biosample/interval type) account for the +822,037 superset over published (49,621,622 vs 48,799,585; every published row verified to match an in-bounds pinned row on accession/interval/gene/type with identical score). The rE2G files' extension '.bed.gz' lies - they are gzipped headered TSVs; the release's MD5 key omits the gene symbol because the files state one Ensembl id under a second symbol."
+}

@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "c3397b89"
+ ],
+ "code": "B-23",
+ "created_time": "2026-12-11T15:04:56.964930Z",
+ "description": {
+  "message": "Verified drug-family batch (original author + fixer; orchestrator-verified via build_report: 183,292,746 nodes, 0 unresolved failures, both drug bindings published; fixer's final gates: pytest 11 full, pyright 0, check clean, run 0 failures). Root-cause fixes: array_join/concat handle types retyped to the runtime-computed nullability; jsonl_records adapter's paren-wrapped read_json subquery removed. drug_mechanism_evidence 10,890; pharmacogenomics_evidence 41,684."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "5e0d0180",
+ "references": [],
+ "subject": "B-23",
+ "title": "Verified drug-family batch (original author + fixer; orchestrator-verified via build_report: 183,292,746 nodes, 0 unresolved failures, both drug bindings published; fixer's final gates: pytest 11 full, pyright 0, check clean, run 0 failures). Root-cause fixes: array_join/concat handle types retyped to the runtime-computed nullability; jsonl_records adapter's paren-wrapped read_json subquery removed. drug_mechanism_evidence 10,890; pharmacogenomics_evidence 41,684."
+}

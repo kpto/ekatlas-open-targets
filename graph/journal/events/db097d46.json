@@ -1,0 +1,19 @@
+{
+ "based_revision": "11797960",
+ "change": null,
+ "code": "P-25",
+ "created_time": "2026-12-11T15:34:47.205423Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "db097d46",
+ "rationale": "No file states a score or direction, so no record carries one; the release's rescalings, constant stamps and promotions are declared non-reproduced; the faithful candidate universe for credible sets is already declared as l2g_prediction.",
+ "references": [],
+ "subject": "Evidence-rest batch: reactome_evidence (11,492 - injective declared composition excluding the release's order-dependent free-text array; constant-1.0 score stamping not reproduced), uniprot_literature_evidence (7,697 - label-load-bearing composition, 60 collision groups measured; high/medium score mapping not restated), expression_atlas_evidence (242,545 - one measured collision declared; resourceScore's unstated 0.05 ceiling and [62,100] percentile floor stated); gwas_credible_sets/clinical_precedence/crispr_screen/gene_burden-AZ-Genebass skipped with asset-gap, derived-only, identity and volume reasons",
+ "title": "No file states a score or direction, so no record carries one; the release's rescalings, constant stamps and promotions are declared non-reproduced; the faithful candidate universe for credible sets is already declared as l2g_prediction."
+}

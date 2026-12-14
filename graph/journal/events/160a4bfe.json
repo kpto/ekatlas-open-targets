@@ -1,0 +1,19 @@
+{
+ "based_revision": "91e4a04e",
+ "change": null,
+ "code": "P-13",
+ "created_time": "2026-12-11T06:16:42.643995Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "160a4bfe",
+ "rationale": "One evidence record kind per source per the design record; identities are declared compositions with measured collision counts; the release's score policies (significance x confidence, rescalings, cutoffs) remain undeclared until a scoring batch declares them per constant.",
+ "references": [],
+ "subject": "Evidence batch 2: eight evidence streams declared (eva + eva_somatic, uniprot variants, genomics_england/panelapp, crispr/ProjectScore, cancer_biomarkers, cancer_gene_census, impc disease-model summary, finngen gene burden) - each an asset, source relation(s), derived evidence relation, record kind and binding with published-count shortfall stated; scores stay the sources' own fields, release scoring policy not restated",
+ "title": "One evidence record kind per source per the design record; identities are declared compositions with measured collision counts; the release's score policies (significance x confidence, rescalings, cutoffs) remain undeclared until a scoring batch declares them per constant."
+}

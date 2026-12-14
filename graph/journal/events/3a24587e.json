@@ -1,0 +1,19 @@
+{
+ "based_revision": "2fa20983",
+ "change": null,
+ "code": "P-15",
+ "created_time": "2026-12-11T08:34:16.111987Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "3a24587e",
+ "rationale": "Exact-count matches where the pinned sources state the merge faithfully; shortfalls and skips declared rather than faked; the release's distortions (dead MONDO branch, symbol invention, unscoped merge pollution) stated as limitations, not reproduced.",
+ "references": [],
+ "subject": "Entity batch: biosample (35,594 - exact, ranked uberon-efo-CL merge with cell-root scoping declared), disease_hpo (32,180 - exact), homology (3,817,240 - exact, source-accession identity, human-anchored swap declared), disease_phenotype (144,654 pairs - declared shortfall from donated obsolete xrefs); chembl_bioactivity/chemical_probe/gene_sets skipped with reasons (Postgres dump, Excel, derived-only assets)",
+ "title": "Exact-count matches where the pinned sources state the merge faithfully; shortfalls and skips declared rather than faked; the release's distortions (dead MONDO branch, symbol invention, unscoped merge pollution) stated as limitations, not reproduced."
+}

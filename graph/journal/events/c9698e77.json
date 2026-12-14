@@ -1,0 +1,19 @@
+{
+ "code": "F-7",
+ "created_time": "2026-12-11T04:07:47.896541Z",
+ "event_type": "finding.created",
+ "evidence": "research/core-entities.md section 7; subagent schema decode of intermediate/chembl_molecule (2,921,148 rows; crossReferences non-null exactly in the 11,160 drugbank-xref molecules); build: 16,037 drug records vs 19,402 published",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "c9698e77",
+ "metric": null,
+ "observation": "The published drug_molecule dataset's definition of 'drug' diverges from its own prose: the code applies a 4-way OR (drugbank xref OR clinical report OR mechanism of action OR chemical probe) while the release description lists different criteria (known indication / known MoA / DrugBank / chemical probe); neither is machine-checkable. Additionally input/drug/drugbank.csv.gz is headerless (the shipped CSV reader cannot decode it) and the FDA UNII lists are absent from the mirror. The declared slice implements three of the four code criteria (drugbank xref via the intermediate's folded crossReferences, clinical-report chembl_mapping, literature MoA) and excludes aact-MoA (name-based identity) and chemical-probe (workbook ambiguity); maximumClinicalStage is absent from the intermediate, so the WITHDRAWAL-to-APPROVAL folding and asymmetric stage roll-up distortions are absent rather than reproduced.",
+ "references": [],
+ "subject": "F-7",
+ "title": "The published drug_molecule dataset's definition of 'drug' diverges from its own prose: the code applies a 4-way OR (drugbank xref OR clinical report OR mechanism of action OR chemical probe) while the release description lists different criteria (known indication / known MoA / DrugBank / chemical probe); neither is machine-checkable. Additionally input/drug/drugbank.csv.gz is headerless (the shipped CSV reader cannot decode it) and the FDA UNII lists are absent from the mirror. The declared slice implements three of the four code criteria (drugbank xref via the intermediate's folded crossReferences, clinical-report chembl_mapping, literature MoA) and excludes aact-MoA (name-based identity) and chemical-probe (workbook ambiguity); maximumClinicalStage is absent from the intermediate, so the WITHDRAWAL-to-APPROVAL folding and asymmetric stage roll-up distortions are absent rather than reproduced."
+}

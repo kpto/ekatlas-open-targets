@@ -1,0 +1,19 @@
+{
+ "code": "F-24",
+ "created_time": "2026-12-11T16:28:44.785695Z",
+ "event_type": "finding.created",
+ "evidence": "remainder agent report; build_report 267,566,428 nodes / 45 components / 141,291,859 edges, 0 unresolved failures; published counts from croissant.json (reference only)",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "f8287f3e",
+ "metric": null,
+ "observation": "Remainder-batch measured facts: clinical_target declared from the graph's OWN relations (MoA candidates \u00d7 study mappings) yields 10,759 pairs vs published 17,280 - the release's gated + curated-ChEMBL regime, stage-rank policy (WITHDRAWAL=1..UNKNOWN=13, min-rank wins) and QC/confidence filters are not re-derived, and 7,716 candidate pairs state no mapping link. chemical_probe: an xlsx zip+XML sheet adapter decodes the workbook (shared/inline strings, header-resolved columns); 1,244 probe-target pairs vs published 1,265 rows / 1,248 probes; the release's symbol\u2192UniProt\u2192target path differs from the declared symbol\u2192ENSG; the release's 17 multi-row probes are UniProt fan-out a 1:1 catalogue cannot re-derive; the high-quality column is curated judgment with no stated criterion. gene_sets: 2 of 3 thirds declared (GO from goa_human.gaf 828,740 rows excluding 1,289 NOT| negatives; Reactome from Ensembl2Reactome human rows) = 20,074 sets vs published 24,439; the ChEMBL third is skipped (binary pg_dump archive); the release's descendant-propagation enrichment policy exists in no input. GAF column 4 states GO relation terms (enables, NOT|\u2026), not GAF qualifiers - measured.",
+ "references": [],
+ "subject": "F-24",
+ "title": "Remainder-batch measured facts: clinical_target declared from the graph's OWN relations (MoA candidates \u00d7 study mappings) yields 10,759 pairs vs published 17,280 - the release's gated + curated-ChEMBL regime, stage-rank policy (WITHDRAWAL=1..UNKNOWN=13, min-rank wins) and QC/confidence filters are not re-derived, and 7,716 candidate pairs state no mapping link. chemical_probe: an xlsx zip+XML sheet adapter decodes the workbook (shared/inline strings, header-resolved columns); 1,244 probe-target pairs vs published 1,265 rows / 1,248 probes; the release's symbol\u2192UniProt\u2192target path differs from the declared symbol\u2192ENSG; the release's 17 multi-row probes are UniProt fan-out a 1:1 catalogue cannot re-derive; the high-quality column is curated judgment with no stated criterion. gene_sets: 2 of 3 thirds declared (GO from goa_human.gaf 828,740 rows excluding 1,289 NOT| negatives; Reactome from Ensembl2Reactome human rows) = 20,074 sets vs published 24,439; the ChEMBL third is skipped (binary pg_dump archive); the release's descendant-propagation enrichment policy exists in no input. GAF column 4 states GO relation terms (enables, NOT|\u2026), not GAF qualifiers - measured."
+}

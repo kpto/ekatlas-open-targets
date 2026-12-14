@@ -1,0 +1,19 @@
+{
+ "code": "F-12",
+ "created_time": "2026-12-11T07:28:07.638980Z",
+ "event_type": "finding.created",
+ "evidence": "association-depth agent report; pipeline/pts/src/pts/transformers/association/scoring.py + pts config toPropagate; published overall_direct vs overall_indirect comparison; research/association-views.md",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "2254886d",
+ "metric": null,
+ "observation": "The release's indirect associations propagate UPWARD: evidence about a disease scores that disease's ANCESTORS (is_a only, reflexive, full transitive closure, no depth limit; scoped to surviving coalesced terms here vs the reference's all-EFO index). Verified against published data: all direct pairs are a subset of indirect, and the 25,287 target-disease pairs indirect adds confirm the gained disease is an ancestor of the directly-evidenced one. Both scored sources carry toPropagate:true in pts config (only expression_atlas is false). Also: neither pinned evidence source states a datatypeId (the release stamps per-source constants), so a per-datatype view would add nothing beyond the per-datasource partition; and IntOGen states no date column while G2P's 'date of last review' backs no declared relation - scored evidence carries no dates, so the novelty/timeseries year policy (undated->current_year+1, window 10/scale 2/shift 3) has nothing to consume and no timeseries is faked.",
+ "references": [],
+ "subject": "F-12",
+ "title": "The release's indirect associations propagate UPWARD: evidence about a disease scores that disease's ANCESTORS (is_a only, reflexive, full transitive closure, no depth limit; scoped to surviving coalesced terms here vs the reference's all-EFO index). Verified against published data: all direct pairs are a subset of indirect, and the 25,287 target-disease pairs indirect adds confirm the gained disease is an ancestor of the directly-evidenced one. Both scored sources carry toPropagate:true in pts config (only expression_atlas is false). Also: neither pinned evidence source states a datatypeId (the release stamps per-source constants), so a per-datatype view would add nothing beyond the per-datasource partition; and IntOGen states no date column while G2P's 'date of last review' backs no declared relation - scored evidence carries no dates, so the novelty/timeseries year policy (undated->current_year+1, window 10/scale 2/shift 3) has nothing to consume and no timeseries is faked."
+}

@@ -1,0 +1,19 @@
+{
+ "based_revision": "d5632b6d",
+ "change": null,
+ "code": "P-1",
+ "created_time": "2026-12-11T02:33:05.666871Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "7dd3c369",
+ "rationale": "User direction 2026-12-11: re-derive the release without rerunning upstream computation that produces the primary inputs; using output/ as an asset would invalidate the reimagination because a release cannot be reproduced by referencing itself",
+ "references": [],
+ "subject": "Graph scope: assets are the pinned primary inputs under source/input; source relations decode them; derived relations re-build the release's published datasets; source/output is the comparison target, never an asset",
+ "title": "User direction 2026-12-11: re-derive the release without rerunning upstream computation that produces the primary inputs; using output/ as an asset would invalidate the reimagination because a release cannot be reproduced by referencing itself"
+}

@@ -1,0 +1,19 @@
+{
+ "code": "F-25",
+ "created_time": "2026-12-11T17:36:39.392488Z",
+ "event_type": "finding.created",
+ "evidence": "crispr_screen_evidence binding limitations (quantified chain); build delta 267,566,428 -> 268,045,941 nodes (46 components); published count measured from output/evidence_crispr_screen parquet",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "f7cdde44",
+ "metric": null,
+ "observation": "CRISPR screen hit files state 479,513 hit-call rows; the release keeps 30,237 Positive/Negative-Hit rows, of which 18,711 fall in the 23 studies its curated mapping covers, expands to 23,495 via multi-disease mappings, and drops unresolvable targets - published: 21,631. The declared slice states the files' rows as-is (study|gene|TSS|phenotype_score composition; 32 key-sharing groups of 65 all-Non-Hit rows collapse, the files state no tie-breaker); per-record agreement with the release is declared unverified. The encode_re2g filename-identity precedent made the previously-skipped stream declarable: 45 pinned hit-list files decoded with filename-borne study identity.",
+ "references": [],
+ "subject": "F-25",
+ "title": "CRISPR screen hit files state 479,513 hit-call rows; the release keeps 30,237 Positive/Negative-Hit rows, of which 18,711 fall in the 23 studies its curated mapping covers, expands to 23,495 via multi-disease mappings, and drops unresolvable targets - published: 21,631. The declared slice states the files' rows as-is (study|gene|TSS|phenotype_score composition; 32 key-sharing groups of 65 all-Non-Hit rows collapse, the files state no tie-breaker); per-record agreement with the release is declared unverified. The encode_re2g filename-identity precedent made the previously-skipped stream declarable: 45 pinned hit-list files decoded with filename-borne study identity."
+}

@@ -1,0 +1,19 @@
+{
+ "code": "F-15",
+ "created_time": "2026-12-11T08:35:22.405071Z",
+ "event_type": "finding.created",
+ "evidence": "variant-annotation agent report; alpha_missense_selected_predictions relation + select_alpha_missense_prediction operation in the build; protein_function_predictions asset declared without relation",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "c553d8eb",
+ "metric": null,
+ "observation": "AlphaMissense annotation coverage measured on the variant index (8,519,647 rows): 1,134,571 variants (13.3%) annotated; 557,494 (variant, transcript) keys are stated by both the canonical and isoform files with differing scores - canonical precedence declared and verified on 2,000 samples. The release's tie-break by VEP consequence rank and its normalisedScore [-1,1] min-max mapping across incomparable methods are not reproduced (stated limitations; raw score carried). The protein_function_predictions dump (6.05GB, 1,253,883 rows, 7 analyses incl. sift) is LOAD DATA-escaped with per-row gzip-encoded VEP uint16 matrices keyed by translation_md5: the framework has no binary logical type, so no source relation can type the matrix column; and reaching variants needs the VEP consequence chain (external tool runs, outside declaration). The binary-type extension is deferred - even with it, the SIFT layer cannot reach variant records without VEP.",
+ "references": [],
+ "subject": "F-15",
+ "title": "AlphaMissense annotation coverage measured on the variant index (8,519,647 rows): 1,134,571 variants (13.3%) annotated; 557,494 (variant, transcript) keys are stated by both the canonical and isoform files with differing scores - canonical precedence declared and verified on 2,000 samples. The release's tie-break by VEP consequence rank and its normalisedScore [-1,1] min-max mapping across incomparable methods are not reproduced (stated limitations; raw score carried). The protein_function_predictions dump (6.05GB, 1,253,883 rows, 7 analyses incl. sift) is LOAD DATA-escaped with per-row gzip-encoded VEP uint16 matrices keyed by translation_md5: the framework has no binary logical type, so no source relation can type the matrix column; and reaching variants needs the VEP consequence chain (external tool runs, outside declaration). The binary-type extension is deferred - even with it, the SIFT layer cannot reach variant records without VEP."
+}

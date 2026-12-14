@@ -1,0 +1,19 @@
+{
+ "based_revision": "42f6b63d",
+ "change": null,
+ "code": "P-16",
+ "created_time": "2026-12-11T08:34:26.136447Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "ed7ecd1a",
+ "rationale": "Three custom decoders (csv_preamble, orphanet XML via ElementTree, headerless TSV) composed via the evidence_adapters fragment; source-stated fields preserved with the release's score policies not restated.",
+ "references": [],
+ "subject": "Evidence-adapter batch: clingen (3,733 - preamble-boundary adapter, declared composition identity), orphanet (8,503 - XML decoder adapter, states every association), reactome (2,889 human pathways exact + 2,905 stated parent-child edges - headerless TSV adapter, positional columns declared); baseline_expression deferred (schema heterogeneity + 83M-row union)",
+ "title": "Three custom decoders (csv_preamble, orphanet XML via ElementTree, headerless TSV) composed via the evidence_adapters fragment; source-stated fields preserved with the release's score policies not restated."
+}

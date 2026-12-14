@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "0e8a22f2"
+ ],
+ "code": "B-3",
+ "created_time": "2026-12-11T03:18:50.730624Z",
+ "description": {
+  "message": "Declared the disease foundation: efo_otar_slim asset, obo_graph_json adapter (planner+executor), efo_node and efo_edge source relations with nested meta structure (basicPropertyValues, comments, definition, deprecated, subsets, synonyms, xrefs). Verified: decode SQL proven against the pinned document (57,993 nodes / 9,941 deprecated / 71,270 edges, no missing declared columns), pytest green (11 full gate), pyright 0 errors. Coalescing derived relations, the disease record and its binding are the next slice."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "2268ce35",
+ "references": [],
+ "subject": "B-3",
+ "title": "Declared the disease foundation: efo_otar_slim asset, obo_graph_json adapter (planner+executor), efo_node and efo_edge source relations with nested meta structure (basicPropertyValues, comments, definition, deprecated, subsets, synonyms, xrefs). Verified: decode SQL proven against the pinned document (57,993 nodes / 9,941 deprecated / 71,270 edges, no missing declared columns), pytest green (11 full gate), pyright 0 errors. Coalescing derived relations, the disease record and its binding are the next slice."
+}

@@ -1,0 +1,19 @@
+{
+ "based_revision": "ee8fc0a7",
+ "change": null,
+ "code": "P-3",
+ "created_time": "2026-12-11T03:13:52.321444Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "2dfc79d5",
+ "rationale": "The first slice answers 'what is the platform's gene namespace': the pinned Ensembl 116 dump states the genes; the canonical-chromosome scope is a declared derived relation, not hidden in the adapter; the target record is the platform's candidacy anchor. The meta-graph document is the published catalogue for researchers exploring the platform; no jsonl file target.",
+ "references": [],
+ "subject": "Target identity slice: Ensembl human core asset + headerless TSV adapter + ensembl_gene/ensembl_seq_region source relations + canonical_chromosome_gene derived relation + target record + binding + meta-graph catalogue target (no jsonl dump target)",
+ "title": "The first slice answers 'what is the platform's gene namespace': the pinned Ensembl 116 dump states the genes; the canonical-chromosome scope is a declared derived relation, not hidden in the adapter; the target record is the platform's candidacy anchor. The meta-graph document is the published catalogue for researchers exploring the platform; no jsonl file target."
+}

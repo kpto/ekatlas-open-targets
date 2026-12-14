@@ -1,0 +1,19 @@
+{
+ "based_revision": "9c82ed96",
+ "change": null,
+ "code": "P-27",
+ "created_time": "2026-12-11T16:28:45.531419Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "f94df6d6",
+ "rationale": "clinical_target demonstrates a dataset built from the graph's own declared relations rather than external outputs; the probe and gene-set slices state their resolution-path and policy shortfalls per binding.",
+ "references": [],
+ "subject": "Remainder batch: clinical_target (10,759 pairs derived from the graph's own clinical-report + MoA relations - the parallel-world derivation pattern), chemical_probe (1,244 pairs via the xlsx adapter), gene_sets (20,074 sets, GO + Reactome thirds, ChEMBL third blocked)",
+ "title": "clinical_target demonstrates a dataset built from the graph's own declared relations rather than external outputs; the probe and gene-set slices state their resolution-path and policy shortfalls per binding."
+}

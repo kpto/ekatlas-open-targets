@@ -1,0 +1,19 @@
+{
+ "code": "F-13",
+ "created_time": "2026-12-11T08:34:15.344706Z",
+ "event_type": "finding.created",
+ "evidence": "entity batch agent report; build/meta_graph.json counts (biosample 35,594 exact; disease_hpo 32,180 exact; homology 3,817,240 exact; disease_phenotype 144,654 vs 168,445 declared shortfall)",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "6e51b113",
+ "metric": null,
+ "observation": "Entity batch semantic issues, measured: disease_phenotype's released join drops 116k ORPHA-file annotations on an ORPHA-vs-'Orphanet:' xref spelling mismatch (published rows are OMIM/DECIPHER only); disease_hpo publishes hasAlternativeId-derived 'obsoleteTerms' that are not the source's deprecated flags and its 'HPO subset' name covers 10+ embedded ontologies; homology's 13-species whitelist is substantive (human tables span 100+ species) and the release invents query symbols for homologue genes plus a positional 'priority score' - neither reproduced. Framework: DuckDB 2.0.1 disables single-arrow lambdas and sqlglot cannot emit the new form, so shipped transform_items/drop_null_items are unusable (array flattening moved into row ops).",
+ "references": [],
+ "subject": "F-13",
+ "title": "Entity batch semantic issues, measured: disease_phenotype's released join drops 116k ORPHA-file annotations on an ORPHA-vs-'Orphanet:' xref spelling mismatch (published rows are OMIM/DECIPHER only); disease_hpo publishes hasAlternativeId-derived 'obsoleteTerms' that are not the source's deprecated flags and its 'HPO subset' name covers 10+ embedded ontologies; homology's 13-species whitelist is substantive (human tables span 100+ species) and the release invents query symbols for homologue genes plus a positional 'priority score' - neither reproduced. Framework: DuckDB 2.0.1 disables single-arrow lambdas and sqlglot cannot emit the new form, so shipped transform_items/drop_null_items are unusable (array flattening moved into row ops)."
+}

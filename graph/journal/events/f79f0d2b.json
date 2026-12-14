@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "01379fa7"
+ ],
+ "code": "B-9",
+ "created_time": "2026-12-11T04:20:44.205545Z",
+ "description": {
+  "message": "Declared the annotation slices (subagent-authored): sequence_term 2,620 records (published count matched exactly; SO_ vs SO: CURIE dialect divergence declared, not rewritten) and mouse_phenotype 67,242 model-grain records (published 187,694 at finer grain \u2014 shortfall declared; the three-hop MGI-to-ENSG join policy stated, not re-derived). Reactome deferred: headerless TSV decode needed. Build at agent completion: 9,383,183 nodes / 9 components, no unresolved failures; independent re-verification queued until the concurrent IntOGen slice finishes editing."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "f79f0d2b",
+ "references": [],
+ "subject": "B-9",
+ "title": "Declared the annotation slices (subagent-authored): sequence_term 2,620 records (published count matched exactly; SO_ vs SO: CURIE dialect divergence declared, not rewritten) and mouse_phenotype 67,242 model-grain records (published 187,694 at finer grain \u2014 shortfall declared; the three-hop MGI-to-ENSG join policy stated, not re-derived). Reactome deferred: headerless TSV decode needed. Build at agent completion: 9,383,183 nodes / 9 components, no unresolved failures; independent re-verification queued until the concurrent IntOGen slice finishes editing."
+}

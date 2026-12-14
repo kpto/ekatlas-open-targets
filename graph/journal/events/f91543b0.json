@@ -1,0 +1,19 @@
+{
+ "based_revision": "e4aeff90",
+ "change": null,
+ "code": "P-18",
+ "created_time": "2026-12-11T09:00:47.129431Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "f91543b0",
+ "rationale": "The validated intermediates state the memberships faithfully at full volume; the published annotation layer (confidence, replication flags, rescaling, EAF) is declared as non-re-run downstream policy rather than faked.",
+ "references": [],
+ "subject": "Credible-set batch: credible_set record (5,985,854 - exact, identity = the set's stated md5 accession) + variant_member_of_credible_set MEMBER_OF edge (141,221,750 - exact, 15 membership statistics as edge properties, both endpoints resolving by construction to the variant index)",
+ "title": "The validated intermediates state the memberships faithfully at full volume; the published annotation layer (confidence, replication flags, rescaling, EAF) is declared as non-re-run downstream policy rather than faked."
+}

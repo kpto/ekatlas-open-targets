@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "2e3889c0"
+ ],
+ "code": "B-14",
+ "created_time": "2026-12-11T07:28:09.215555Z",
+ "description": {
+  "message": "Declared the association-depth slice (subagent-authored). Agent-verified before a concurrent author's in-progress file broke the shared repo: pytest 11 passed, pyright 0 in its own files (1 error in another author's hpoa_tsv.py at its run), check passed, run 67,204 edges (6,472 direct + 60,732 indirect), 0 failures. ORCHESTRATOR CLEAN-BOUNDARY VERIFICATION PENDING (entity agent mid-edit); a correction event will follow if combined verification disagrees. Framework mechanics recorded: published relations require a reader (assembly refuses dangling outputs - resolved by the view target); Selection.extract allows only one struct-navigation level (join-of-join needs an intermediate stage)."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "2fa20983",
+ "references": [],
+ "subject": "B-14",
+ "title": "Declared the association-depth slice (subagent-authored). Agent-verified before a concurrent author's in-progress file broke the shared repo: pytest 11 passed, pyright 0 in its own files (1 error in another author's hpoa_tsv.py at its run), check passed, run 67,204 edges (6,472 direct + 60,732 indirect), 0 failures. ORCHESTRATOR CLEAN-BOUNDARY VERIFICATION PENDING (entity agent mid-edit); a correction event will follow if combined verification disagrees. Framework mechanics recorded: published relations require a reader (assembly refuses dangling outputs - resolved by the view target); Selection.extract allows only one struct-navigation level (join-of-join needs an intermediate stage)."
+}

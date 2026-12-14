@@ -1,0 +1,19 @@
+{
+ "code": "F-20",
+ "created_time": "2026-12-11T15:04:09.865287Z",
+ "event_type": "finding.created",
+ "evidence": "model-views agent report; l2g_prediction binding 61,590,763 records in meta_graph; research/association-views.md sections 2.5-2.6",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "1e79c922",
+ "metric": null,
+ "observation": "The l2g intermediates state 61.6M candidate pairs (31 features, zero nulls - 0.0-fill conflates absent signal with absent data; feature order is a hidden contract the mirror does not state; labels are PRESUMED effectors via 0.91 rare-variant cut + clinical precedence + OTG gold standard, not curated causal genes; effector diseases span 8 unresolved ontologies), but the published scored dataset (3,897,376 rows) requires the trained model: P(effector), SHAP attributions and the 0.05 survival cut are model-execution steps outside declaration; the model artifacts exist as binaries and the training chain is not re-derivable (gold standard input/l2g/otg_gold_standard.json absent). The 0.05 threshold is policy on an uncalibrated probability - 'no row' does not mean 'score 0' (below cut OR outside the protein-coding universe). Colocalisation is a staging DAG (312M-row pairwise overlap over 141M memberships; CLPP, h3/h4 posteriors, 1e-4/1e-5 priors, beta coalescing) with no raw assets in the mirror - re-deriving it would be reconstruction, not declaration.",
+ "references": [],
+ "subject": "F-20",
+ "title": "The l2g intermediates state 61.6M candidate pairs (31 features, zero nulls - 0.0-fill conflates absent signal with absent data; feature order is a hidden contract the mirror does not state; labels are PRESUMED effectors via 0.91 rare-variant cut + clinical precedence + OTG gold standard, not curated causal genes; effector diseases span 8 unresolved ontologies), but the published scored dataset (3,897,376 rows) requires the trained model: P(effector), SHAP attributions and the 0.05 survival cut are model-execution steps outside declaration; the model artifacts exist as binaries and the training chain is not re-derivable (gold standard input/l2g/otg_gold_standard.json absent). The 0.05 threshold is policy on an uncalibrated probability - 'no row' does not mean 'score 0' (below cut OR outside the protein-coding universe). Colocalisation is a staging DAG (312M-row pairwise overlap over 141M memberships; CLPP, h3/h4 posteriors, 1e-4/1e-5 priors, beta coalescing) with no raw assets in the mirror - re-deriving it would be reconstruction, not declaration."
+}

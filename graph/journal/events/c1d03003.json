@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "ed7ecd1a"
+ ],
+ "code": "B-16",
+ "created_time": "2026-12-11T08:34:26.944241Z",
+ "description": {
+  "message": "Verified evidence-adapter batch (subagent-authored, orchestrator-verified at the same clean boundary): clingen/orphanet/reactome slices green; whole-graph build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11, pyright 0, check clean. CONFIRMS the pending association-depth revision: its 67,204 edges are present in the verified 70,109 (plus 2,905 reactome hierarchy edges); combined verification passed with no corrections needed."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "c1d03003",
+ "references": [],
+ "subject": "B-16",
+ "title": "Verified evidence-adapter batch (subagent-authored, orchestrator-verified at the same clean boundary): clingen/orphanet/reactome slices green; whole-graph build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11, pyright 0, check clean. CONFIRMS the pending association-depth revision: its 67,204 edges are present in the verified 70,109 (plus 2,905 reactome hierarchy edges); combined verification passed with no corrections needed."
+}

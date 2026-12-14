@@ -1,0 +1,19 @@
+{
+ "based_revision": "782a98eb",
+ "change": null,
+ "code": "P-9",
+ "created_time": "2026-12-11T04:20:43.428701Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "01379fa7",
+ "rationale": "Both slices decode with shipped/existing machinery only; the reactome slice is deferred because its headerless TSVs need a compliant decode the constraints excluded (queued: generalize the headerless-TSV adapter).",
+ "references": [],
+ "subject": "Annotation slices: sequence_term (so.json via the existing OBO Graph adapter; 2,620 labelled-class records, CURIE underscore dialect stated as a limitation, deprecated classes kept as the export marks them) and mouse_phenotype (IMPC mouse_model.csv at model grain; 67,242 records, finer published grain declared as shortfall)",
+ "title": "Both slices decode with shipped/existing machinery only; the reactome slice is deferred because its headerless TSVs need a compliant decode the constraints excluded (queued: generalize the headerless-TSV adapter)."
+}

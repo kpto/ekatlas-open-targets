@@ -1,0 +1,16 @@
+{
+ "code": "BEGIN-1",
+ "created_time": "2026-12-11T02:30:20.926412Z",
+ "event_type": "beginning",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas init",
+   "type": "cli"
+  }
+ ],
+ "id": "d5632b6d",
+ "references": [],
+ "subject": "BEGIN-1",
+ "title": "Beginning"
+}

@@ -1,0 +1,19 @@
+{
+ "code": "F-5",
+ "created_time": "2026-12-11T03:35:52.167974Z",
+ "event_type": "finding.created",
+ "evidence": "research/xref_emitter_test.py + research/xref_missing_diag.py over the pinned efo_otar_slim.json; build/meta_graph.json total_nodes=125,011; pipeline/pts/src/pts/transformers/disease/coalescing.py annotate_xref_duplicates",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "5dd04986",
+ "metric": null,
+ "observation": "The reference xref coalescing pass has five guardrails beyond the two equivalence arms: merge-prefix scoping (efo/mondo/hp/orphanet/oba only), hub cap 40, bridge-group dropout, a subclass-ancestor guard, and a measurement-branch guard at EFO_0001444. The first three are declarable in the resolution's field of view and are declared; the last two read the graph of links, which a term-annotation operation cannot see. Without them the namespace diverges from the published one by exactly 10 terms (9 ancestor-guarded pairs incl. EFO_0005288/MONDO_0005061; 1 measurement pair EFO_0803536/MONDO_0005301 - EFO_0803536 sits under the measurement branch, 25,456 terms do). Verified: the declared build yields 46,278 disease terms; the published CURIE set (46,288) is a strict superset - 0 asserted terms are absent from the release.",
+ "references": [],
+ "subject": "F-5",
+ "title": "The reference xref coalescing pass has five guardrails beyond the two equivalence arms: merge-prefix scoping (efo/mondo/hp/orphanet/oba only), hub cap 40, bridge-group dropout, a subclass-ancestor guard, and a measurement-branch guard at EFO_0001444. The first three are declarable in the resolution's field of view and are declared; the last two read the graph of links, which a term-annotation operation cannot see. Without them the namespace diverges from the published one by exactly 10 terms (9 ancestor-guarded pairs incl. EFO_0005288/MONDO_0005061; 1 measurement pair EFO_0803536/MONDO_0005301 - EFO_0803536 sits under the measurement branch, 25,456 terms do). Verified: the declared build yields 46,278 disease terms; the published CURIE set (46,288) is a strict superset - 0 asserted terms are absent from the release."
+}

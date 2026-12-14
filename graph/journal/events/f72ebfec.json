@@ -1,0 +1,19 @@
+{
+ "code": "F-2",
+ "created_time": "2026-12-11T03:13:51.557619Z",
+ "event_type": "finding.created",
+ "evidence": "coord_system.txt.gz (id 4 = chromosome GRCh38, 25 regions); seq_region/gene join grouped by coord_system_id; pts/utils/ensembl/queries.py CANONICAL_CHROMOSOMES name list; research/core-entities.md target contract",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "f72ebfec",
+ "metric": null,
+ "observation": "OT's target scope is declared as a name list (seq_region name in 1-22,X,Y,MT), but the same names exist under GRCh37/NCBI36/NCBI35/NCBI34 coordinate systems in the dump; the dump's own coord_system table states coord_system 4 = chromosome/GRCh38 with exactly those 25 regions, and genes sit only on cs 4 (78,733), cs 3 patches (7,678) and LRG (1,324). The name-list filter yields the right gene set here, but the scope it states is not what the dump states: 'canonical human chromosome' is a coordinate-system property, not a name property.",
+ "references": [],
+ "subject": "F-2",
+ "title": "OT's target scope is declared as a name list (seq_region name in 1-22,X,Y,MT), but the same names exist under GRCh37/NCBI36/NCBI35/NCBI34 coordinate systems in the dump; the dump's own coord_system table states coord_system 4 = chromosome/GRCh38 with exactly those 25 regions, and genes sit only on cs 4 (78,733), cs 3 patches (7,678) and LRG (1,324). The name-list filter yields the right gene set here, but the scope it states is not what the dump states: 'canonical human chromosome' is a coordinate-system property, not a name property."
+}

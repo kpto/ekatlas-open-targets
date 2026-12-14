@@ -1,0 +1,19 @@
+{
+ "code": "F-26",
+ "created_time": "2026-12-11T17:36:40.147316Z",
+ "event_type": "finding.created",
+ "evidence": "tar listing + PGDMP magic bytes via tar xzOf | od; command -v psql pg_restore empty",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "7b106f49",
+ "metric": null,
+ "observation": "The ChEMBL asset (input/chembl/chembl.tar.gz) contains chembl_37_postgresql.dmp in PostgreSQL CUSTOM-FORMAT BINARY (PGDMP magic verified) nested inside another tar; decoding it requires pg_restore, and no PostgreSQL tools exist in this environment. chembl_bioactivity, drug_warning and gene_sets' ChEMBL third therefore remain blocked unless PostgreSQL installation is authorized (a system change) - the feasibility probe's answer for the user decision.",
+ "references": [],
+ "subject": "F-26",
+ "title": "The ChEMBL asset (input/chembl/chembl.tar.gz) contains chembl_37_postgresql.dmp in PostgreSQL CUSTOM-FORMAT BINARY (PGDMP magic verified) nested inside another tar; decoding it requires pg_restore, and no PostgreSQL tools exist in this environment. chembl_bioactivity, drug_warning and gene_sets' ChEMBL third therefore remain blocked unless PostgreSQL installation is authorized (a system change) - the feasibility probe's answer for the user decision."
+}

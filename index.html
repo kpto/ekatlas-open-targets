@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ekatlas × Open Targets — a parallel-world release</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --panel-2: #1c2430;
+    --edge: #2a3442;
+    --fg: #e6edf3;
+    --muted: #8b98a9;
+    --accent: #f0883e;
+    --accent-2: #58a6ff;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--sans); }
+  body { line-height: 1.55; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 64px 24px 96px; }
+  header h1 { font-size: clamp(28px, 4vw, 44px); margin: 0 0 8px; letter-spacing: -0.02em; }
+  header .lead { color: var(--muted); max-width: 62ch; font-size: 17px; margin: 0 0 4px; }
+  header .sub { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  header .sub code { font-family: var(--mono); color: var(--fg); background: var(--panel); padding: 1px 6px; border-radius: 5px; }
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-top: 40px; }
+  .card {
+    background: linear-gradient(180deg, var(--panel), var(--panel-2));
+    border: 1px solid var(--edge); border-radius: 14px; padding: 22px 22px 20px;
+    display: flex; flex-direction: column; transition: border-color .15s, transform .15s;
+  }
+  .card:hover { border-color: #3b475a; transform: translateY(-2px); }
+  .card h2 { margin: 0; font-size: 20px; letter-spacing: -0.01em; }
+  .badge { display: inline-block; font-family: var(--mono); font-size: 11px; letter-spacing: .04em;
+           text-transform: uppercase; color: var(--bg); background: var(--accent);
+           padding: 2px 8px; border-radius: 999px; margin-bottom: 12px; width: fit-content; }
+  .card.p-b { background: linear-gradient(180deg, #16202b, #182430); }
+  .card.p-b .badge { background: var(--accent-2); }
+  .card .desc { color: var(--muted); font-size: 14.5px; margin: 8px 0 16px; flex: 1; }
+  .stats { font-family: var(--mono); font-size: 12.5px; color: var(--fg); opacity: .85;
+           display: grid; gap: 4px; margin-bottom: 18px; }
+  .stats span { color: var(--muted); }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; }
+  a.btn { text-decoration: none; font-size: 13.5px; font-weight: 600; padding: 9px 14px;
+          border-radius: 9px; border: 1px solid var(--edge); color: var(--fg); background: #0f1620; }
+  a.btn:hover { border-color: #45536a; }
+  a.btn.primary { background: var(--accent); color: #10151c; border-color: transparent; }
+  a.btn.primary:hover { filter: brightness(1.07); }
+  .card.p-b a.btn.primary { background: var(--accent-2); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--edge);
+           color: var(--muted); font-size: 13px; }
+  footer a { color: var(--accent-2); text-decoration: none; }
+  footer code { font-family: var(--mono); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Ekatlas × Open Targets</h1>
+      <p class="lead">
+        One ekatlas graph re-deriving the Open Targets 26.12 release from its pinned primary
+        inputs and intermediates — the same platform, as if the consortium had declared meaning
+        from the start. Every identity is a source key or a declared composition; every policy
+        constant carries its direction; every shortfall is stated in the binding that carries it.
+      </p>
+      <p class="sub">
+        A declaration is a claim; the produced graph is the evidence. Open the
+        <strong>Design Viewer</strong> to read the argument, or the <strong>Iteration Console</strong>
+        to read the revisions that built it.
+      </p>
+    </header>
+
+    <main class="grid">
+      <section class="card p-a">
+        <span class="badge">otp-26.12 · re-derivation</span>
+        <h2>The parallel-world release</h2>
+        <p class="desc">
+          Which targets are implicated in which diseases, at what integrated score, on what
+          evidence — entity namespaces, twenty-plus evidence streams, credible-set memberships,
+          interactions, clinical and drug families, and the scored association edge with its
+          direct and indirect fulfilments bound separately. The published release is never an
+          asset: it is the diff surface.
+        </p>
+        <div class="stats">
+          <div><span>schema</span> 48 record kinds · 3 edge families</div>
+          <div><span>produced</span> 270,796,484 nodes · 141,291,859 edges</div>
+          <div><span>coverage</span> 49 of 64 datasets declared · 12 exact to published counts</div>
+          <div><span>ledger</span> 30 findings · 29 proposals · 28 revisions</div>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="graph/exports/site/">Design Viewer</a>
+          <a class="btn" href="graph/exports/site/console/">Iteration Console</a>
+        </div>
+      </section>
+
+      <section class="card p-b">
+        <span class="badge">the study</span>
+        <h2>What the diff exposes</h2>
+        <p class="desc">
+          The comparative question: how much semantics does the release leave implicit, and what
+          does a meaning-first declaration discipline expose? Invented identities (sha1-over-labels
+          evidence ids, an MD5 intervalId repeating 2,246×), policy living in code and config,
+          meaning that exists only in prose, absence handled four different ways — each measured,
+          cited, and contrasted with the declaration that forces it to be stated.
+        </p>
+        <div class="stats">
+          <div><span>artifacts</span> research/coverage_matrix.md · research/comparative_findings.md</div>
+          <div><span>exact datasets</span> target · transcript · so · biosample · disease_hpo · homology · reactome · go · tractability · credible_set(+variant) · drug_warning</div>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="research/comparative_findings.md">Comparative findings</a>
+          <a class="btn" href="research/coverage_matrix.md">Coverage matrix</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Built with <code>ekatlas</code> from the pinned otp-26.12 mirror (<code>source/</code> →
+      <code>~/data/otp-26.12</code>): the argument reads back with <code>ekatlas check</code>, the
+      plan compiles with <code>ekatlas workflow</code>, the graph builds with
+      <code>ekatlas run</code>. Static viewers under <code>graph/exports/site/</code>; serve the
+      repository root statically to browse them.
+    </footer>
+  </div>
+</body>
+</html>

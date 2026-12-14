@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "8e1d7057"
+ ],
+ "code": "B-4",
+ "created_time": "2026-12-11T03:24:43.495417Z",
+ "description": {
+  "message": "Declared and verified the label-coalescing slice: curie value operation + emitter, supersede_label_collisions relation operation + emitter (mondo<efo<oba<orphanet<hp<other priority, CURIE tie-break stated), live_ontology_term / label_resolved_ontology_term / coalesced_ontology_term derived relations, disease record + binding. Gates: pytest 11 passed (full), pyright 0 errors, ekatlas check composes 2 records / 4 source relations / 4 derived relations / 2 bindings with no review notes; ekatlas run built 126,618 nodes (78,733 target + 47,885 disease). Independent verification: build count equals a duckdb simulation of the declared semantics (48,049 live - 164 label-superseded), and the published disease CURIE set (46,288) is a strict subset - the 1,597-term difference is the cross-reference pass, stated as the binding's coverage shortfall."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "978d9105",
+ "references": [],
+ "subject": "B-4",
+ "title": "Declared and verified the label-coalescing slice: curie value operation + emitter, supersede_label_collisions relation operation + emitter (mondo<efo<oba<orphanet<hp<other priority, CURIE tie-break stated), live_ontology_term / label_resolved_ontology_term / coalesced_ontology_term derived relations, disease record + binding. Gates: pytest 11 passed (full), pyright 0 errors, ekatlas check composes 2 records / 4 source relations / 4 derived relations / 2 bindings with no review notes; ekatlas run built 126,618 nodes (78,733 target + 47,885 disease). Independent verification: build count equals a duckdb simulation of the declared semantics (48,049 live - 164 label-superseded), and the published disease CURIE set (46,288) is a strict subset - the 1,597-term difference is the cross-reference pass, stated as the binding's coverage shortfall."
+}

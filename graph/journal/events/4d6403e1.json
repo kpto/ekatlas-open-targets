@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "2dfc79d5"
+ ],
+ "code": "B-2",
+ "created_time": "2026-12-11T03:13:55.943435Z",
+ "description": {
+  "message": "Declared the target identity slice: ensembl_human_core asset (Ensembl 116 GRCh38 dump, pinned), headerless gz TSV adapter (positional decode, backslash-N nulls, declared-type casts, fail-on-mismatch), ensembl_gene + ensembl_seq_region source relations, canonical_chromosome_gene derived relation (join + declared canonical-chromosome scope), target record, binding keyed by Ensembl stable id, meta-graph catalogue target. Verified: pytest 11 passed (full gate), pyright 0 errors, ekatlas check reads the argument back clean, ekatlas run built 78,733 target nodes - exactly the row count of the published target dataset. Philosophy tests split into cheap always-on checks and EKATLAS_FULL_GATE opt-in blueprint checks."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "4d6403e1",
+ "references": [],
+ "subject": "B-2",
+ "title": "Declared the target identity slice: ensembl_human_core asset (Ensembl 116 GRCh38 dump, pinned), headerless gz TSV adapter (positional decode, backslash-N nulls, declared-type casts, fail-on-mismatch), ensembl_gene + ensembl_seq_region source relations, canonical_chromosome_gene derived relation (join + declared canonical-chromosome scope), target record, binding keyed by Ensembl stable id, meta-graph catalogue target. Verified: pytest 11 passed (full gate), pyright 0 errors, ekatlas check reads the argument back clean, ekatlas run built 78,733 target nodes - exactly the row count of the published target dataset. Philosophy tests split into cheap always-on checks and EKATLAS_FULL_GATE opt-in blueprint checks."
+}

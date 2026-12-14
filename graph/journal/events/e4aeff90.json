@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "97432344"
+ ],
+ "code": "B-17",
+ "created_time": "2026-12-11T08:35:23.980520Z",
+ "description": {
+  "message": "Verified variant annotation slice (subagent-authored, orchestrator-verified): build 32,059,434 nodes / 24 components / 70,109 edges unchanged (annotations extend variant records, no new nodes), variant records 8,519,647, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "e4aeff90",
+ "references": [],
+ "subject": "B-17",
+ "title": "Verified variant annotation slice (subagent-authored, orchestrator-verified): build 32,059,434 nodes / 24 components / 70,109 edges unchanged (annotations extend variant records, no new nodes), variant records 8,519,647, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures."
+}

@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "6d4cee8f"
+ ],
+ "code": "B-24",
+ "created_time": "2026-12-11T15:27:06.005868Z",
+ "description": {
+  "message": "Verified clinical-family batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean; orchestrator confirmed run totals 183,905,623 nodes / 141,291,859 edges, 0 unresolved failures). clinical_report 298,982 + clinical_indication 52,161 records published bindings; four source relations declared-but-unbound with reasons (stop reasons, NER tables - no trial key, registry dump unreadable). Findings filed earlier as 66a58da6 (aact.zip's 2.5GB dump, EMA/PMDA skips, identities, policy shortfalls)."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "11797960",
+ "references": [],
+ "subject": "B-24",
+ "title": "Verified clinical-family batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean; orchestrator confirmed run totals 183,905,623 nodes / 141,291,859 edges, 0 unresolved failures). clinical_report 298,982 + clinical_indication 52,161 records published bindings; four source relations declared-but-unbound with reasons (stop reasons, NER tables - no trial key, registry dump unreadable). Findings filed earlier as 66a58da6 (aact.zip's 2.5GB dump, EMA/PMDA skips, identities, policy shortfalls)."
+}

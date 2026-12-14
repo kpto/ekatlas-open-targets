@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "160a4bfe"
+ ],
+ "code": "B-13",
+ "created_time": "2026-12-11T06:16:43.281695Z",
+ "description": {
+  "message": "Verified evidence batch 2 (subagent-authored, orchestrator-verified): build 28,014,641 nodes across 17 components + 6,472 edges, 0 failures; pytest 11 passed (full), pyright 0 errors. eva 4,228,796 rows, gene_burden(finngen) 9,027,551, impc 5,219,733, cancer_gene_census 82,074, uniprot 39,844, panelapp 31,665, cbio 1,441, ProjectScore 713 - shortfalls/overages vs published stated per binding. Five streams skipped with reasons (adapter/scale needs)."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "d0c40bb6",
+ "references": [],
+ "subject": "B-13",
+ "title": "Verified evidence batch 2 (subagent-authored, orchestrator-verified): build 28,014,641 nodes across 17 components + 6,472 edges, 0 failures; pytest 11 passed (full), pyright 0 errors. eva 4,228,796 rows, gene_burden(finngen) 9,027,551, impc 5,219,733, cancer_gene_census 82,074, uniprot 39,844, panelapp 31,665, cbio 1,441, ProjectScore 713 - shortfalls/overages vs published stated per binding. Five streams skipped with reasons (adapter/scale needs)."
+}

@@ -1,0 +1,19 @@
+{
+ "based_revision": "f79f0d2b",
+ "change": null,
+ "code": "P-10",
+ "created_time": "2026-12-11T04:22:41.191659Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "d00d8086",
+ "rationale": "Evidence records are one kind per source per the design record; identities are the sources' own keys or declared compositions with caveats \u2014 the release's sha1-over-labels fabrication is not reproduced; contract semantic issues (rescaling constants, confidence vocabulary, SAMPLES/TOTAL_SAMPLES column meanings, no direction) are stated as limitations, not silently re-derived.",
+ "references": [],
+ "subject": "Evidence slices batch 1: intogen_driver_evidence (derived key SYMBOL|COHORT|CANCER_TYPE, source states no row key, 4,478 records, no exclusions, published 4,223 \u2014 over-assertion declared) and gene2phenotype_evidence (7-way panel union + distinct on the source's own g2p_id, 3,856 records vs published 4,905 \u2014 unverified agreement declared)",
+ "title": "Evidence records are one kind per source per the design record; identities are the sources' own keys or declared compositions with caveats \u2014 the release's sha1-over-labels fabrication is not reproduced; contract semantic issues (rescaling constants, confidence vocabulary, SAMPLES/TOTAL_SAMPLES column meanings, no direction) are stated as limitations, not silently re-derived."
+}

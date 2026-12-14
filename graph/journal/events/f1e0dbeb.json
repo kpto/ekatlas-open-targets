@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "f94df6d6"
+ ],
+ "code": "B-27",
+ "created_time": "2026-12-11T16:28:46.287452Z",
+ "description": {
+  "message": "Verified remainder batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 267,566,428 nodes / 45 components / 141,291,859 edges). COVERAGE COMPLETE ON THE DECLARABLE RANGE: 45 of 64 datasets declared; the remaining 19 are credential-blocked (study, gwas study-index), format-blocked (chembl dump third of gene_sets, pharmacovigilance openfda, drug_warning), corpus-blocked (europepmc, literature_*), staging-blocked (colocalisation, clinical_precedence, crispr_screen) or volume-deferred (gene_burden AZ/Genebass). Coverage matrix updated."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "f1e0dbeb",
+ "references": [],
+ "subject": "B-27",
+ "title": "Verified remainder batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 267,566,428 nodes / 45 components / 141,291,859 edges). COVERAGE COMPLETE ON THE DECLARABLE RANGE: 45 of 64 datasets declared; the remaining 19 are credential-blocked (study, gwas study-index), format-blocked (chembl dump third of gene_sets, pharmacovigilance openfda, drug_warning), corpus-blocked (europepmc, literature_*), staging-blocked (colocalisation, clinical_precedence, crispr_screen) or volume-deferred (gene_burden AZ/Genebass). Coverage matrix updated."
+}

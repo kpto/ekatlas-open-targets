@@ -1,0 +1,19 @@
+{
+ "based_revision": "f6091556",
+ "change": null,
+ "code": "P-29",
+ "created_time": "2026-12-11T19:39:42.233265Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "a53fc85b",
+ "rationale": "Route 3 (structuralAlerts) closed honestly - not the contract; Route 1 kept fidelity to the pinned bytes; Route 2 (sqlite) never needed. Identities: declared compositions with measured uniqueness, no hash surrogates.",
+ "references": [],
+ "subject": "ChEMBL wave via portable pg_restore (the user's chosen route): drug_warning (2,009 - exact), chembl_bioactivity (2,747,958 vs 2,755,480 - the \u22127,522 resolution-path difference declared; funnel 24,527,044\u21922,476,989\u2192credit fan-out restated as a declared step), gene_sets' ChEMBL third (576 directly-annotated classes vs 714 propagated rows - declared, not reconciled); the pinned dump remains the asset, decode lives in the adapter",
+ "title": "Route 3 (structuralAlerts) closed honestly - not the contract; Route 1 kept fidelity to the pinned bytes; Route 2 (sqlite) never needed. Identities: declared compositions with measured uniqueness, no hash surrogates."
+}

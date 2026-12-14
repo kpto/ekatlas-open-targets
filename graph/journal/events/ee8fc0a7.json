@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "26edd22e"
+ ],
+ "code": "B-1",
+ "created_time": "2026-12-11T02:59:43.543798Z",
+ "description": {
+  "message": "Answered START-HERE.md design record; declared root Graph purpose in project/graph/graph.py; philosophy tests split into cheap always-on checks and opt-in full-gate blueprint checks (EKATLAS_FULL_GATE=1). pytest green (7+4s fast, 11 full); ekatlas check reads the argument back clean."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "ee8fc0a7",
+ "references": [],
+ "subject": "B-1",
+ "title": "Answered START-HERE.md design record; declared root Graph purpose in project/graph/graph.py; philosophy tests split into cheap always-on checks and opt-in full-gate blueprint checks (EKATLAS_FULL_GATE=1). pytest green (7+4s fast, 11 full); ekatlas check reads the argument back clean."
+}

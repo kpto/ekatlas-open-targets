@@ -1,0 +1,19 @@
+{
+ "based_revision": "54c0d03d",
+ "change": null,
+ "code": "P-26",
+ "created_time": "2026-12-11T15:59:04.702257Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "e9780a1a",
+ "rationale": "The six intermediates are the given assets; the projection makes their heterogeneity explicit in the plan instead of hiding it in a union; the released grain's measured collisions justify the label-bearing identity.",
+ "references": [],
+ "subject": "baseline_expression slice: one asset with six members -> six source relations -> project_to_common_shape relation operation (typed CAST(NULL) absences for each source's missing columns) -> 83,628,728 records over a measured-unique 8-column identity; the release's identifier-validation exclusions declared as the +338,698 shortfall position",
+ "title": "The six intermediates are the given assets; the projection makes their heterogeneity explicit in the plan instead of hiding it in a union; the released grain's measured collisions justify the label-bearing identity."
+}

@@ -1,0 +1,19 @@
+{
+ "based_revision": "c1d03003",
+ "change": null,
+ "code": "P-17",
+ "created_time": "2026-12-11T08:35:23.179700Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "97432344",
+ "rationale": "The variant record gains its first declared annotation properties; every selection policy and deviation from the release is stated; the unreachable published variantEffect (VEP/GERP/LOFTEE/FoldX/GPN-Star/gnomAD) is enumerated as tool/asset requirements, not faked.",
+ "references": [],
+ "subject": "Variant annotation slice: alphamissense asset (canonical+isoform members), two source relations, alpha_missense_predictions + selection relation operation (maximum pathogenicity, canonical precedence, declared tie-break), variant record extended with alpha_missense_score/prediction/transcript properties, binding left-join; protein_function_predictions declared as asset-only pending a binary type",
+ "title": "The variant record gains its first declared annotation properties; every selection policy and deviation from the release is stated; the unreachable published variantEffect (VEP/GERP/LOFTEE/FoldX/GPN-Star/gnomAD) is enumerated as tool/asset requirements, not faked."
+}

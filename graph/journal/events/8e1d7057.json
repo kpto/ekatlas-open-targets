@@ -1,0 +1,19 @@
+{
+ "based_revision": "2268ce35",
+ "change": null,
+ "code": "P-5",
+ "created_time": "2026-12-11T03:24:39.458986Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "8e1d7057",
+ "rationale": "The disease namespace is scoped from the pinned EFO-OTAR-slim graph: liveness from the source's own meta, same-label collisions settled by the curated ontology priority. The cross-reference-equivalence pass is declared next; until then the binding states the coverage shortfall rather than hiding it.",
+ "references": [],
+ "subject": "Label-coalescing slice: curie value operation, supersede_label_collisions relation operation (declared priority table, CURIE tie-break), live/label_resolved/coalesced_ontology_term derived relations, disease record + binding with stated cross-reference shortfall",
+ "title": "The disease namespace is scoped from the pinned EFO-OTAR-slim graph: liveness from the source's own meta, same-label collisions settled by the curated ontology priority. The cross-reference-equivalence pass is declared next; until then the binding states the coverage shortfall rather than hiding it."
+}

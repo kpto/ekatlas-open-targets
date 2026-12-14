@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "3a24587e"
+ ],
+ "code": "B-15",
+ "created_time": "2026-12-11T08:34:16.913488Z",
+ "description": {
+  "message": "Verified entity batch (subagent-authored, orchestrator-verified at a clean boundary): build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures. HPOA TSV adapter + 7 row-op routes composed via the entities fragment."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "42f6b63d",
+ "references": [],
+ "subject": "B-15",
+ "title": "Verified entity batch (subagent-authored, orchestrator-verified at a clean boundary): build 32,059,434 nodes / 24 components / 70,109 edges, pytest 11 passed (full), pyright 0 errors, check clean, 0 failures. HPOA TSV adapter + 7 row-op routes composed via the entities fragment."
+}

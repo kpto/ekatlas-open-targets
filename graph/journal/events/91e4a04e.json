@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "dcfdb43e"
+ ],
+ "code": "B-12",
+ "created_time": "2026-12-11T06:01:20.084474Z",
+ "description": {
+  "message": "Implemented the composition-fragment refactor and launched the parallel fan-out: download agent (missing mirror assets), evidence-adapter agent (clingen/orphanet/reactome/baseline_expression), entity agent (biosample/disease_hpo/disease_phenotype/homology/gene_sets), alongside the still-running evidence batch 2. Four agents, zero shared edit surfaces."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "91e4a04e",
+ "references": [],
+ "subject": "B-12",
+ "title": "Implemented the composition-fragment refactor and launched the parallel fan-out: download agent (missing mirror assets), evidence-adapter agent (clingen/orphanet/reactome/baseline_expression), entity agent (biosample/disease_hpo/disease_phenotype/homology/gene_sets), alongside the still-running evidence batch 2. Four agents, zero shared edit surfaces."
+}

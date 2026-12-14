@@ -1,0 +1,19 @@
+{
+ "code": "F-3",
+ "created_time": "2026-12-11T03:18:46.403978Z",
+ "event_type": "finding.created",
+ "evidence": "pipeline/pts/src/pts/transformers/disease/coalescing.py (798 lines: _ONTOLOGY_WEIGHTS, _MERGE_PREFIXES, _MAX_XREF_FANOUT=40, MEASUREMENT, annotate_name_duplicates, annotate_xref_duplicates, resolve_replacement_chains, absorb_obsolete_content); disease.py n_clean filter; efo_otar_slim.json counts verified via duckdb (57,993 nodes, 9,941 deprecated, 71,270 edges)",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "c012e9be",
+ "metric": null,
+ "observation": "The disease namespace's identity resolution is OT's densest policy: 57,990 CLASS nodes (9,941 source-deprecated) coalesce to 46,288 published terms via two ordered passes. Pass 1 merges identical lowercased labels across ontologies, survivor = curated priority (mondo 1 < efo 2 < oba 3 < orphanet 4 < hp 100 < other 99); pass 2 merges cross-ontology xref equivalents (direct cross-reference arm, no hierarchy guard; shared fine-grained xref + exact name arm, with hierarchy guard, fan-out cap 40, merge prefixes efo/mondo/hp/orphanet/oba only, and a measurement-branch guard at EFO_0001444). Losers are marked deprecated with IAO_0100001 pointers; chains resolve to the first live term, ambiguities left unresolved and only logged; merged-away synonyms/labels are donated to survivors. The priority table and the cap are policy; the xref pass docstring documents its guardrails with issue references, but the priority table appears in no release doc. Tie-breaks within equal prefix rank depend on sort stability.",
+ "references": [],
+ "subject": "F-3",
+ "title": "The disease namespace's identity resolution is OT's densest policy: 57,990 CLASS nodes (9,941 source-deprecated) coalesce to 46,288 published terms via two ordered passes. Pass 1 merges identical lowercased labels across ontologies, survivor = curated priority (mondo 1 < efo 2 < oba 3 < orphanet 4 < hp 100 < other 99); pass 2 merges cross-ontology xref equivalents (direct cross-reference arm, no hierarchy guard; shared fine-grained xref + exact name arm, with hierarchy guard, fan-out cap 40, merge prefixes efo/mondo/hp/orphanet/oba only, and a measurement-branch guard at EFO_0001444). Losers are marked deprecated with IAO_0100001 pointers; chains resolve to the first live term, ambiguities left unresolved and only logged; merged-away synonyms/labels are donated to survivors. The priority table and the cap are policy; the xref pass docstring documents its guardrails with issue references, but the priority table appears in no release doc. Tie-breaks within equal prefix rank depend on sort stability."
+}

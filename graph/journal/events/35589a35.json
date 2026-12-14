@@ -1,0 +1,19 @@
+{
+ "based_revision": "978d9105",
+ "change": null,
+ "code": "P-6",
+ "created_time": "2026-12-11T03:35:52.840324Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "35589a35",
+ "rationale": "The disease namespace must settle cross-reference equivalence as well as label collisions; the two hierarchy guards are undeclared with an honest, quantified shortfall because they read the link graph, outside the resolution's field of view.",
+ "references": [],
+ "subject": "Cross-reference coalescing: coalesce_by_cross_reference relation operation + router-composed emitter, xref_resolved_ontology_term relation, coalesced_ontology_term rewired onto it, disease binding updated with the declared 10-term hierarchy-guard divergence",
+ "title": "The disease namespace must settle cross-reference equivalence as well as label collisions; the two hierarchy guards are undeclared with an honest, quantified shortfall because they read the link graph, outside the resolution's field of view."
+}

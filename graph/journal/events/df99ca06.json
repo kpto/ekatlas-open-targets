@@ -1,0 +1,19 @@
+{
+ "code": "F-23",
+ "created_time": "2026-12-11T15:59:04.055144Z",
+ "event_type": "finding.created",
+ "evidence": "baseline-expression agent report; intermediate schemas/counts measured via duckdb; published count from croissant.json (reference only); build 267,534,351 nodes with baseline_expression records = 83,628,728",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "df99ca06",
+ "metric": null,
+ "observation": "The six baseline_expression intermediates are schema-heterogeneous (13 vs 15 columns; tissue/celltype dimensions vary; PRIDE carries targetFromSourceId but no specificity; Tabula's inactive dimension columns are all-null) and the release's 6-field identity grain COLLIDES: GTEx 58,988 + PRIDE 8,030 rows share a released key because several source labels map to one biosample id - the declared 8-column composition (with both labels) is measured unique over all 83,628,728 rows. PRIDE targetIds remain source accessions (0/542,022 ENSG). The published union (83,290,030) sits 338,698 below the pinned intermediates' total: the release's identifier-validation exclusions are not restated. Upstream aggregation lineage is invisible (raw inputs absent from the intermediates' own provenance).",
+ "references": [],
+ "subject": "F-23",
+ "title": "The six baseline_expression intermediates are schema-heterogeneous (13 vs 15 columns; tissue/celltype dimensions vary; PRIDE carries targetFromSourceId but no specificity; Tabula's inactive dimension columns are all-null) and the release's 6-field identity grain COLLIDES: GTEx 58,988 + PRIDE 8,030 rows share a released key because several source labels map to one biosample id - the declared 8-column composition (with both labels) is measured unique over all 83,628,728 rows. PRIDE targetIds remain source accessions (0/542,022 ENSG). The published union (83,290,030) sits 338,698 below the pinned intermediates' total: the release's identifier-validation exclusions are not restated. Upstream aggregation lineage is invisible (raw inputs absent from the intermediates' own provenance)."
+}

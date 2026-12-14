@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "e1130c5b"
+ ],
+ "code": "B-7",
+ "created_time": "2026-12-11T03:55:23.609249Z",
+ "description": {
+  "message": "Variant identity slice (subagent-authored, orchestrator-verified): three narrow source relations over the present assets (UniProt variants, EVA ndjson via shipped readers; validated credible-set variants via parquet), variant_index derived relation declaring the coordinate identity (chromosome, position, ref, alt parsed from the stated variantId composition, caveated as a coordinate key not rsID/HGVS), variant record + binding. Build: 9,288,950 nodes across 4 components; 8,519,647 variant records vs 8,518,109 published (net +1,538: the release's inclusion validation is not re-run; pharmacogenomics excluded; VEP/predictor annotation not re-derivable - input/variant/* assets absent, finding 91b2f4e0). Gates re-verified by orchestrator: pytest 11 passed (full), pyright 0 errors. Follow-up review: confirm the binding states the over-assertion shortfall and the two cast() union bridges."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "34bff026",
+ "references": [],
+ "subject": "B-7",
+ "title": "Variant identity slice (subagent-authored, orchestrator-verified): three narrow source relations over the present assets (UniProt variants, EVA ndjson via shipped readers; validated credible-set variants via parquet), variant_index derived relation declaring the coordinate identity (chromosome, position, ref, alt parsed from the stated variantId composition, caveated as a coordinate key not rsID/HGVS), variant record + binding. Build: 9,288,950 nodes across 4 components; 8,519,647 variant records vs 8,518,109 published (net +1,538: the release's inclusion validation is not re-run; pharmacogenomics excluded; VEP/predictor annotation not re-derivable - input/variant/* assets absent, finding 91b2f4e0). Gates re-verified by orchestrator: pytest 11 passed (full), pyright 0 errors. Follow-up review: confirm the binding states the over-assertion shortfall and the two cast() union bridges."
+}

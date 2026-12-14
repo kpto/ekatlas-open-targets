@@ -1,0 +1,19 @@
+{
+ "based_revision": "f1e0dbeb",
+ "change": null,
+ "code": "P-28",
+ "created_time": "2026-12-11T17:36:40.902197Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "71a14f32",
+ "rationale": "The re2g precedent proved filename-positional identity declarable; the slice states every hit call the files state and declares the release's Positive/Negative-Hit filtering, curated-study scope and disease expansion as the published-vs-stated gap, plus the measured 32-group collapse without tie-breaker.",
+ "references": [],
+ "subject": "crispr_screen slice: 45-file hit-list decode with filename-borne study identity, declared study|gene|TSS|phenotype_score composition, 479,513 records stating the files' rows as-is with the release's filter chain quantified in the binding",
+ "title": "The re2g precedent proved filename-positional identity declarable; the slice states every hit call the files state and declares the release's Positive/Negative-Hit filtering, curated-study scope and disease expansion as the published-vs-stated gap, plus the measured 32-group collapse without tie-breaker."
+}

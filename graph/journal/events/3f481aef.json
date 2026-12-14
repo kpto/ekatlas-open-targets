@@ -1,0 +1,19 @@
+{
+ "code": "F-21",
+ "created_time": "2026-12-11T15:04:55.431249Z",
+ "event_type": "finding.created",
+ "evidence": "drug-family fixer report; build_report.json 183,292,746 nodes / 0 unresolved failures; drug_mechanism_evidence 10,890 + pharmacogenomics_evidence 41,684 published bindings",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "3f481aef",
+ "metric": null,
+ "observation": "Drug-family semantic issues: the mechanism chain's three evidential regimes include one whose curated ChEMBL data is undecodable (binary Postgres dump); the release's gate (0.80/0.70 confidences, stage exemptions, link-share 0.8, class-level collapse 20) is visible only in the kept view - the pinned report intermediate keeps 4,266 of 10,890 candidates and confidence is self-assessed by the extractor; pharmacogenomics: 4,879 drug mentions resolve to no accession under the declared case-folded exact-match policy (the release's _drug_name_lut, mirrored with 214 multi-molecule names), no isDirectTarget flag (OT inference over a dataset not re-derived), the phenotype lookup silently bounds the vocabulary (its unparsed dump is empty in this release), and the release's variant-identity explosion + phenotype-text replacement are declared non-reproduced (41,684 records vs 33,485 published - a declared grain difference). pharmacovigilance skipped: input/openfda absent; drug_warning skipped: built solely from the undecodable ChEMBL dump. Framework mechanics: DuckDB 2.0.1 cannot parse a paren-wrapped table function in a subquery (FROM (read_json_auto(...)) - ParserException aborting the whole build); over-declaring an Operation handle's result Nullable when runtime nullable_str_result computes STR pushes NullableComputedField downstream and breaks bindings.",
+ "references": [],
+ "subject": "F-21",
+ "title": "Drug-family semantic issues: the mechanism chain's three evidential regimes include one whose curated ChEMBL data is undecodable (binary Postgres dump); the release's gate (0.80/0.70 confidences, stage exemptions, link-share 0.8, class-level collapse 20) is visible only in the kept view - the pinned report intermediate keeps 4,266 of 10,890 candidates and confidence is self-assessed by the extractor; pharmacogenomics: 4,879 drug mentions resolve to no accession under the declared case-folded exact-match policy (the release's _drug_name_lut, mirrored with 214 multi-molecule names), no isDirectTarget flag (OT inference over a dataset not re-derived), the phenotype lookup silently bounds the vocabulary (its unparsed dump is empty in this release), and the release's variant-identity explosion + phenotype-text replacement are declared non-reproduced (41,684 records vs 33,485 published - a declared grain difference). pharmacovigilance skipped: input/openfda absent; drug_warning skipped: built solely from the undecodable ChEMBL dump. Framework mechanics: DuckDB 2.0.1 cannot parse a paren-wrapped table function in a subquery (FROM (read_json_auto(...)) - ParserException aborting the whole build); over-declaring an Operation handle's result Nullable when runtime nullable_str_result computes STR pushes NullableComputedField downstream and breaks bindings."
+}

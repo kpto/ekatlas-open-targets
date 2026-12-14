@@ -1,0 +1,19 @@
+{
+ "code": "F-8",
+ "created_time": "2026-12-11T04:08:33.342206Z",
+ "event_type": "finding.created",
+ "evidence": "research/core-entities.md section 5 (study) asset-gap table; ls source/input/ shows no gwas/ or molqtl/ directories; pts config naming input/gwas|molqtl paths",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "c6055baa",
+ "metric": null,
+ "observation": "The study dataset (3,969,781 rows) is not re-derivable from the mirror: every raw asset it needs is a staging-DAG output that fetch_input.sh never fetched \u2014 input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (LDSC), and the superseded-studies curation. Only graph-internal lookups (output/target, output/disease, output/biosample) exist in the mirror. A study slice would either reference the release's own outputs (forbidden as assets) or re-run upstream staging (outside the graph's control). The slice is deferred until these assets are fetched; the QC policy chain (gentropy staging thresholds) is unreachable from the mirror regardless.",
+ "references": [],
+ "subject": "F-8",
+ "title": "The study dataset (3,969,781 rows) is not re-derivable from the mirror: every raw asset it needs is a staging-DAG output that fetch_input.sh never fetched \u2014 input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (LDSC), and the superseded-studies curation. Only graph-internal lookups (output/target, output/disease, output/biosample) exist in the mirror. A study slice would either reference the release's own outputs (forbidden as assets) or re-run upstream staging (outside the graph's control). The slice is deferred until these assets are fetched; the QC policy chain (gentropy staging thresholds) is unreachable from the mirror regardless."
+}

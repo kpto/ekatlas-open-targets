@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "f91543b0"
+ ],
+ "code": "B-18",
+ "created_time": "2026-12-11T09:00:47.918313Z",
+ "description": {
+  "message": "Verified credible-set batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 38,045,288 nodes / 25 components / 141,291,859 edges - exact deltas over the prior 32,059,434 / 70,109). Full-fidelity declaration: no slice, no volume shortfall."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "ec902d4b",
+ "references": [],
+ "subject": "B-18",
+ "title": "Verified credible-set batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 38,045,288 nodes / 25 components / 141,291,859 edges - exact deltas over the prior 32,059,434 / 70,109). Full-fidelity declaration: no slice, no volume shortfall."
+}

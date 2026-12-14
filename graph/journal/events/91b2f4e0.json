@@ -1,0 +1,19 @@
+{
+ "code": "F-6",
+ "created_time": "2026-12-11T03:38:41.108853Z",
+ "event_type": "finding.created",
+ "evidence": "research/core-entities.md section 3 (variant) asset table with GAP rows; ls source/input/ (no variant/ dir); ls source/intermediate/variant/ (foldx only)",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "91b2f4e0",
+ "metric": null,
+ "observation": "The variant dataset cannot be fully re-derived from the mirror: all input/variant/* reference and annotation assets (reference FASTA/GFF3, GERP bigWigs, VEP cache, protein_function_predictions, AlphaMissense, LOFTEE human_ancestor, gnomAD, GPN-Star, FoldX, lof_curation) are absent \u2014 fetch_input.sh never fetched them; only intermediate/variant/foldx survives. Re-derivable variant row sources that ARE present: input/evidence/uniprot_variants.json.gz, input/evidence/eva.json.gz, input/pharmacogenetics/*, intermediate/validated/credible_set_variant/. A variant slice must therefore declare its coverage shortfall honestly: rows from the present sources, without the VEP/predictor annotation the published dataset carries.",
+ "references": [],
+ "subject": "F-6",
+ "title": "The variant dataset cannot be fully re-derived from the mirror: all input/variant/* reference and annotation assets (reference FASTA/GFF3, GERP bigWigs, VEP cache, protein_function_predictions, AlphaMissense, LOFTEE human_ancestor, gnomAD, GPN-Star, FoldX, lof_curation) are absent \u2014 fetch_input.sh never fetched them; only intermediate/variant/foldx survives. Re-derivable variant row sources that ARE present: input/evidence/uniprot_variants.json.gz, input/evidence/eva.json.gz, input/pharmacogenetics/*, intermediate/validated/credible_set_variant/. A variant slice must therefore declare its coverage shortfall honestly: rows from the present sources, without the VEP/predictor annotation the published dataset carries."
+}

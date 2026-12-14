@@ -1,0 +1,19 @@
+{
+ "code": "F-4",
+ "created_time": "2026-12-11T03:24:38.708958Z",
+ "event_type": "finding.created",
+ "evidence": "duckdb simulation over efo_otar_slim.json (live=48,049; superseded=164; collided survivors=164); build/meta_graph.json total_nodes=126,618 (78,733 target + 47,885 disease); set comparison vs output/disease/00000000.parquet: mine=47,885, pub=46,288, pub_not_in_mine=0, overlap=46,288; coalescing.py annotate_name_duplicates",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "c0b95193",
+ "metric": null,
+ "observation": "Label-collision resolution is a small fraction of OT's disease coalescing: only 164 terms (of 48,049 live) are superseded by identical labels, while the published namespace (46,288) removes 1,761 in total - the cross-reference-equivalence pass carries ~1,597 of the work. Verified: the ekatlas build's disease count (47,885 = 48,049 - 164) matches an independent duckdb simulation of the declared priority semantics exactly, and the published disease CURIE set is a strict subset (0 published ids missing; overlap 46,288). Two semantic issues: (1) OT's tie-break within equal ontology priority is left to its sort's stability - unspecified and potentially unstable; the declaration states CURIE order instead. (2) The priority table (mondo<efo<oba<orphanet<hp<other) is consortium policy stated nowhere in the release, yet decides which term survives every collision.",
+ "references": [],
+ "subject": "F-4",
+ "title": "Label-collision resolution is a small fraction of OT's disease coalescing: only 164 terms (of 48,049 live) are superseded by identical labels, while the published namespace (46,288) removes 1,761 in total - the cross-reference-equivalence pass carries ~1,597 of the work. Verified: the ekatlas build's disease count (47,885 = 48,049 - 164) matches an independent duckdb simulation of the declared priority semantics exactly, and the published disease CURIE set is a strict subset (0 published ids missing; overlap 46,288). Two semantic issues: (1) OT's tie-break within equal ontology priority is left to its sort's stability - unspecified and potentially unstable; the declaration states CURIE order instead. (2) The priority table (mondo<efo<oba<orphanet<hp<other) is consortium policy stated nowhere in the release, yet decides which term survives every collision."
+}

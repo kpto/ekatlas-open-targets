@@ -1,0 +1,19 @@
+{
+ "based_revision": "5e0d0180",
+ "change": null,
+ "code": "P-24",
+ "created_time": "2026-12-11T15:27:05.224465Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "6d4cee8f",
+ "rationale": "Provider grain mixing stated, not hidden; semi-structured TTD blocks and zip JSON arrays decoded by faithful adapters that fail on unexpected shapes; the unreadable providers (EMA Excel, PMDA PDF, AACT registry dump) and the release's stage-rank/QC/link-threshold policies are declared shortfalls, never faked.",
+ "references": [],
+ "subject": "Clinical-family batch: clinical_report (298,982 records - TTD 30,314 + FDA 29,460 + AACT trial-text extractions 239,208; three readable providers of six, bound to one record kind; FDA over-assertion vs the release's unstated filter declared) + clinical_indication (52,161 pairs over the pinned ChEMBL mapping's study links; no max-stage/QC policy stated by the staged assets) + clinical_target skipped (no raw asset; derived-output inputs only)",
+ "title": "Provider grain mixing stated, not hidden; semi-structured TTD blocks and zip JSON arrays decoded by faithful adapters that fail on unexpected shapes; the unreadable providers (EMA Excel, PMDA PDF, AACT registry dump) and the release's stage-rank/QC/link-threshold policies are declared shortfalls, never faked."
+}

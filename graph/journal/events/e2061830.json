@@ -1,0 +1,19 @@
+{
+ "based_revision": "60619f54",
+ "change": null,
+ "code": "P-11",
+ "created_time": "2026-12-11T05:42:32.063943Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "e2061830",
+ "rationale": "The association is the graph's central claim; its score is the release's densest undeclared policy, so every constant, direction and exclusion is declared. Novelty/timeseries/indirect/other datasources are declared out of scope rather than faked.",
+ "references": [],
+ "subject": "Association scoring slice: edge target--associated_with--disease (the platform's core claim), identity = the pair; scored evidence from IntOGen + Gene2Phenotype with every policy constant declared (q-value log10 rescaling floor 0.25, confidence map, top-50 cap as maximum, rank-squared weighting, MAX_HARMONIC_SUM normaliser, weights 1.0/1.0); identity resolution via HGNC + cancer-type mapping + OnToma id lookup; two-of-twenty-datasource coverage stated",
+ "title": "The association is the graph's central claim; its score is the release's densest undeclared policy, so every constant, direction and exclusion is declared. Novelty/timeseries/indirect/other datasources are declared out of scope rather than faked."
+}

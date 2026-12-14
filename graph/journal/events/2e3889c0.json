@@ -1,0 +1,19 @@
+{
+ "based_revision": "d0c40bb6",
+ "change": null,
+ "code": "P-14",
+ "created_time": "2026-12-11T07:28:08.440350Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "2e3889c0",
+ "rationale": "Direct and indirect are two fulfilments of one edge kind per the design record - bound separately, never merged; the per-datasource view cannot ride the edge's single score slot, so it publishes as a reader-queryable relation with the division of labour stated; novelty is declared out of scope because scored evidence carries no dates.",
+ "references": [],
+ "subject": "Association depth: disease_ancestor_closure (is_a, reflexive, upward, coalesced-scoped), datasource_pair_score (2 datasources, 6,474 triples, published unbound with the edge's single-score slot stated), indirect_pair_score bound to the SAME associated_with edge kind as a second fulfilment (60,732 edges), 4 private stages, 2 row operations routed via the association_depth fragment, datasource_view file target (consumer: readers querying the view)",
+ "title": "Direct and indirect are two fulfilments of one edge kind per the design record - bound separately, never merged; the per-datasource view cannot ride the edge's single score slot, so it publishes as a reader-queryable relation with the division of labour stated; novelty is declared out of scope because scored evidence carries no dates."
+}

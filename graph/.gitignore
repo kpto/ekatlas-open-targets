@@ -1,0 +1,10 @@
+build/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+uv.lock
+.scratch/
+
+# Viewer request queue (plugin bridge)
+.ekatlas/

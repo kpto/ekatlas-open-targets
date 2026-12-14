@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "e2061830"
+ ],
+ "code": "B-11",
+ "created_time": "2026-12-11T05:42:32.867202Z",
+ "description": {
+  "message": "Declared and verified the association scoring slice (subagent-authored, orchestrator-verified): 6,472 association edges over 9,383,183 nodes; build 0 failures; pytest 11 passed (full); pyright 0 errors; ekatlas check reads the core-claim edge back. Score policy declared with constants and directions; coverage (2 of ~20 datasources, direct only, no ontology propagation, no novelty) stated in the binding and relation Meanings."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "d9f5606e",
+ "references": [],
+ "subject": "B-11",
+ "title": "Declared and verified the association scoring slice (subagent-authored, orchestrator-verified): 6,472 association edges over 9,383,183 nodes; build 0 failures; pytest 11 passed (full); pyright 0 errors; ekatlas check reads the core-claim edge back. Score policy declared with constants and directions; coverage (2 of ~20 datasources, direct only, no ontology propagation, no novelty) stated in the binding and relation Meanings."
+}

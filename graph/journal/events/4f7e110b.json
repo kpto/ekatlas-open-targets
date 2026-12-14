@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "e5a74c77"
+ ],
+ "code": "B-21",
+ "created_time": "2026-12-11T15:02:39.375469Z",
+ "description": {
+  "message": "Verified GO + enhancer batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 183,292,746 nodes / 33 components / 141,291,859 edges at that run). go_term exact; enhancer_to_gene a verified superset. Model-views and drug-family-fix batches were still in flight at this run; their slices are not all included in these totals."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "4f7e110b",
+ "references": [],
+ "subject": "B-21",
+ "title": "Verified GO + enhancer batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; orchestrator confirmed build_report 183,292,746 nodes / 33 components / 141,291,859 edges at that run). go_term exact; enhancer_to_gene a verified superset. Model-views and drug-family-fix batches were still in flight at this run; their slices are not all included in these totals."
+}

@@ -1,0 +1,19 @@
+{
+ "code": "F-11",
+ "created_time": "2026-12-11T06:52:52.802214Z",
+ "event_type": "finding.created",
+ "evidence": "research/xref... fetch_supplement.log at /home/paul/data/otp-26.12/fetch_supplement.log; download agent report; disk 154G remaining",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "c3a5fa69",
+ "metric": null,
+ "observation": "Mirror asset supplement (fetch_supplement.log): now present \u2014 variant reference/annotation assets (VEP cache 116/GRCh38 tar 27.6GB, GERP bigWig 9.6GB, AlphaMissense hg38+isoforms 1.8GB, LOFTEE human_ancestor FASTA 885MB, reference FASTA/GFF3, SIFT-family protein_function_predictions 6GB, translation_md5, variation attrib), baseline_expression raw (GTEx v11 gene_tpm 74628x19788 GCT + DICE 15 CSVs + Tabula Sapiens h5ad 45GB \u2014 GTEx turned out fully public, no dbGaP), FDA UNII lists, literature PMID/PMCID/DOI mapping. Still BLOCKED on GCP auth (anonymous 401/403): staging outputs input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (bucket open-targets-eu-dev, exact paths+timestamps in fetch_supplement.log); private: lof_curation, foldx (gs://otar013-ppp), gnomAD (gs://gnomad_data_2), literature_export (gs://otar000-evidence_input), PRIDE+parent-mappings (gs://ot-team, gs://baseline_expression). Size-skips: gpn_star ~115GB, Europe PMC OA XML 161GB, openfda 100GB+. The study slice remains blocked until the staging outputs are fetched with credentials.",
+ "references": [],
+ "subject": "F-11",
+ "title": "Mirror asset supplement (fetch_supplement.log): now present \u2014 variant reference/annotation assets (VEP cache 116/GRCh38 tar 27.6GB, GERP bigWig 9.6GB, AlphaMissense hg38+isoforms 1.8GB, LOFTEE human_ancestor FASTA 885MB, reference FASTA/GFF3, SIFT-family protein_function_predictions 6GB, translation_md5, variation attrib), baseline_expression raw (GTEx v11 gene_tpm 74628x19788 GCT + DICE 15 CSVs + Tabula Sapiens h5ad 45GB \u2014 GTEx turned out fully public, no dbGaP), FDA UNII lists, literature PMID/PMCID/DOI mapping. Still BLOCKED on GCP auth (anonymous 401/403): staging outputs input/gwas/{gcca,gcss_pics,gcss_susie}/study, input/molqtl/{eqtl_catalogue,ukb_ppp_eur,finngen_multiome}/study, input/heritability_estimate (bucket open-targets-eu-dev, exact paths+timestamps in fetch_supplement.log); private: lof_curation, foldx (gs://otar013-ppp), gnomAD (gs://gnomad_data_2), literature_export (gs://otar000-evidence_input), PRIDE+parent-mappings (gs://ot-team, gs://baseline_expression). Size-skips: gpn_star ~115GB, Europe PMC OA XML 161GB, openfda 100GB+. The study slice remains blocked until the staging outputs are fetched with credentials."
+}

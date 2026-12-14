@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "e9780a1a"
+ ],
+ "code": "B-26",
+ "created_time": "2026-12-11T15:59:05.359545Z",
+ "description": {
+  "message": "Verified baseline_expression batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run BUILD_EXIT=0, 0 unresolved failures; build 267,534,351 nodes, baseline_expression records 83,628,728 = exact measured union). With this slice 42 of 64 datasets are declared; the remainder are credential-, format-, corpus- or derivation-blocked except the remainder batch in flight (clinical_target, chemical_probe, gene_sets)."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "9c82ed96",
+ "references": [],
+ "subject": "B-26",
+ "title": "Verified baseline_expression batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run BUILD_EXIT=0, 0 unresolved failures; build 267,534,351 nodes, baseline_expression records 83,628,728 = exact measured union). With this slice 42 of 64 datasets are declared; the remainder are credential-, format-, corpus- or derivation-blocked except the remainder batch in flight (clinical_target, chemical_probe, gene_sets)."
+}

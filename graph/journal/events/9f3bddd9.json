@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "3d118297"
+ ],
+ "code": "B-22",
+ "created_time": "2026-12-11T15:04:11.422612Z",
+ "description": {
+  "message": "Verified model-views batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 183,292,746 nodes / 36 components / 141,291,859 edges, l2g_prediction 61,590,763). Split statistics stated as facts, not recomputed. Declaration-only batch: shipped parquet readers suffice, fragment empty."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "9f3bddd9",
+ "references": [],
+ "subject": "B-22",
+ "title": "Verified model-views batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 183,292,746 nodes / 36 components / 141,291,859 edges, l2g_prediction 61,590,763). Split statistics stated as facts, not recomputed. Declaration-only batch: shipped parquet readers suffice, fragment empty."
+}

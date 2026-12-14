@@ -1,0 +1,19 @@
+{
+ "based_revision": "ad30aba3",
+ "change": null,
+ "code": "P-7",
+ "created_time": "2026-12-11T03:37:55.393115Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "e1130c5b",
+ "rationale": "The transcript index is scoped to the canonical-chromosome gene universe already declared; the gene universe relation now publishes the dump's internal gene row so transcripts join on it without restating the canonical-chromosome scope.",
+ "references": [],
+ "subject": "Transcript identity slice: ensembl_transcript member on the existing Ensembl asset (generic adapter reuse), ensembl_transcript source relation, canonical_chromosome_transcript derived relation (join on the dump's internal gene row), transcript record + binding keyed by ENST stable id",
+ "title": "The transcript index is scoped to the canonical-chromosome gene universe already declared; the gene universe relation now publishes the dump's internal gene row so transcripts join on it without restating the canonical-chromosome scope."
+}

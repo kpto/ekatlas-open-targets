@@ -1,0 +1,22 @@
+[project]
+name = "ekatlas-open-targets"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Paul To", email = "kto@ebi.ac.uk" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ekatlas",
+]
+
+[project.scripts]
+ekatlas-open-targets = "ekatlas_open_targets:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+ekatlas = { path = "../ekatlas" }

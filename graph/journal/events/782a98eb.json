@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "8d5d6c53"
+ ],
+ "code": "B-8",
+ "created_time": "2026-12-11T04:07:49.424843Z",
+ "description": {
+  "message": "Declared and verified the drug identity slice (subagent-authored, orchestrator-verified): 16,037 drug records vs 19,402 published (82.7%), the 3,365 shortfall being molecules qualifying only through the excluded criteria; build 9,304,987 nodes across 5 components. Gates re-verified: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Follow-ups queued: the variant binding still lacks its over-assertion Limitation."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "782a98eb",
+ "references": [],
+ "subject": "B-8",
+ "title": "Declared and verified the drug identity slice (subagent-authored, orchestrator-verified): 16,037 drug records vs 19,402 published (82.7%), the 3,365 shortfall being molecules qualifying only through the excluded criteria; build 9,304,987 nodes across 5 components. Gates re-verified: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Follow-ups queued: the variant binding still lacks its over-assertion Limitation."
+}

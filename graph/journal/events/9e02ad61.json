@@ -1,0 +1,19 @@
+{
+ "code": "F-10",
+ "created_time": "2026-12-11T06:16:41.953927Z",
+ "event_type": "finding.created",
+ "evidence": "evidence batch 2 agent report; research/evidence-genetics.md + evidence-functional.md; build 28,014,641 nodes / 17 components verified by orchestrator",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "9e02ad61",
+ "metric": null,
+ "observation": "Evidence batch 2 semantic issues, measured: EVA states no score column at all (the release's significance-x-confidence scoring is policy the source never carries); PanelApp states 8,807 red rows the published dataset drops; COSMIC resourceScore spans 0.25-1.0 with no documented provenance; IMPC scores are 0-100 similarity with no direction stated; UniProt targetModulation is constant on every row. Declared-key collisions exist (eva 1,029, cosmic 6,665, cbio 460, uniprot 27) - stated as limitations, never sha1-over-labels reproduced. Skips with reasons: clingen (preamble rows defeat header sniffing), orphanet (XML), crispr_screen (single-object JSON; per-study identity lives in filenames), gene_burden AZ/Genebass (88M/334M rows - impractical), impc .rpt files (reader fails). Framework finding: DuckDB concat() ignores NULLs, so composed keys with missing parts shorten silently instead of nulling.",
+ "references": [],
+ "subject": "F-10",
+ "title": "Evidence batch 2 semantic issues, measured: EVA states no score column at all (the release's significance-x-confidence scoring is policy the source never carries); PanelApp states 8,807 red rows the published dataset drops; COSMIC resourceScore spans 0.25-1.0 with no documented provenance; IMPC scores are 0-100 similarity with no direction stated; UniProt targetModulation is constant on every row. Declared-key collisions exist (eva 1,029, cosmic 6,665, cbio 460, uniprot 27) - stated as limitations, never sha1-over-labels reproduced. Skips with reasons: clingen (preamble rows defeat header sniffing), orphanet (XML), crispr_screen (single-object JSON; per-study identity lives in filenames), gene_burden AZ/Genebass (88M/334M rows - impractical), impc .rpt files (reader fails). Framework finding: DuckDB concat() ignores NULLs, so composed keys with missing parts shorten silently instead of nulling."
+}

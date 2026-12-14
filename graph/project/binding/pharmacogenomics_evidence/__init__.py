@@ -1,0 +1,1 @@
+"""The pharmacogenomics evidence binding."""

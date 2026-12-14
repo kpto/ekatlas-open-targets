@@ -1,0 +1,19 @@
+{
+ "code": "F-9",
+ "created_time": "2026-12-11T05:42:31.306501Z",
+ "event_type": "finding.created",
+ "evidence": "research/measure-association-slice.py; subagent measurements over intermediate/ontoma/* and input/evidence/intogen; pipeline/pts/src/pts/transformers/association/harmonic.py; association/scoring.py",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "ebda57b5",
+ "metric": null,
+ "observation": "The release's disease-label lookup for Gene2Phenotype evidence is not SQL-reproducible: the OnToma label table's keys are spark-nlp term-track normalised (a plain SQL join hits 0 rows), so the release resolves more label-only disease mappings (3,982 scored g2p rows here vs 4,905 published) through machinery outside the declared data. Also measured: HGNC symbols are unique in the pinned snapshot with no Ensembl collisions; 19 IntOGen cancer-type acronyms are absent from the curated cancer2EFO mapping (263 rows excluded); the MAX_HARMONIC_SUM normaliser (1.6439...) assumes 1000 contributors against a top-50 cap, so an overall score can never reach its documented upper bound of 1.0.",
+ "references": [],
+ "subject": "F-9",
+ "title": "The release's disease-label lookup for Gene2Phenotype evidence is not SQL-reproducible: the OnToma label table's keys are spark-nlp term-track normalised (a plain SQL join hits 0 rows), so the release resolves more label-only disease mappings (3,982 scored g2p rows here vs 4,905 published) through machinery outside the declared data. Also measured: HGNC symbols are unique in the pinned snapshot with no Ensembl collisions; 19 IntOGen cancer-type acronyms are absent from the curated cancer2EFO mapping (263 rows excluded); the MAX_HARMONIC_SUM normaliser (1.6439...) assumes 1000 contributors against a top-50 cap, so an overall score can never reach its documented upper bound of 1.0."
+}

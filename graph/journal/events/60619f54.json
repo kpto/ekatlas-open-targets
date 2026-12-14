@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "d00d8086"
+ ],
+ "code": "B-10",
+ "created_time": "2026-12-11T04:22:41.992341Z",
+ "description": {
+  "message": "Declared and verified the first evidence slices (subagent-authored, orchestrator-verified): 9,383,183 nodes across 9 components (target 78,733, disease 46,278, transcript 644,292, variant 8,519,647, drug 16,037, sequence_term 2,620, mouse_phenotype 67,242, intogen 4,478, gene2phenotype 3,856). Gates re-verified at a clean boundary: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Framework frictions recorded for future slices: read_csv_auto fails on 7-file glob sniffing (per-file members instead); snake_case attribute splitting (g2p_id needs name pinning); concat has no typed Operation handle (wrapped shipped spec); source-contract identity must spell the file's column name."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "60619f54",
+ "references": [],
+ "subject": "B-10",
+ "title": "Declared and verified the first evidence slices (subagent-authored, orchestrator-verified): 9,383,183 nodes across 9 components (target 78,733, disease 46,278, transcript 644,292, variant 8,519,647, drug 16,037, sequence_term 2,620, mouse_phenotype 67,242, intogen 4,478, gene2phenotype 3,856). Gates re-verified at a clean boundary: pytest 11 passed (full), pyright 0 errors, no unresolved failures. Framework frictions recorded for future slices: read_csv_auto fails on 7-file glob sniffing (per-file members instead); snake_case attribute splitting (g2p_id needs name pinning); concat has no typed Operation handle (wrapped shipped spec); source-contract identity must spell the file's column name."
+}

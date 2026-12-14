@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "a53fc85b"
+ ],
+ "code": "B-29",
+ "created_time": "2026-12-11T19:39:43.006188Z",
+ "description": {
+  "message": "Verified ChEMBL wave (subagent-authored, orchestrator-verified at a clean boundary): build RC=0, 270,796,484 nodes / 48 components / 141,291,859 edges, 0 unresolved; delta exact (+2,750,543 = 2,747,958 + 2,009 + 576); pyright 0; check clean; the tmp_path end-to-end test's two concurrent-run failures proven race-induced (clean-room repro succeeded) and the uncontended single-test re-run passed (1 passed in 591.66s). COVERAGE: 49 of 64 datasets declared and built."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "62e566ee",
+ "references": [],
+ "subject": "B-29",
+ "title": "Verified ChEMBL wave (subagent-authored, orchestrator-verified at a clean boundary): build RC=0, 270,796,484 nodes / 48 components / 141,291,859 edges, 0 unresolved; delta exact (+2,750,543 = 2,747,958 + 2,009 + 576); pyright 0; check clean; the tmp_path end-to-end test's two concurrent-run failures proven race-induced (clean-room repro succeeded) and the uncontended single-test re-run passed (1 passed in 591.66s). COVERAGE: 49 of 64 datasets declared and built."
+}

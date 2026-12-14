@@ -1,0 +1,19 @@
+{
+ "based_revision": "d9f5606e",
+ "change": null,
+ "code": "P-12",
+ "created_time": "2026-12-11T06:01:19.413615Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "dcfdb43e",
+ "rationale": "The manifest was the only shared edit surface, serializing all parallel authoring. The fragment protocol (composition/README.md) lets families compose their own planners/executors/operations/routes; the manifest unions them. Behavior-preserving: identical build (9,383,183 nodes, 6,472 edges), pytest 11 + pyright 0 verified after refactor.",
+ "references": [],
+ "subject": "Composition fragments: manifest.py becomes a pure aggregator over per-family fragment modules (foundations, disease, association live; evidence_adapters, entities, association_depth pre-registered); each parallel author owns exactly one fragment file and never edits the manifest",
+ "title": "The manifest was the only shared edit surface, serializing all parallel authoring. The fragment protocol (composition/README.md) lets families compose their own planners/executors/operations/routes; the manifest unions them. Behavior-preserving: identical build (9,383,183 nodes, 6,472 edges), pytest 11 + pyright 0 verified after refactor."
+}

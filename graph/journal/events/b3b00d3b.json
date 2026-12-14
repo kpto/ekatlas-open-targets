@@ -1,0 +1,19 @@
+{
+ "code": "F-27",
+ "created_time": "2026-12-11T19:39:41.452325Z",
+ "event_type": "finding.created",
+ "evidence": "chembl agent final report; modules/chembl_dump.py + composition/chembl.py (13 row-op routes); build 270,796,484 nodes / 48 components / RC=0; drug_warning 2,009 verified exact against the mirror; clean-room repro succeeded + uncontended single-test re-run 1 passed in 591.66s",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "b3b00d3b",
+ "metric": null,
+ "observation": "The pinned ChEMBL PGDMP dump IS decodable without system changes: a user-local micromamba + conda-forge PostgreSQL 19.0 environment restores it table-by-table (pg_restore --no-owner -t), and an in-graph adapter stages the dump, restores each declared table into a per-table scratch cluster (stable port + own socket dir), exports typed Parquet via DuckDB's postgres scanner, and verifies row counts - 15 read tables decoded (activities 24,527,044 ... variant_sequences 2,836). Also measured: the chembl_molecule intermediate's structuralAlerts (PAINS, 69,926 of 2,921,148 molecules) are NOT the drug_warning contract (ChEMBL's curated drug_warning/warning_refs tables); Ensembl 116's gene-level UniProt accessions live in Uniprot_gn, while the release's bioactivity resolution used the target dataset's proteinIds including obsolete UniProt - the \u22127,522-row gap; ChEMBL references ship as three positional parallel arrays; drug_warning's raw 2,304 rows merge to the published 2,009 under the release's declared dedup (lowest warning_id per group).",
+ "references": [],
+ "subject": "F-27",
+ "title": "The pinned ChEMBL PGDMP dump IS decodable without system changes: a user-local micromamba + conda-forge PostgreSQL 19.0 environment restores it table-by-table (pg_restore --no-owner -t), and an in-graph adapter stages the dump, restores each declared table into a per-table scratch cluster (stable port + own socket dir), exports typed Parquet via DuckDB's postgres scanner, and verifies row counts - 15 read tables decoded (activities 24,527,044 ... variant_sequences 2,836). Also measured: the chembl_molecule intermediate's structuralAlerts (PAINS, 69,926 of 2,921,148 molecules) are NOT the drug_warning contract (ChEMBL's curated drug_warning/warning_refs tables); Ensembl 116's gene-level UniProt accessions live in Uniprot_gn, while the release's bioactivity resolution used the target dataset's proteinIds including obsolete UniProt - the \u22127,522-row gap; ChEMBL references ship as three positional parallel arrays; drug_warning's raw 2,304 rows merge to the published 2,009 under the release's declared dedup (lowest warning_id per group)."
+}

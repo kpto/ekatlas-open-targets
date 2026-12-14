@@ -1,0 +1,19 @@
+{
+ "code": "F-1",
+ "created_time": "2026-12-11T02:30:21.926780Z",
+ "event_type": "finding.created",
+ "evidence": "ls source/output (64 dirs), duckdb DESCRIBE on first parquet of association_overall_direct/target/disease/variant/drug_molecule/study/evidence_intogen, croissant.json recordSet list of 64 descriptions",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "7dfb2c90",
+ "metric": null,
+ "observation": "The otp-26.12 release under source/ has three layers: 64 published parquet datasets in output/ (entity tables like target/disease/variant, evidence_* tables per data source, association_overall/by_datatype/by_datasource x direct/indirect), 20 primary-source directories in input/ (60GB), and machine-readable release metadata (croissant.json with per-dataset descriptions, manifest.json, release_data_integrity, metrics.parquet). Association rows carry diseaseId/targetId/aggregationType/associationScore/evidenceCount/timeseries/currentNovelty.",
+ "references": [],
+ "subject": "F-1",
+ "title": "The otp-26.12 release under source/ has three layers: 64 published parquet datasets in output/ (entity tables like target/disease/variant, evidence_* tables per data source, association_overall/by_datatype/by_datasource x direct/indirect), 20 primary-source directories in input/ (60GB), and machine-readable release metadata (croissant.json with per-dataset descriptions, manifest.json, release_data_integrity, metrics.parquet). Association rows carry diseaseId/targetId/aggregationType/associationScore/evidenceCount/timeseries/currentNovelty."
+}

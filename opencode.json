@@ -1,0 +1,35 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "/home/paul/Repos/ekatlas-open-targets/graph/.venv/lib/python3.13/site-packages/ekatlas/plugin"
+    }
+  ],
+  "permissions": [
+    {
+      "action": "edit",
+      "resource": "graph/build/*",
+      "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "graph/journal/events/*",
+      "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "graph/exports/*",
+      "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "graph/*graph.jsonl",
+      "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "graph/*meta_graph.json",
+      "effect": "deny"
+    }
+  ]
+}

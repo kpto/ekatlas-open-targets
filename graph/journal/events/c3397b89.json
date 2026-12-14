@@ -1,0 +1,19 @@
+{
+ "based_revision": "9f3bddd9",
+ "change": null,
+ "code": "P-23",
+ "created_time": "2026-12-11T15:04:56.191530Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "c3397b89",
+ "rationale": "The mechanism chain states the pinned report intermediate's candidates with the gate visible only in the kept view; the ClinPGx chain resolves drug names under a declared policy with misses stated; neither reproduces the release's policies silently.",
+ "references": [],
+ "subject": "Drug-family batch: drug_mechanism_of_action (10,890 ungated candidates vs 8,526 published - the release's gate not re-derived, declared) + pharmacogenomics_evidence (41,684 vs 33,485 - declared grain difference: no variant explosion, ClinPGx phenotype text kept); pharmacovigilance + drug_warning skipped (absent openfda input; ChEMBL-dump-only source)",
+ "title": "The mechanism chain states the pinned report intermediate's candidates with the gate visible only in the kept view; the ClinPGx chain resolves drug names under a declared policy with misses stated; neither reproduces the release's policies silently."
+}

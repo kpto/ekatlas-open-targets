@@ -1,0 +1,19 @@
+{
+ "based_revision": "4a9f2075",
+ "change": null,
+ "code": "P-21",
+ "created_time": "2026-12-11T15:02:38.523548Z",
+ "event_type": "proposal.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas proposal create",
+   "type": "cli"
+  }
+ ],
+ "id": "e5a74c77",
+ "rationale": "Both streams decode with custom adapters the shipped readers cannot state (OBO text stanzas; per-row ENCODE accession); the release's MD5 surrogate and unexplained exclusions are declared, not reproduced.",
+ "references": [],
+ "subject": "GO + enhancer batch: go_term (48,340 - exact; OBO stanza decoder adapter preserving every stanza/relationship; declared Term selection; obsolete terms kept as the release keeps them) and enhancer_to_gene (49,621,622 - declared superset; rE2G glob adapter with filename-derived accession; closed-bounds selection as a declared value operation; composed unique key with the symbol-ambiguity caveat)",
+ "title": "Both streams decode with custom adapters the shipped readers cannot state (OBO text stanzas; per-row ENCODE accession); the release's MD5 surrogate and unexplained exclusions are declared, not reproduced."
+}

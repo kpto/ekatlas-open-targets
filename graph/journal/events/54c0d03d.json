@@ -1,0 +1,22 @@
+{
+ "based_proposals": [
+  "db097d46"
+ ],
+ "code": "B-25",
+ "created_time": "2026-12-11T15:34:47.976818Z",
+ "description": {
+  "message": "Verified evidence-rest batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; build 183,905,623 nodes / 41 components / 141,291,859 edges). expression_atlas evidence declared from the aggregated intermediates after all. With this batch every dataset the mirror's present assets honestly support is declared; the remainder are credential-blocked (study, gwas study-index), format-blocked (chembl dump, Excel, PDF), volume-deferred (baseline_expression 83M union, gene_burden AZ/Genebass), or derived-only (gene_sets, clinical_target, literature corpus absent)."
+ },
+ "event_type": "revision.created",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas revision record",
+   "type": "cli"
+  }
+ ],
+ "id": "54c0d03d",
+ "references": [],
+ "subject": "B-25",
+ "title": "Verified evidence-rest batch (subagent-authored; agent gates green: pytest 11 full, pyright 0, check clean, run 0 failures; build 183,905,623 nodes / 41 components / 141,291,859 edges). expression_atlas evidence declared from the aggregated intermediates after all. With this batch every dataset the mirror's present assets honestly support is declared; the remainder are credential-blocked (study, gwas study-index), format-blocked (chembl dump, Excel, PDF), volume-deferred (baseline_expression 83M union, gene_burden AZ/Genebass), or derived-only (gene_sets, clinical_target, literature corpus absent)."
+}

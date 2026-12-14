@@ -1,0 +1,19 @@
+{
+ "code": "F-22",
+ "created_time": "2026-12-11T15:20:32.689962Z",
+ "event_type": "finding.created",
+ "evidence": "clinical-family agent interim report; source/input/clinical_report/ listing; ekatlas workflow plan showing ttd_text.ttd_indications, zip_json_doc_array.drugs_at_fda_applications, source.aact_trial_extractions, source.clinical_report_study_mappings, derived_relation.clinical_indication_pairs",
+ "external_references": [
+  {
+   "detail": null,
+   "name": "ekatlas finding add",
+   "type": "cli"
+  }
+ ],
+ "id": "66a58da6",
+ "metric": null,
+ "observation": "Clinical-family asset facts: aact.zip holds a 2.5GB binary PostgreSQL dump plus zero-byte placeholders (the trial extraction the release reads is NOT decodable from it - the decodable aact_trial_extraction_v2 parquet is used instead); ema_medicines.xlsx (EMA) and pmda.pdf (PMDA) have no shipped reader - providers skipped with shortfalls stated. Identity decisions: declared provider-and-key compositions for report records; drugId|diseaseId for indication pairs; no hash surrogates; source's own keys where stated (trial id, text_sha256, label/text, application_number, the study-mapping's five-column composition). Policy shortfalls stated as limitations, not re-derived: the stage-rank table, QC blocklist, 0.8 link-confidence threshold, and the FDA row filter.",
+ "references": [],
+ "subject": "F-22",
+ "title": "Clinical-family asset facts: aact.zip holds a 2.5GB binary PostgreSQL dump plus zero-byte placeholders (the trial extraction the release reads is NOT decodable from it - the decodable aact_trial_extraction_v2 parquet is used instead); ema_medicines.xlsx (EMA) and pmda.pdf (PMDA) have no shipped reader - providers skipped with shortfalls stated. Identity decisions: declared provider-and-key compositions for report records; drugId|diseaseId for indication pairs; no hash surrogates; source's own keys where stated (trial id, text_sha256, label/text, application_number, the study-mapping's five-column composition). Policy shortfalls stated as limitations, not re-derived: the stage-rank table, QC blocklist, 0.8 link-confidence threshold, and the FDA row filter."
+}
